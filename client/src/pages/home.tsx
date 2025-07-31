@@ -104,10 +104,10 @@ export default function Home() {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-3xl lg:text-5xl font-bold real-green-dark mb-6">
-              Por que escolher o nosso app?
+              Vantagens exclusivas do nosso app
             </h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              Descubra as vantagens exclusivas que só o app da Rede Real Center oferece
+              Descubra os benefícios que só o app da Rede Real Center oferece para você
             </p>
           </div>
           
@@ -117,7 +117,7 @@ export default function Home() {
                 <div className="w-16 h-16 bg-real-green-dark rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
                   <Fuel className="text-white text-2xl" />
                 </div>
-                <h3 className="text-2xl font-bold real-green-dark mb-4">Abasteça com desconto</h3>
+                <h3 className="text-2xl font-bold real-green-dark mb-4">⛽ Abasteça com desconto</h3>
                 <p className="text-gray-600 leading-relaxed">
                   Ganhe descontos exclusivos a cada abastecimento e economize ainda mais no combustível.
                 </p>
@@ -129,7 +129,7 @@ export default function Home() {
                 <div className="w-16 h-16 bg-real-yellow rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
                   <Gift className="real-green-dark text-2xl" />
                 </div>
-                <h3 className="text-2xl font-bold real-green-dark mb-4">Ganhe recompensas exclusivas</h3>
+                <h3 className="text-2xl font-bold real-green-dark mb-4">🎁 Ganhe recompensas exclusivas</h3>
                 <p className="text-gray-600 leading-relaxed">
                   Acumule pontos e troque por prêmios, produtos gratuitos e vantagens especiais.
                 </p>
@@ -141,7 +141,7 @@ export default function Home() {
                 <div className="w-16 h-16 bg-real-green-medium rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
                   <MapPin className="text-white text-2xl" />
                 </div>
-                <h3 className="text-2xl font-bold real-green-dark mb-4">Encontre o posto mais próximo</h3>
+                <h3 className="text-2xl font-bold real-green-dark mb-4">📍 Encontre o posto mais próximo</h3>
                 <p className="text-gray-600 leading-relaxed">
                   Localize rapidamente o posto Real Center mais próximo de você com facilidade.
                 </p>
@@ -172,7 +172,7 @@ export default function Home() {
                 <div className="absolute -top-2 -right-2 w-8 h-8 bg-real-green-dark text-white rounded-full flex items-center justify-center text-sm font-bold">1</div>
               </div>
               <h3 className="text-xl font-bold real-green-dark mb-3">Baixe o app</h3>
-              <p className="text-gray-600">Faça o download gratuito na App Store ou Google Play</p>
+              <p className="text-gray-600">Baixe gratuitamente na App Store ou Google Play</p>
             </div>
             
             <div className="text-center group">
@@ -335,7 +335,7 @@ export default function Home() {
               </div>
               <div className="flex items-center space-x-2">
                 <Download className="w-4 h-4" />
-                <span className="font-medium">Download Gratuito</span>
+                <span className="font-medium">Baixar Grátis</span>
               </div>
               <div className="flex items-center space-x-2">
                 <Smartphone className="w-4 h-4" />
