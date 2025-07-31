@@ -1,0 +1,87 @@
+Contexto:
+Preciso de uma landing page moderna e responsiva para divulgar o app da Rede Real Center (rede de postos de combustível brasileira). O objetivo da página é incentivar o download do aplicativo (iOS e Android), destacando os benefícios e o programa de fidelidade exclusivo para clientes.
+
+Detalhes obrigatórios da landing page
+1. HERO SECTION (destaque):
+
+Título: “O jeito mais fácil de abastecer, economizar e ganhar recompensas.”
+
+Subtítulo: “Baixe o aplicativo da Rede Real Center e aproveite promoções exclusivas, cashback e muito mais.”
+
+Botões de download para App Store (iOS) e Google Play (Android) — usar ícones oficiais.
+
+Mockup ou imagem de celular mostrando o app funcionando.
+
+Selo de confiança: “+10 mil downloads | Avaliação 4.9⭐️ nas lojas”
+
+Fundo clean, com elementos ilustrativos (estrada, mapa, carro, combustível).
+
+2. BENEFÍCIOS DO APP:
+Três blocos (com ícones e textos curtos):
+⛽️ Abasteça com desconto
+🎁 Ganhe recompensas exclusivas
+📍 Encontre o posto mais próximo com facilidade
+
+3. COMO FUNCIONA (passo a passo visual):
+
+Baixe o app
+
+Cadastre-se
+
+Abasteça e acumule pontos
+
+Troque por vantagens e promoções
+
+4. DEPOIMENTOS DE CLIENTES:
+
+Carrossel ou destaque de 2-3 frases (exemplo:
+“App leve, rápido e cheio de promoções. Nota 10!”
+“Muito mais fácil acompanhar os descontos e abastecer com economia.”
+)
+
+5. CHAMADA FINAL (call-to-action):
+
+Fundo de destaque
+
+Nova chamada: “Comece a economizar agora mesmo. Baixe o app da Rede Real Center.”
+
+Botões de download novamente (App Store e Google Play)
+
+6. RODAPÉ:
+
+Links úteis: Termos de uso, Política de Privacidade, Suporte
+
+Redes sociais (Instagram, Facebook)
+
+Logo da Rede Real Center
+
+Identidade Visual (obrigatório usar as cores):
+🟢 Verde escuro: #0e3d19
+
+🟡 Amarelo vibrante: #f7db17
+
+⚪ Branco: #ffffff
+
+🟢 Verde médio (folha): #1d693c
+
+Branco acinzentado (sombra clara): #e5e6e2
+
+Estilo visual:
+Layout moderno e mobile-first.
+
+Tipografia legível e chamativa para títulos/CTAs.
+
+Ícones flat e ilustrações vetoriais (ou mockups realistas de celular).
+
+Inspiração visual: landing pages de apps como iFood, Shell Box, Premmia.
+
+Use boas práticas de acessibilidade e responsividade.
+
+IMPORTANTE:
+
+O objetivo é ser uma landing page de alta conversão para downloads do app.
+
+Pode usar HTML, CSS (preferência por TailwindCSS), e React (se desejar).
+
+Imagens, ícones ou mockups podem ser ilustrativos ou sugeridos via placeholders.
+
