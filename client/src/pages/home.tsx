@@ -59,43 +59,43 @@ export default function Home() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="text-center lg:text-left relative z-10">
               <div className="inline-block">
-                <h1 className="text-3xl lg:text-5xl font-black mb-4 leading-tight bg-gradient-to-r from-white via-white to-[var(--real-yellow)] bg-clip-text text-transparent animate-gradient bg-size-200">
+                <h1 className="text-2xl sm:text-3xl lg:text-5xl font-black mb-4 leading-tight bg-gradient-to-r from-white via-white to-[var(--real-yellow)] bg-clip-text text-transparent animate-gradient bg-size-200">
                   O jeito mais fácil de <span className="bg-gradient-to-r from-[var(--real-yellow)] to-yellow-300 bg-clip-text text-transparent">abastecer</span>, economizar e ganhar recompensas.
                 </h1>
               </div>
 
-              <p className="text-lg lg:text-xl mb-6 text-white/90 leading-relaxed font-medium">
+              <p className="text-base sm:text-lg lg:text-xl mb-6 text-white/90 leading-relaxed font-medium">
                 Baixe o aplicativo e aproveite promoções exclusivas, cashback e muito mais.
               </p>
               
               {/* Trust Badge */}
-              <div className="flex items-center justify-center lg:justify-start space-x-6 mb-8">
-                <div className="flex items-center space-x-2 bg-white/10 backdrop-blur-md rounded-full px-4 py-2 border border-white/20">
-                  <Download className="w-5 h-5 text-[var(--real-yellow)]" />
-                  <span className="font-bold text-white">+10 mil downloads</span>
+              <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start space-y-3 sm:space-y-0 sm:space-x-4 lg:space-x-6 mb-8">
+                <div className="flex items-center space-x-2 bg-white/10 backdrop-blur-md rounded-full px-3 sm:px-4 py-2 border border-white/20">
+                  <Download className="w-4 sm:w-5 h-4 sm:h-5 text-[var(--real-yellow)]" />
+                  <span className="font-bold text-white text-sm sm:text-base">+10 mil downloads</span>
                 </div>
-                <div className="flex items-center space-x-2 bg-white/10 backdrop-blur-md rounded-full px-4 py-2 border border-white/20">
-                  <span className="font-bold text-[var(--real-yellow)] text-lg">4.9</span>
-                  <Star className="w-5 h-5 fill-[var(--real-yellow)] text-[var(--real-yellow)]" />
-                  <span className="font-bold text-white">nas lojas</span>
+                <div className="flex items-center space-x-2 bg-white/10 backdrop-blur-md rounded-full px-3 sm:px-4 py-2 border border-white/20">
+                  <span className="font-bold text-[var(--real-yellow)] text-base sm:text-lg">4.9</span>
+                  <Star className="w-4 sm:w-5 h-4 sm:h-5 fill-[var(--real-yellow)] text-[var(--real-yellow)]" />
+                  <span className="font-bold text-white text-sm sm:text-base">nas lojas</span>
                 </div>
               </div>
               
               {/* Download Buttons */}
-              <div className="flex flex-col sm:flex-row gap-6 justify-center lg:justify-start" id="download">
-                <Button className="bg-black/80 backdrop-blur-md hover:bg-black text-white px-8 py-4 rounded-2xl flex items-center space-x-4 transition-all transform hover:scale-105 shadow-2xl border border-white/20 h-auto group">
-                  <FaApple className="text-3xl group-hover:scale-110 transition-transform" />
+              <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center lg:justify-start" id="download">
+                <Button className="bg-black/80 backdrop-blur-md hover:bg-black text-white px-6 sm:px-8 py-3 sm:py-4 rounded-2xl flex items-center space-x-3 sm:space-x-4 transition-all transform hover:scale-105 shadow-2xl border border-white/20 h-auto group w-full sm:w-auto">
+                  <FaApple className="text-2xl sm:text-3xl group-hover:scale-110 transition-transform" />
                   <div className="text-left">
-                    <div className="text-sm opacity-90">Baixar na</div>
-                    <div className="font-bold text-lg">App Store</div>
+                    <div className="text-xs sm:text-sm opacity-90">Baixar na</div>
+                    <div className="font-bold text-base sm:text-lg">App Store</div>
                   </div>
                 </Button>
                 
-                <Button className="bg-black/80 backdrop-blur-md hover:bg-black text-white px-8 py-4 rounded-2xl flex items-center space-x-4 transition-all transform hover:scale-105 shadow-2xl border border-white/20 h-auto group">
-                  <FaGooglePlay className="text-3xl group-hover:scale-110 transition-transform" />
+                <Button className="bg-black/80 backdrop-blur-md hover:bg-black text-white px-6 sm:px-8 py-3 sm:py-4 rounded-2xl flex items-center space-x-3 sm:space-x-4 transition-all transform hover:scale-105 shadow-2xl border border-white/20 h-auto group w-full sm:w-auto">
+                  <FaGooglePlay className="text-2xl sm:text-3xl group-hover:scale-110 transition-transform" />
                   <div className="text-left">
-                    <div className="text-sm opacity-90">Disponível no</div>
-                    <div className="font-bold text-lg">Google Play</div>
+                    <div className="text-xs sm:text-sm opacity-90">Disponível no</div>
+                    <div className="font-bold text-base sm:text-lg">Google Play</div>
                   </div>
                 </Button>
               </div>
@@ -199,7 +199,7 @@ export default function Home() {
             <div className="inline-block mb-4 px-4 py-2 bg-[var(--real-yellow)]/20 rounded-full border border-[var(--real-yellow)]/30">
               <span className="text-[var(--real-green-dark)] font-semibold text-sm uppercase tracking-wider">Vantagens Exclusivas</span>
             </div>
-            <h2 className="text-4xl lg:text-6xl font-black real-green-dark mb-6 leading-tight">
+            <h2 className="text-2xl sm:text-3xl lg:text-6xl font-black real-green-dark mb-6 leading-tight">
               Por que escolher o <span className="bg-gradient-to-r from-[var(--real-green-dark)] to-[var(--real-green-medium)] bg-clip-text text-transparent">Rede Real Center</span>?
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
@@ -207,7 +207,7 @@ export default function Home() {
             </p>
           </div>
           
-          <div className="grid md:grid-cols-3 gap-8 lg:gap-12">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 lg:gap-12">
             <Card className="bg-white/70 backdrop-blur-sm border-0 shadow-2xl hover:shadow-3xl transition-all duration-500 text-center group hover:-translate-y-2 relative overflow-hidden">
               <div className="absolute inset-0 bg-gradient-to-br from-[var(--real-green-dark)]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               <CardContent className="p-10 relative z-10">
@@ -265,7 +265,7 @@ export default function Home() {
             <div className="inline-block mb-4 px-4 py-2 bg-[var(--real-yellow)]/20 rounded-full border border-[var(--real-yellow)]/30">
               <span className="text-[var(--real-yellow)] font-semibold text-sm uppercase tracking-wider">Simples e Rápido</span>
             </div>
-            <h2 className="text-4xl lg:text-6xl font-black mb-6 leading-tight">
+            <h2 className="text-2xl sm:text-3xl lg:text-6xl font-black mb-6 leading-tight">
               Como <span className="text-[var(--real-yellow)]">funciona</span>?
             </h2>
             <p className="text-xl text-white/90 max-w-3xl mx-auto leading-relaxed">
@@ -273,7 +273,7 @@ export default function Home() {
             </p>
           </div>
           
-          <div className="grid md:grid-cols-4 gap-8 lg:gap-12">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 lg:gap-12">
             <div className="text-center group relative">
               {/* Connection Line */}
               <div className="hidden md:block absolute top-10 left-1/2 w-full h-0.5 bg-white/20 z-0"></div>
@@ -431,27 +431,27 @@ export default function Home() {
             <div className="inline-block mb-6 px-6 py-3 bg-[var(--real-green-dark)]/10 rounded-full border border-[var(--real-green-dark)]/20">
               <span className="font-bold text-sm uppercase tracking-wider">Oferta Especial</span>
             </div>
-            <h2 className="text-4xl lg:text-7xl font-black mb-8 leading-tight">
+            <h2 className="text-2xl sm:text-3xl lg:text-7xl font-black mb-8 leading-tight">
               Comece a <span className="text-[var(--real-green-dark)]">economizar</span> agora mesmo.
             </h2>
-            <p className="text-2xl mb-12 text-[var(--real-green-dark)]/80 leading-relaxed max-w-3xl mx-auto">
+            <p className="text-base sm:text-xl lg:text-2xl mb-12 text-[var(--real-green-dark)]/80 leading-relaxed max-w-3xl mx-auto">
               Baixe o app da Rede Real Center e aproveite todas as vantagens exclusivas. Seus primeiros descontos te esperam!
             </p>
             
-            <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
-              <Button className="bg-black hover:bg-gray-800 text-white px-8 py-4 rounded-xl flex items-center space-x-4 transition-all transform hover:scale-105 shadow-lg h-auto">
-                <FaApple className="text-3xl" />
+            <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center items-center">
+              <Button className="bg-black hover:bg-gray-800 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-xl flex items-center space-x-3 sm:space-x-4 transition-all transform hover:scale-105 shadow-lg h-auto w-full sm:w-auto">
+                <FaApple className="text-2xl sm:text-3xl" />
                 <div className="text-left">
-                  <div className="text-sm opacity-90">Baixar na</div>
-                  <div className="font-bold text-lg">App Store</div>
+                  <div className="text-xs sm:text-sm opacity-90">Baixar na</div>
+                  <div className="font-bold text-base sm:text-lg">App Store</div>
                 </div>
               </Button>
               
-              <Button className="bg-black hover:bg-gray-800 text-white px-8 py-4 rounded-xl flex items-center space-x-4 transition-all transform hover:scale-105 shadow-lg h-auto">
-                <FaGooglePlay className="text-3xl" />
+              <Button className="bg-black hover:bg-gray-800 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-xl flex items-center space-x-3 sm:space-x-4 transition-all transform hover:scale-105 shadow-lg h-auto w-full sm:w-auto">
+                <FaGooglePlay className="text-2xl sm:text-3xl" />
                 <div className="text-left">
-                  <div className="text-sm opacity-90">Disponível no</div>
-                  <div className="font-bold text-lg">Google Play</div>
+                  <div className="text-xs sm:text-sm opacity-90">Disponível no</div>
+                  <div className="font-bold text-base sm:text-lg">Google Play</div>
                 </div>
               </Button>
             </div>
