@@ -63,14 +63,7 @@ export default function Home() {
                   O jeito mais fácil de <span className="bg-gradient-to-r from-[var(--real-yellow)] to-yellow-300 bg-clip-text text-transparent">abastecer</span>, economizar e ganhar recompensas.
                 </h1>
               </div>
-              <div className="flex items-center justify-center lg:justify-start gap-3 mb-4">
-                <img 
-                  src={logoRRC} 
-                  alt="Rede Real Center" 
-                  className="h-8 w-auto"
-                />
-                <span className="text-lg font-semibold text-[var(--real-yellow)]">Rede Real Center</span>
-              </div>
+
               <p className="text-lg lg:text-xl mb-6 text-white/90 leading-relaxed font-medium">
                 Baixe o aplicativo e aproveite promoções exclusivas, cashback e muito mais.
               </p>
@@ -258,60 +251,80 @@ export default function Home() {
       </section>
 
       {/* How It Works Section */}
-      <section className="py-16 lg:py-24 bg-white">
-        <div className="container mx-auto px-6 max-w-7xl">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl lg:text-5xl font-bold real-green-dark mb-6">
-              Como funciona?
+      <section className="py-20 lg:py-32 bg-gradient-to-br from-[var(--real-green-dark)] to-[var(--real-green-medium)] text-white relative overflow-hidden">
+        {/* Background Pattern */}
+        <div className="absolute inset-0 opacity-10">
+          <div className="absolute top-0 left-0 w-full h-full" style={{
+            backgroundImage: 'radial-gradient(circle at 50% 50%, rgba(255,255,255,0.1) 1px, transparent 1px)',
+            backgroundSize: '50px 50px'
+          }}></div>
+        </div>
+        
+        <div className="container mx-auto px-6 max-w-7xl relative z-10">
+          <div className="text-center mb-20">
+            <div className="inline-block mb-4 px-4 py-2 bg-[var(--real-yellow)]/20 rounded-full border border-[var(--real-yellow)]/30">
+              <span className="text-[var(--real-yellow)] font-semibold text-sm uppercase tracking-wider">Simples e Rápido</span>
+            </div>
+            <h2 className="text-4xl lg:text-6xl font-black mb-6 leading-tight">
+              Como <span className="text-[var(--real-yellow)]">funciona</span>?
             </h2>
-            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              Em apenas 4 passos simples você já estará economizando
+            <p className="text-xl text-white/90 max-w-3xl mx-auto leading-relaxed">
+              Em apenas 4 passos simples você já está economizando em cada abastecimento
             </p>
           </div>
           
-          <div className="grid md:grid-cols-4 gap-8">
-            <div className="text-center group">
-              <div className="relative mb-6">
-                <div className="w-20 h-20 bg-real-yellow rounded-full flex items-center justify-center mx-auto shadow-lg group-hover:scale-110 transition-transform">
-                  <Download className="real-green-dark text-2xl" />
+          <div className="grid md:grid-cols-4 gap-8 lg:gap-12">
+            <div className="text-center group relative">
+              {/* Connection Line */}
+              <div className="hidden md:block absolute top-10 left-1/2 w-full h-0.5 bg-white/20 z-0"></div>
+              
+              <div className="relative mb-8 z-10">
+                <div className="w-24 h-24 bg-gradient-to-br from-[var(--real-yellow)] to-yellow-300 rounded-3xl flex items-center justify-center mx-auto shadow-2xl group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 relative">
+                  <Download className="text-[var(--real-green-dark)] text-3xl" />
+                  <div className="absolute -top-3 -right-3 w-10 h-10 bg-white text-[var(--real-green-dark)] rounded-full flex items-center justify-center text-lg font-black shadow-lg">1</div>
                 </div>
-                <div className="absolute -top-2 -right-2 w-8 h-8 bg-real-green-dark text-white rounded-full flex items-center justify-center text-sm font-bold">1</div>
               </div>
-              <h3 className="text-xl font-bold real-green-dark mb-3">Baixe o app</h3>
-              <p className="text-gray-600">Baixe gratuitamente na App Store ou Google Play</p>
+              <h3 className="text-2xl font-black mb-4 text-white">Baixe o app</h3>
+              <p className="text-white/80 text-lg leading-relaxed">Baixe gratuitamente na App Store ou Google Play</p>
             </div>
             
-            <div className="text-center group">
-              <div className="relative mb-6">
-                <div className="w-20 h-20 bg-real-yellow rounded-full flex items-center justify-center mx-auto shadow-lg group-hover:scale-110 transition-transform">
-                  <UserPlus className="real-green-dark text-2xl" />
+            <div className="text-center group relative">
+              {/* Connection Line */}
+              <div className="hidden md:block absolute top-10 left-1/2 w-full h-0.5 bg-white/20 z-0"></div>
+              
+              <div className="relative mb-8 z-10">
+                <div className="w-24 h-24 bg-gradient-to-br from-white/20 to-white/10 backdrop-blur-sm rounded-3xl flex items-center justify-center mx-auto shadow-2xl group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 relative border border-white/30">
+                  <UserPlus className="text-[var(--real-yellow)] text-3xl" />
+                  <div className="absolute -top-3 -right-3 w-10 h-10 bg-white text-[var(--real-green-dark)] rounded-full flex items-center justify-center text-lg font-black shadow-lg">2</div>
                 </div>
-                <div className="absolute -top-2 -right-2 w-8 h-8 bg-real-green-dark text-white rounded-full flex items-center justify-center text-sm font-bold">2</div>
               </div>
-              <h3 className="text-xl font-bold real-green-dark mb-3">Cadastre-se</h3>
-              <p className="text-gray-600">Crie sua conta rapidamente com seus dados básicos</p>
+              <h3 className="text-2xl font-black mb-4 text-white">Cadastre-se</h3>
+              <p className="text-white/80 text-lg leading-relaxed">Crie sua conta rapidamente com seus dados básicos</p>
             </div>
             
-            <div className="text-center group">
-              <div className="relative mb-6">
-                <div className="w-20 h-20 bg-real-yellow rounded-full flex items-center justify-center mx-auto shadow-lg group-hover:scale-110 transition-transform">
-                  <Fuel className="real-green-dark text-2xl" />
+            <div className="text-center group relative">
+              {/* Connection Line */}
+              <div className="hidden md:block absolute top-10 left-1/2 w-full h-0.5 bg-white/20 z-0"></div>
+              
+              <div className="relative mb-8 z-10">
+                <div className="w-24 h-24 bg-gradient-to-br from-[var(--real-green-medium)] to-[var(--real-green-dark)] rounded-3xl flex items-center justify-center mx-auto shadow-2xl group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 relative">
+                  <Fuel className="text-white text-3xl" />
+                  <div className="absolute -top-3 -right-3 w-10 h-10 bg-white text-[var(--real-green-dark)] rounded-full flex items-center justify-center text-lg font-black shadow-lg">3</div>
                 </div>
-                <div className="absolute -top-2 -right-2 w-8 h-8 bg-real-green-dark text-white rounded-full flex items-center justify-center text-sm font-bold">3</div>
               </div>
-              <h3 className="text-xl font-bold real-green-dark mb-3">Abasteça e acumule</h3>
-              <p className="text-gray-600">A cada abastecimento você ganha pontos e descontos</p>
+              <h3 className="text-2xl font-black mb-4 text-white">Abasteça e acumule</h3>
+              <p className="text-white/80 text-lg leading-relaxed">A cada abastecimento você ganha pontos e descontos</p>
             </div>
             
-            <div className="text-center group">
-              <div className="relative mb-6">
-                <div className="w-20 h-20 bg-real-yellow rounded-full flex items-center justify-center mx-auto shadow-lg group-hover:scale-110 transition-transform">
-                  <Trophy className="real-green-dark text-2xl" />
+            <div className="text-center group relative">
+              <div className="relative mb-8 z-10">
+                <div className="w-24 h-24 bg-gradient-to-br from-[var(--real-yellow)] to-yellow-300 rounded-3xl flex items-center justify-center mx-auto shadow-2xl group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 relative">
+                  <Trophy className="text-[var(--real-green-dark)] text-3xl" />
+                  <div className="absolute -top-3 -right-3 w-10 h-10 bg-white text-[var(--real-green-dark)] rounded-full flex items-center justify-center text-lg font-black shadow-lg">4</div>
                 </div>
-                <div className="absolute -top-2 -right-2 w-8 h-8 bg-real-green-dark text-white rounded-full flex items-center justify-center text-sm font-bold">4</div>
               </div>
-              <h3 className="text-xl font-bold real-green-dark mb-3">Troque por vantagens</h3>
-              <p className="text-gray-600">Use seus pontos em promoções e produtos exclusivos</p>
+              <h3 className="text-2xl font-black mb-4 text-white">Troque por vantagens</h3>
+              <p className="text-white/80 text-lg leading-relaxed">Use seus pontos em promoções e produtos exclusivos</p>
             </div>
           </div>
         </div>
@@ -406,14 +419,23 @@ export default function Home() {
       </section>
 
       {/* Final CTA Section */}
-      <section className="py-16 lg:py-24 bg-real-yellow">
-        <div className="container mx-auto px-6 text-center max-w-7xl">
-          <div className="max-w-4xl mx-auto">
-            <h2 className="text-3xl lg:text-5xl font-bold real-green-dark mb-6">
-              Comece a economizar agora mesmo.
+      <section className="py-20 lg:py-32 bg-gradient-to-br from-[var(--real-yellow)] via-yellow-300 to-[var(--real-yellow)] text-[var(--real-green-dark)] relative overflow-hidden">
+        {/* Background Elements */}
+        <div className="absolute inset-0">
+          <div className="absolute top-20 left-20 w-64 h-64 bg-white/20 rounded-full blur-3xl"></div>
+          <div className="absolute bottom-20 right-20 w-80 h-80 bg-[var(--real-green-dark)]/10 rounded-full blur-3xl"></div>
+        </div>
+        
+        <div className="container mx-auto px-6 text-center max-w-7xl relative z-10">
+          <div className="max-w-5xl mx-auto">
+            <div className="inline-block mb-6 px-6 py-3 bg-[var(--real-green-dark)]/10 rounded-full border border-[var(--real-green-dark)]/20">
+              <span className="font-bold text-sm uppercase tracking-wider">Oferta Especial</span>
+            </div>
+            <h2 className="text-4xl lg:text-7xl font-black mb-8 leading-tight">
+              Comece a <span className="text-[var(--real-green-dark)]">economizar</span> agora mesmo.
             </h2>
-            <p className="text-xl lg:text-2xl text-[var(--real-green-dark)]/80 mb-12">
-              Baixe o app da Rede Real Center e aproveite todas as vantagens exclusivas.
+            <p className="text-2xl mb-12 text-[var(--real-green-dark)]/80 leading-relaxed max-w-3xl mx-auto">
+              Baixe o app da Rede Real Center e aproveite todas as vantagens exclusivas. Seus primeiros descontos te esperam!
             </p>
             
             <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
