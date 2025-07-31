@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { FaApple, FaGooglePlay, FaInstagram, FaFacebook, FaTwitter, FaLinkedin } from "react-icons/fa";
 import { Fuel, Gift, MapPin, Download, UserPlus, Trophy, Shield, Smartphone, Star, User } from "lucide-react";
+import logoRRC from "@assets/fundo transparente_1754000771639.png";
 
 export default function Home() {
   const scrollToSection = (sectionId: string) => {
@@ -16,11 +17,12 @@ export default function Home() {
       {/* Header */}
       <header className="bg-white shadow-sm sticky top-0 z-50">
         <div className="container mx-auto px-4 py-4 flex items-center justify-between">
-          <div className="flex items-center space-x-2">
-            <div className="w-10 h-10 bg-real-green-dark rounded-lg flex items-center justify-center">
-              <Fuel className="text-white text-lg" />
-            </div>
-            <span className="text-xl font-bold real-green-dark">Rede Real Center</span>
+          <div className="flex items-center space-x-3">
+            <img 
+              src={logoRRC} 
+              alt="Rede Real Center" 
+              className="h-12 w-auto"
+            />
           </div>
           <Button 
             className="bg-real-yellow hover:bg-yellow-400 real-green-dark font-semibold px-6 py-2 rounded-full transition-colors"
@@ -349,11 +351,12 @@ export default function Home() {
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-4 gap-8 mb-8">
             <div className="md:col-span-2">
-              <div className="flex items-center space-x-2 mb-4">
-                <div className="w-10 h-10 bg-real-yellow rounded-lg flex items-center justify-center">
-                  <Fuel className="real-green-dark text-lg" />
-                </div>
-                <span className="text-2xl font-bold">Rede Real Center</span>
+              <div className="flex items-center space-x-3 mb-4">
+                <img 
+                  src={logoRRC} 
+                  alt="Rede Real Center" 
+                  className="h-16 w-auto"
+                />
               </div>
               <p className="text-white/80 leading-relaxed max-w-md">
                 A maior rede de postos de combustível do Brasil. Abasteça com qualidade, economize com inteligência.
