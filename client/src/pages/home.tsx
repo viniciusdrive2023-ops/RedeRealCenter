@@ -34,11 +34,28 @@ export default function Home() {
       </header>
 
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-[var(--real-green-dark)] via-[var(--real-green-medium)] to-[var(--real-green-dark)] text-white overflow-hidden">
+      <section className="relative bg-gradient-to-br from-[var(--real-green-dark)] via-[var(--real-green-medium)] to-[var(--real-green-dark)] text-white overflow-hidden min-h-screen flex items-center">
+        {/* Animated Background Elements */}
         <div className="absolute inset-0 opacity-10">
-          <div className="absolute top-20 left-10 w-32 h-32 border border-white/20 rounded-full"></div>
-          <div className="absolute bottom-20 right-10 w-24 h-24 border border-white/20 rounded-full"></div>
-          <div className="absolute top-1/2 left-1/4 w-16 h-16 border border-white/20 rounded-full"></div>
+          <div className="absolute top-20 left-10 w-32 h-32 border border-white/20 rounded-full animate-pulse"></div>
+          <div className="absolute bottom-20 right-10 w-24 h-24 border border-white/20 rounded-full animate-pulse delay-1000"></div>
+          <div className="absolute top-1/2 left-1/4 w-16 h-16 border border-white/20 rounded-full animate-pulse delay-500"></div>
+          <div className="absolute top-1/3 right-1/3 w-20 h-20 border border-[var(--real-yellow)]/30 rounded-full animate-pulse delay-300"></div>
+          <div className="absolute bottom-1/3 left-1/2 w-12 h-12 border border-white/30 rounded-full animate-pulse delay-700"></div>
+        </div>
+        
+        {/* Floating Icons */}
+        <div className="absolute inset-0 pointer-events-none">
+          <div className="absolute top-1/4 left-1/6 animate-bounce delay-1000">
+            <div className="w-8 h-8 bg-[var(--real-yellow)]/20 rounded-lg flex items-center justify-center">
+              <Fuel className="text-white text-sm" />
+            </div>
+          </div>
+          <div className="absolute top-2/3 right-1/5 animate-bounce delay-1500">
+            <div className="w-8 h-8 bg-white/20 rounded-lg flex items-center justify-center">
+              <Gift className="text-[var(--real-yellow)] text-sm" />
+            </div>
+          </div>
         </div>
         
         <div className="container mx-auto px-4 py-16 lg:py-24">
@@ -87,13 +104,65 @@ export default function Home() {
             
             {/* Phone Mockup */}
             <div className="relative flex justify-center">
-              <div className="w-80 h-96 bg-gray-200 rounded-3xl shadow-2xl flex items-center justify-center">
-                <div className="text-gray-500 text-center">
-                  <Smartphone className="w-16 h-16 mx-auto mb-4" />
-                  <p className="text-sm">App Rede Real Center</p>
+              <div className="w-80 h-[500px] bg-white rounded-[3rem] shadow-2xl overflow-hidden border-8 border-gray-800 transform hover:scale-105 transition-transform duration-300">
+                {/* Phone Screen */}
+                <div className="h-full bg-gradient-to-b from-[var(--real-green-dark)] to-[var(--real-green-medium)] flex flex-col">
+                  {/* Status Bar */}
+                  <div className="h-8 bg-black flex items-center justify-center">
+                    <div className="w-16 h-1 bg-white rounded-full"></div>
+                  </div>
+                  
+                  {/* App Content */}
+                  <div className="flex-1 p-6 flex flex-col items-center justify-center text-white">
+                    <div className="w-20 h-20 bg-[var(--real-yellow)] rounded-2xl flex items-center justify-center mb-6">
+                      <img 
+                        src={logoRRC} 
+                        alt="RRC" 
+                        className="h-12 w-auto"
+                      />
+                    </div>
+                    <h3 className="text-xl font-bold mb-2 text-center">Rede Real Center</h3>
+                    <p className="text-sm text-white/80 text-center mb-6">
+                      Abasteça, economize e ganhe recompensas
+                    </p>
+                    
+                    {/* Mock App Interface */}
+                    <div className="w-full space-y-3">
+                      <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4">
+                        <div className="flex items-center space-x-3">
+                          <div className="w-8 h-8 bg-[var(--real-yellow)] rounded-lg flex items-center justify-center">
+                            <Fuel className="text-[var(--real-green-dark)] text-sm" />
+                          </div>
+                          <div>
+                            <div className="text-sm font-semibold">Posto mais próximo</div>
+                            <div className="text-xs text-white/70">2.5 km de distância</div>
+                          </div>
+                        </div>
+                      </div>
+                      
+                      <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4">
+                        <div className="flex items-center justify-between">
+                          <div className="flex items-center space-x-3">
+                            <div className="w-8 h-8 bg-[var(--real-yellow)] rounded-lg flex items-center justify-center">
+                              <Gift className="text-[var(--real-green-dark)] text-sm" />
+                            </div>
+                            <div>
+                              <div className="text-sm font-semibold">Pontos RRC</div>
+                              <div className="text-xs text-white/70">1.250 pontos</div>
+                            </div>
+                          </div>
+                          <div className="text-[var(--real-yellow)] font-bold">R$ 25,00</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               </div>
-              <div className="absolute -z-10 top-8 left-8 w-80 h-96 bg-[var(--real-yellow)]/20 rounded-3xl blur-xl"></div>
+              
+              {/* Floating Elements */}
+              <div className="absolute -z-10 top-8 left-8 w-80 h-[500px] bg-[var(--real-yellow)]/20 rounded-[3rem] blur-xl"></div>
+              <div className="absolute top-10 -left-4 w-16 h-16 bg-[var(--real-yellow)]/30 rounded-full blur-lg"></div>
+              <div className="absolute bottom-20 -right-6 w-20 h-20 bg-white/20 rounded-full blur-lg"></div>
             </div>
           </div>
         </div>
