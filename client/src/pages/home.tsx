@@ -56,12 +56,12 @@ export default function Home() {
         </div>
         
         <div className="container mx-auto px-6 py-8 lg:py-12 max-w-7xl">
-          {/* Logo Section */}
-          <div className="flex justify-center mb-6">
+          {/* Logo Watermark */}
+          <div className="absolute top-8 right-8 opacity-60 z-20">
             <img 
               src={logoRRC} 
               alt="Rede Real Center" 
-              className="h-12 lg:h-16 w-auto"
+              className="h-12 lg:h-16 w-auto filter brightness-125"
             />
           </div>
           
