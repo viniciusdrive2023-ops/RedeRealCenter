@@ -22,7 +22,15 @@ export default function Home() {
               src={logoRRC} 
               alt="Rede Real Center" 
               className="h-12 w-auto"
+              onError={(e) => {
+                e.currentTarget.style.display = 'none';
+                e.currentTarget.nextElementSibling.style.display = 'flex';
+              }}
             />
+            <div className="hidden h-12 w-12 bg-[var(--real-green-dark)] rounded-lg items-center justify-center">
+              <Fuel className="text-[var(--real-yellow)] text-xl" />
+            </div>
+            <span className="text-xl font-bold text-[var(--real-green-dark)]">Rede Real Center</span>
           </div>
           <Button 
             className="bg-real-yellow hover:bg-yellow-400 real-green-dark font-semibold px-6 py-2 rounded-full transition-colors"
@@ -60,7 +68,7 @@ export default function Home() {
         
         <div className="container mx-auto px-4 py-16 lg:py-24">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div className="text-center lg:text-left">
+            <div className="text-center lg:text-left lg:pl-8">
               <h1 className="text-4xl lg:text-6xl font-bold mb-6 leading-tight">
                 O jeito mais fácil de <span className="real-yellow">abastecer</span>, economizar e ganhar recompensas.
               </h1>
@@ -103,66 +111,85 @@ export default function Home() {
             </div>
             
             {/* Phone Mockup */}
-            <div className="relative flex justify-center">
-              <div className="w-80 h-[500px] bg-white rounded-[3rem] shadow-2xl overflow-hidden border-8 border-gray-800 transform hover:scale-105 transition-transform duration-300">
-                {/* Phone Screen */}
-                <div className="h-full bg-gradient-to-b from-[var(--real-green-dark)] to-[var(--real-green-medium)] flex flex-col">
-                  {/* Status Bar */}
-                  <div className="h-8 bg-black flex items-center justify-center">
-                    <div className="w-16 h-1 bg-white rounded-full"></div>
-                  </div>
-                  
-                  {/* App Content */}
-                  <div className="flex-1 p-6 flex flex-col items-center justify-center text-white">
-                    <div className="w-20 h-20 bg-[var(--real-yellow)] rounded-2xl flex items-center justify-center mb-6">
-                      <img 
-                        src={logoRRC} 
-                        alt="RRC" 
-                        className="h-12 w-auto"
-                      />
-                    </div>
-                    <h3 className="text-xl font-bold mb-2 text-center">Rede Real Center</h3>
-                    <p className="text-sm text-white/80 text-center mb-6">
-                      Abasteça, economize e ganhe recompensas
-                    </p>
+            <div className="relative flex justify-center lg:justify-end">
+              <div className="relative">
+                {/* Phone Frame */}
+                <div className="w-72 h-[520px] bg-black rounded-[2.5rem] p-2 shadow-2xl transform hover:scale-105 transition-all duration-300">
+                  <div className="w-full h-full bg-white rounded-[2rem] overflow-hidden relative">
+                    {/* Notch */}
+                    <div className="absolute top-0 left-1/2 transform -translate-x-1/2 w-32 h-6 bg-black rounded-b-2xl z-10"></div>
                     
-                    {/* Mock App Interface */}
-                    <div className="w-full space-y-3">
-                      <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4">
-                        <div className="flex items-center space-x-3">
-                          <div className="w-8 h-8 bg-[var(--real-yellow)] rounded-lg flex items-center justify-center">
-                            <Fuel className="text-[var(--real-green-dark)] text-sm" />
+                    {/* Screen Content */}
+                    <div className="w-full h-full bg-gradient-to-b from-white to-gray-50 flex flex-col">
+                      {/* Status Bar */}
+                      <div className="h-12 flex items-center justify-between px-6 pt-8">
+                        <div className="text-black text-sm font-medium">9:41</div>
+                        <div className="flex items-center space-x-1">
+                          <div className="w-4 h-2 bg-black rounded-sm"></div>
+                          <div className="w-6 h-3 border border-black rounded-sm"></div>
+                        </div>
+                      </div>
+                      
+                      {/* App Header */}
+                      <div className="px-6 py-4 bg-[var(--real-green-dark)] text-white">
+                        <div className="flex items-center justify-between">
+                          <div className="flex items-center space-x-3">
+                            <div className="w-10 h-10 bg-[var(--real-yellow)] rounded-xl flex items-center justify-center">
+                              <Fuel className="text-[var(--real-green-dark)] text-lg" />
+                            </div>
+                            <div>
+                              <div className="font-bold text-lg">Rede Real Center</div>
+                              <div className="text-sm text-white/80">Olá, Maria!</div>
+                            </div>
                           </div>
-                          <div>
-                            <div className="text-sm font-semibold">Posto mais próximo</div>
-                            <div className="text-xs text-white/70">2.5 km de distância</div>
+                          <div className="w-8 h-8 bg-white/20 rounded-full flex items-center justify-center">
+                            <User className="text-white text-sm" />
                           </div>
                         </div>
                       </div>
                       
-                      <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4">
-                        <div className="flex items-center justify-between">
-                          <div className="flex items-center space-x-3">
-                            <div className="w-8 h-8 bg-[var(--real-yellow)] rounded-lg flex items-center justify-center">
-                              <Gift className="text-[var(--real-green-dark)] text-sm" />
-                            </div>
+                      {/* Main Content */}
+                      <div className="flex-1 px-6 py-6 space-y-4">
+                        {/* Points Card */}
+                        <div className="bg-[var(--real-yellow)] rounded-2xl p-4">
+                          <div className="flex items-center justify-between">
                             <div>
-                              <div className="text-sm font-semibold">Pontos RRC</div>
-                              <div className="text-xs text-white/70">1.250 pontos</div>
+                              <div className="text-[var(--real-green-dark)] text-sm font-medium">Seus Pontos RRC</div>
+                              <div className="text-[var(--real-green-dark)] text-2xl font-bold">1.250</div>
+                            </div>
+                            <div className="text-[var(--real-green-dark)] text-right">
+                              <div className="text-sm">Equivale a</div>
+                              <div className="text-lg font-bold">R$ 25,00</div>
                             </div>
                           </div>
-                          <div className="text-[var(--real-yellow)] font-bold">R$ 25,00</div>
+                        </div>
+                        
+                        {/* Quick Actions */}
+                        <div className="grid grid-cols-2 gap-3">
+                          <div className="bg-white border border-gray-200 rounded-xl p-4 shadow-sm">
+                            <div className="w-8 h-8 bg-[var(--real-green-dark)] rounded-lg flex items-center justify-center mb-2">
+                              <MapPin className="text-white text-sm" />
+                            </div>
+                            <div className="text-xs text-gray-600">Posto mais próximo</div>
+                            <div className="text-sm font-semibold text-gray-800">2.5 km</div>
+                          </div>
+                          <div className="bg-white border border-gray-200 rounded-xl p-4 shadow-sm">
+                            <div className="w-8 h-8 bg-[var(--real-green-medium)] rounded-lg flex items-center justify-center mb-2">
+                              <Gift className="text-white text-sm" />
+                            </div>
+                            <div className="text-xs text-gray-600">Ofertas</div>
+                            <div className="text-sm font-semibold text-gray-800">3 novas</div>
+                          </div>
                         </div>
                       </div>
                     </div>
                   </div>
                 </div>
+                
+                {/* Floating Background Elements */}
+                <div className="absolute -z-10 top-6 -left-6 w-72 h-[520px] bg-[var(--real-yellow)]/20 rounded-[2.5rem] blur-2xl"></div>
+                <div className="absolute -z-20 top-12 -left-12 w-72 h-[520px] bg-[var(--real-green-medium)]/10 rounded-[2.5rem] blur-3xl"></div>
               </div>
-              
-              {/* Floating Elements */}
-              <div className="absolute -z-10 top-8 left-8 w-80 h-[500px] bg-[var(--real-yellow)]/20 rounded-[3rem] blur-xl"></div>
-              <div className="absolute top-10 -left-4 w-16 h-16 bg-[var(--real-yellow)]/30 rounded-full blur-lg"></div>
-              <div className="absolute bottom-20 -right-6 w-20 h-20 bg-white/20 rounded-full blur-lg"></div>
             </div>
           </div>
         </div>
@@ -425,7 +452,14 @@ export default function Home() {
                   src={logoRRC} 
                   alt="Rede Real Center" 
                   className="h-16 w-auto"
+                  onError={(e) => {
+                    e.currentTarget.style.display = 'none';
+                    e.currentTarget.nextElementSibling.style.display = 'flex';
+                  }}
                 />
+                <div className="hidden h-16 w-16 bg-[var(--real-yellow)] rounded-lg items-center justify-center">
+                  <Fuel className="text-[var(--real-green-dark)] text-2xl" />
+                </div>
               </div>
               <p className="text-white/80 leading-relaxed max-w-md">
                 A maior rede de postos de combustível do Brasil. Abasteça com qualidade, economize com inteligência.
