@@ -56,15 +56,6 @@ export default function Home() {
         </div>
         
         <div className="container mx-auto px-6 py-8 lg:py-12 max-w-7xl">
-          {/* Logo Watermark */}
-          <div className="absolute top-8 right-8 opacity-60 z-20">
-            <img 
-              src={logoRRC} 
-              alt="Rede Real Center" 
-              className="h-12 lg:h-16 w-auto filter brightness-125"
-            />
-          </div>
-          
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="text-center lg:text-left relative z-10">
               <div className="inline-block">
@@ -72,8 +63,16 @@ export default function Home() {
                   O jeito mais fácil de <span className="bg-gradient-to-r from-[var(--real-yellow)] to-yellow-300 bg-clip-text text-transparent">abastecer</span>, economizar e ganhar recompensas.
                 </h1>
               </div>
+              <div className="flex items-center justify-center lg:justify-start gap-3 mb-4">
+                <img 
+                  src={logoRRC} 
+                  alt="Rede Real Center" 
+                  className="h-8 w-auto"
+                />
+                <span className="text-lg font-semibold text-[var(--real-yellow)]">Rede Real Center</span>
+              </div>
               <p className="text-lg lg:text-xl mb-6 text-white/90 leading-relaxed font-medium">
-                Baixe o aplicativo da Rede Real Center e aproveite promoções exclusivas, cashback e muito mais.
+                Baixe o aplicativo e aproveite promoções exclusivas, cashback e muito mais.
               </p>
               
               {/* Trust Badge */}
