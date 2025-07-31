@@ -16,7 +16,7 @@ export default function Home() {
     <div className="min-h-screen bg-white">
       {/* Header */}
       <header className="bg-white shadow-sm sticky top-0 z-50">
-        <div className="container mx-auto px-4 py-4 flex items-center justify-between">
+        <div className="container mx-auto px-6 py-4 flex items-center justify-between max-w-7xl">
           <div className="flex items-center space-x-3">
             <img 
               src={logoRRC} 
@@ -24,7 +24,8 @@ export default function Home() {
               className="h-12 w-auto"
               onError={(e) => {
                 e.currentTarget.style.display = 'none';
-                e.currentTarget.nextElementSibling.style.display = 'flex';
+                const nextEl = e.currentTarget.nextElementSibling as HTMLElement;
+                if (nextEl) nextEl.style.display = 'flex';
               }}
             />
             <div className="hidden h-12 w-12 bg-[var(--real-green-dark)] rounded-lg items-center justify-center">
@@ -66,9 +67,9 @@ export default function Home() {
           </div>
         </div>
         
-        <div className="container mx-auto px-4 py-16 lg:py-24">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div className="text-center lg:text-left lg:pl-8">
+        <div className="container mx-auto px-6 py-16 lg:py-24 max-w-7xl">
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <div className="text-center lg:text-left">
               <h1 className="text-4xl lg:text-6xl font-bold mb-6 leading-tight">
                 O jeito mais fácil de <span className="real-yellow">abastecer</span>, economizar e ganhar recompensas.
               </h1>
@@ -111,7 +112,7 @@ export default function Home() {
             </div>
             
             {/* Phone Mockup */}
-            <div className="relative flex justify-center lg:justify-end">
+            <div className="relative flex justify-center lg:justify-center">
               <div className="relative">
                 {/* Phone Frame */}
                 <div className="w-72 h-[520px] bg-black rounded-[2.5rem] p-2 shadow-2xl transform hover:scale-105 transition-all duration-300">
@@ -197,7 +198,7 @@ export default function Home() {
 
       {/* Benefits Section */}
       <section className="py-16 lg:py-24 bg-[var(--real-gray)]/30">
-        <div className="container mx-auto px-4">
+        <div className="container mx-auto px-6 max-w-7xl">
           <div className="text-center mb-16">
             <h2 className="text-3xl lg:text-5xl font-bold real-green-dark mb-6">
               Vantagens exclusivas do nosso app
@@ -249,7 +250,7 @@ export default function Home() {
 
       {/* How It Works Section */}
       <section className="py-16 lg:py-24 bg-white">
-        <div className="container mx-auto px-4">
+        <div className="container mx-auto px-6 max-w-7xl">
           <div className="text-center mb-16">
             <h2 className="text-3xl lg:text-5xl font-bold real-green-dark mb-6">
               Como funciona?
@@ -309,7 +310,7 @@ export default function Home() {
 
       {/* Testimonials Section */}
       <section className="py-16 lg:py-24 bg-gradient-to-r from-[var(--real-green-dark)] to-[var(--real-green-medium)] text-white">
-        <div className="container mx-auto px-4">
+        <div className="container mx-auto px-6 max-w-7xl">
           <div className="text-center mb-16">
             <h2 className="text-3xl lg:text-5xl font-bold mb-6">
               O que nossos clientes dizem
@@ -397,7 +398,7 @@ export default function Home() {
 
       {/* Final CTA Section */}
       <section className="py-16 lg:py-24 bg-real-yellow">
-        <div className="container mx-auto px-4 text-center">
+        <div className="container mx-auto px-6 text-center max-w-7xl">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl lg:text-5xl font-bold real-green-dark mb-6">
               Comece a economizar agora mesmo.
@@ -444,7 +445,7 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="bg-real-green-dark text-white py-12">
-        <div className="container mx-auto px-4">
+        <div className="container mx-auto px-6 max-w-7xl">
           <div className="grid md:grid-cols-4 gap-8 mb-8">
             <div className="md:col-span-2">
               <div className="flex items-center space-x-3 mb-4">
@@ -454,7 +455,8 @@ export default function Home() {
                   className="h-16 w-auto"
                   onError={(e) => {
                     e.currentTarget.style.display = 'none';
-                    e.currentTarget.nextElementSibling.style.display = 'flex';
+                    const nextEl = e.currentTarget.nextElementSibling as HTMLElement;
+                    if (nextEl) nextEl.style.display = 'flex';
                   }}
                 />
                 <div className="hidden h-16 w-16 bg-[var(--real-yellow)] rounded-lg items-center justify-center">
