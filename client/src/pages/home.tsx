@@ -57,7 +57,7 @@ export default function Home() {
         
         <div className="container mx-auto px-6 py-8 lg:py-12 max-w-7xl">
           <div className="flex flex-col lg:grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
-            <div className="text-center lg:text-left relative z-10 order-last lg:order-first">
+            <div className="text-center lg:text-left relative z-10">
               <div className="inline-block">
                 <h1 className="text-2xl sm:text-3xl lg:text-5xl font-black mb-4 leading-tight bg-gradient-to-r from-white via-white to-[var(--real-yellow)] bg-clip-text text-transparent animate-gradient bg-size-200">
                   O jeito mais fácil de <span className="bg-gradient-to-r from-[var(--real-yellow)] to-yellow-300 bg-clip-text text-transparent">abastecer</span>, economizar e ganhar recompensas.
@@ -102,7 +102,7 @@ export default function Home() {
             </div>
             
             {/* Phone Mockup */}
-            <div className="relative flex justify-center lg:justify-center order-first lg:order-last">
+            <div className="relative flex justify-center lg:justify-center mt-8 lg:mt-0">
               <div className="relative">
                 {/* Phone Frame */}
                 <div className="w-64 h-[450px] sm:w-72 sm:h-[520px] bg-black rounded-[2.5rem] p-2 shadow-2xl transform hover:scale-105 transition-all duration-300">
