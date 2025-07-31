@@ -9,7 +9,7 @@ export default function Home() {
     <div className="min-h-screen bg-white">
 
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-[var(--real-green-dark)] via-[var(--real-green-medium)] to-[var(--real-green-dark)] text-white overflow-hidden min-h-[85vh] flex items-center">
+      <section className="relative bg-gradient-to-br from-[var(--real-green-dark)] via-[var(--real-green-medium)] to-[var(--real-green-dark)] text-white overflow-hidden min-h-[75vh] flex items-center">
         {/* Dynamic Background */}
         <div className="absolute inset-0">
           {/* Animated Gradient Orbs */}
@@ -55,26 +55,14 @@ export default function Home() {
           </div>
         </div>
         
-        <div className="container mx-auto px-6 py-12 lg:py-16 max-w-7xl">
+        <div className="container mx-auto px-6 py-8 lg:py-12 max-w-7xl">
           {/* Logo Section */}
-          <div className="flex justify-center mb-12">
-            <div className="relative group">
-              {/* Glow Effect */}
-              <div className="absolute inset-0 bg-[var(--real-yellow)]/20 rounded-3xl blur-xl group-hover:blur-2xl transition-all duration-500"></div>
-              
-              {/* Logo Container */}
-              <div className="relative bg-white/15 backdrop-blur-xl rounded-3xl p-6 lg:p-8 border border-white/20 shadow-2xl group-hover:bg-white/20 group-hover:scale-105 transition-all duration-500">
-                <div className="absolute inset-0 bg-gradient-to-br from-white/10 to-transparent rounded-3xl"></div>
-                <img 
-                  src={logoRRC} 
-                  alt="Rede Real Center" 
-                  className="h-20 lg:h-24 w-auto relative z-10 filter drop-shadow-2xl group-hover:drop-shadow-[0_0_20px_rgba(255,215,0,0.3)] transition-all duration-500"
-                />
-              </div>
-              
-              {/* Animated Ring */}
-              <div className="absolute inset-0 rounded-3xl border-2 border-[var(--real-yellow)]/30 animate-pulse"></div>
-            </div>
+          <div className="flex justify-center mb-6">
+            <img 
+              src={logoRRC} 
+              alt="Rede Real Center" 
+              className="h-12 lg:h-16 w-auto"
+            />
           </div>
           
           <div className="grid lg:grid-cols-2 gap-12 items-center">
