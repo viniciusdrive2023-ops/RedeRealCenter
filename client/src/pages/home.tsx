@@ -9,7 +9,7 @@ export default function Home() {
     <div className="min-h-screen bg-white">
 
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-[var(--real-green-dark)] via-[var(--real-green-medium)] to-[var(--real-green-dark)] text-white overflow-hidden min-h-screen flex items-center">
+      <section className="relative bg-gradient-to-br from-[var(--real-green-dark)] via-[var(--real-green-medium)] to-[var(--real-green-dark)] text-white overflow-hidden min-h-[85vh] flex items-center">
         {/* Dynamic Background */}
         <div className="absolute inset-0">
           {/* Animated Gradient Orbs */}
@@ -55,20 +55,20 @@ export default function Home() {
           </div>
         </div>
         
-        <div className="container mx-auto px-6 py-16 lg:py-24 max-w-7xl">
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
+        <div className="container mx-auto px-6 py-12 lg:py-16 max-w-7xl">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="text-center lg:text-left relative z-10">
               <div className="inline-block">
-                <h1 className="text-4xl lg:text-7xl font-black mb-6 leading-tight bg-gradient-to-r from-white via-white to-[var(--real-yellow)] bg-clip-text text-transparent animate-gradient bg-size-200">
+                <h1 className="text-3xl lg:text-5xl font-black mb-4 leading-tight bg-gradient-to-r from-white via-white to-[var(--real-yellow)] bg-clip-text text-transparent animate-gradient bg-size-200">
                   O jeito mais fácil de <span className="bg-gradient-to-r from-[var(--real-yellow)] to-yellow-300 bg-clip-text text-transparent">abastecer</span>, economizar e ganhar recompensas.
                 </h1>
               </div>
-              <p className="text-xl lg:text-2xl mb-8 text-white/90 leading-relaxed font-medium">
+              <p className="text-lg lg:text-xl mb-6 text-white/90 leading-relaxed font-medium">
                 Baixe o aplicativo da Rede Real Center e aproveite promoções exclusivas, cashback e muito mais.
               </p>
               
               {/* Trust Badge */}
-              <div className="flex items-center justify-center lg:justify-start space-x-6 mb-10">
+              <div className="flex items-center justify-center lg:justify-start space-x-6 mb-8">
                 <div className="flex items-center space-x-2 bg-white/10 backdrop-blur-md rounded-full px-4 py-2 border border-white/20">
                   <Download className="w-5 h-5 text-[var(--real-yellow)]" />
                   <span className="font-bold text-white">+10 mil downloads</span>
