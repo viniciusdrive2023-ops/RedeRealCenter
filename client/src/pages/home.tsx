@@ -56,56 +56,192 @@ export default function Home() {
         </div>
         
         <div className="container mx-auto px-6 py-8 lg:py-12 max-w-7xl">
-          <div className="flex flex-col lg:grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+          {/* Mobile Layout */}
+          <div className="lg:hidden flex flex-col items-center space-y-8">
+            {/* 1. Título */}
+            <div className="text-center px-4">
+              <h1 className="text-3xl sm:text-4xl font-black mb-6 leading-tight bg-gradient-to-r from-white via-white to-[var(--real-yellow)] bg-clip-text text-transparent animate-gradient bg-size-200">
+                O jeito mais fácil de <span className="bg-gradient-to-r from-[var(--real-yellow)] to-yellow-300 bg-clip-text text-transparent">abastecer</span>, economizar e ganhar recompensas.
+              </h1>
+              
+              {/* 2. Subtítulo */}
+              <p className="text-lg text-white/90 leading-relaxed font-medium mb-8">
+                Baixe o aplicativo e aproveite promoções exclusivas, cashback e muito mais.
+              </p>
+            </div>
+
+            {/* 3. Imagem do app (maior e centralizada) */}
+            <div className="relative flex justify-center w-full max-w-sm">
+              <div className="relative">
+                <div className="w-80 h-[580px] bg-black rounded-[3rem] p-3 shadow-2xl transform hover:scale-105 transition-all duration-300">
+                  <div className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden relative">
+                    {/* Notch */}
+                    <div className="absolute top-0 left-1/2 transform -translate-x-1/2 w-36 h-7 bg-black rounded-b-2xl z-10"></div>
+                    
+                    {/* Screen Content */}
+                    <div className="w-full h-full bg-gradient-to-b from-white to-gray-50 flex flex-col">
+                      {/* Status Bar */}
+                      <div className="h-14 flex items-center justify-between px-6 pt-10">
+                        <div className="text-black text-sm font-medium">9:41</div>
+                        <div className="flex items-center space-x-1">
+                          <div className="w-4 h-2 bg-black rounded-sm"></div>
+                          <div className="w-6 h-3 border border-black rounded-sm"></div>
+                        </div>
+                      </div>
+                      
+                      {/* App Header */}
+                      <div className="px-6 py-5 bg-[var(--real-green-dark)] text-white">
+                        <div className="flex items-center justify-between">
+                          <div className="flex items-center space-x-3">
+                            <div className="w-12 h-12 bg-[var(--real-yellow)] rounded-xl flex items-center justify-center">
+                              <Fuel className="text-[var(--real-green-dark)] text-xl" />
+                            </div>
+                            <div>
+                              <div className="font-bold text-xl">Rede Real Center</div>
+                              <div className="text-sm text-white/80">Olá, Maria!</div>
+                            </div>
+                          </div>
+                          <div className="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center">
+                            <User className="text-white text-lg" />
+                          </div>
+                        </div>
+                      </div>
+                      
+                      {/* Main Content */}
+                      <div className="flex-1 px-6 py-6 space-y-5">
+                        {/* Points Card */}
+                        <div className="bg-[var(--real-yellow)] rounded-2xl p-5">
+                          <div className="flex items-center justify-between">
+                            <div>
+                              <div className="text-[var(--real-green-dark)] text-sm font-medium">Seus Pontos RRC</div>
+                              <div className="text-[var(--real-green-dark)] text-3xl font-bold">1.250</div>
+                            </div>
+                            <div className="text-[var(--real-green-dark)] text-right">
+                              <div className="text-sm">Equivale a</div>
+                              <div className="text-xl font-bold">R$ 25,00</div>
+                            </div>
+                          </div>
+                        </div>
+                        
+                        {/* Quick Actions */}
+                        <div className="grid grid-cols-2 gap-4">
+                          <div className="bg-white border border-gray-200 rounded-xl p-4 shadow-sm">
+                            <div className="w-10 h-10 bg-[var(--real-green-dark)] rounded-lg flex items-center justify-center mb-3">
+                              <MapPin className="text-white text-lg" />
+                            </div>
+                            <div className="text-xs text-gray-600">Posto mais próximo</div>
+                            <div className="text-sm font-semibold text-gray-800">2.5 km</div>
+                          </div>
+                          <div className="bg-white border border-gray-200 rounded-xl p-4 shadow-sm">
+                            <div className="w-10 h-10 bg-[var(--real-green-medium)] rounded-lg flex items-center justify-center mb-3">
+                              <Gift className="text-white text-lg" />
+                            </div>
+                            <div className="text-xs text-gray-600">Ofertas</div>
+                            <div className="text-sm font-semibold text-gray-800">3 novas</div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+                {/* Floating Background Elements */}
+                <div className="absolute -z-10 top-6 -left-6 w-80 h-[580px] bg-[var(--real-yellow)]/20 rounded-[3rem] blur-2xl"></div>
+                <div className="absolute -z-20 top-12 -left-12 w-80 h-[580px] bg-[var(--real-green-medium)]/10 rounded-[3rem] blur-3xl"></div>
+              </div>
+            </div>
+
+            {/* 4. Selo de confiança (compacto) */}
+            <div className="flex flex-col sm:flex-row items-center space-y-3 sm:space-y-0 sm:space-x-6 bg-white/5 backdrop-blur-md rounded-2xl px-6 py-4 border border-white/10">
+              <div className="flex items-center space-x-2">
+                <Download className="w-5 h-5 text-[var(--real-yellow)]" />
+                <span className="font-bold text-white">+10 mil downloads</span>
+              </div>
+              <div className="flex items-center space-x-2">
+                <span className="font-bold text-[var(--real-yellow)] text-lg">4.9</span>
+                <Star className="w-5 h-5 fill-[var(--real-yellow)] text-[var(--real-yellow)]" />
+                <span className="font-bold text-white">nas lojas</span>
+              </div>
+            </div>
+            
+            {/* 5. Botões de download (bloco destacado) */}
+            <div className="w-full max-w-md">
+              <div className="bg-white/10 backdrop-blur-md rounded-3xl p-6 border border-white/20 shadow-2xl">
+                <div className="text-center mb-4">
+                  <p className="text-white font-semibold text-sm uppercase tracking-wider">Baixe agora</p>
+                </div>
+                <div className="flex flex-col gap-4">
+                  <Button className="bg-black/90 hover:bg-black text-white px-8 py-4 rounded-2xl flex items-center justify-center space-x-4 transition-all transform hover:scale-105 shadow-xl h-auto group w-full">
+                    <FaApple className="text-4xl group-hover:scale-110 transition-transform" />
+                    <div className="text-left">
+                      <div className="text-sm opacity-90">Baixar na</div>
+                      <div className="font-bold text-xl">App Store</div>
+                    </div>
+                  </Button>
+                  
+                  <Button className="bg-black/90 hover:bg-black text-white px-8 py-4 rounded-2xl flex items-center justify-center space-x-4 transition-all transform hover:scale-105 shadow-xl h-auto group w-full">
+                    <FaGooglePlay className="text-4xl group-hover:scale-110 transition-transform" />
+                    <div className="text-left">
+                      <div className="text-sm opacity-90">Disponível no</div>
+                      <div className="font-bold text-xl">Google Play</div>
+                    </div>
+                  </Button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Desktop Layout */}
+          <div className="hidden lg:grid lg:grid-cols-2 gap-12 items-center">
             <div className="text-center lg:text-left relative z-10">
               <div className="inline-block">
-                <h1 className="text-2xl sm:text-3xl lg:text-5xl font-black mb-4 leading-tight bg-gradient-to-r from-white via-white to-[var(--real-yellow)] bg-clip-text text-transparent animate-gradient bg-size-200">
+                <h1 className="text-5xl font-black mb-4 leading-tight bg-gradient-to-r from-white via-white to-[var(--real-yellow)] bg-clip-text text-transparent animate-gradient bg-size-200">
                   O jeito mais fácil de <span className="bg-gradient-to-r from-[var(--real-yellow)] to-yellow-300 bg-clip-text text-transparent">abastecer</span>, economizar e ganhar recompensas.
                 </h1>
               </div>
 
-              <p className="text-base sm:text-lg lg:text-xl mb-6 text-white/90 leading-relaxed font-medium">
+              <p className="text-xl mb-6 text-white/90 leading-relaxed font-medium">
                 Baixe o aplicativo e aproveite promoções exclusivas, cashback e muito mais.
               </p>
               
               {/* Trust Badge */}
-              <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start space-y-3 sm:space-y-0 sm:space-x-4 lg:space-x-6 mb-8">
-                <div className="flex items-center space-x-2 bg-white/10 backdrop-blur-md rounded-full px-3 sm:px-4 py-2 border border-white/20">
-                  <Download className="w-4 sm:w-5 h-4 sm:h-5 text-[var(--real-yellow)]" />
-                  <span className="font-bold text-white text-sm sm:text-base">+10 mil downloads</span>
+              <div className="flex items-center justify-start space-x-6 mb-8">
+                <div className="flex items-center space-x-2 bg-white/10 backdrop-blur-md rounded-full px-4 py-2 border border-white/20">
+                  <Download className="w-5 h-5 text-[var(--real-yellow)]" />
+                  <span className="font-bold text-white">+10 mil downloads</span>
                 </div>
-                <div className="flex items-center space-x-2 bg-white/10 backdrop-blur-md rounded-full px-3 sm:px-4 py-2 border border-white/20">
-                  <span className="font-bold text-[var(--real-yellow)] text-base sm:text-lg">4.9</span>
-                  <Star className="w-4 sm:w-5 h-4 sm:h-5 fill-[var(--real-yellow)] text-[var(--real-yellow)]" />
-                  <span className="font-bold text-white text-sm sm:text-base">nas lojas</span>
+                <div className="flex items-center space-x-2 bg-white/10 backdrop-blur-md rounded-full px-4 py-2 border border-white/20">
+                  <span className="font-bold text-[var(--real-yellow)] text-lg">4.9</span>
+                  <Star className="w-5 h-5 fill-[var(--real-yellow)] text-[var(--real-yellow)]" />
+                  <span className="font-bold text-white">nas lojas</span>
                 </div>
               </div>
               
               {/* Download Buttons */}
-              <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center lg:justify-start" id="download">
-                <Button className="bg-black/80 backdrop-blur-md hover:bg-black text-white px-6 sm:px-8 py-3 sm:py-4 rounded-2xl flex items-center space-x-3 sm:space-x-4 transition-all transform hover:scale-105 shadow-2xl border border-white/20 h-auto group w-full sm:w-auto">
-                  <FaApple className="text-2xl sm:text-3xl group-hover:scale-110 transition-transform" />
+              <div className="flex gap-6 justify-start" id="download">
+                <Button className="bg-black/80 backdrop-blur-md hover:bg-black text-white px-8 py-4 rounded-2xl flex items-center space-x-4 transition-all transform hover:scale-105 shadow-2xl border border-white/20 h-auto group">
+                  <FaApple className="text-3xl group-hover:scale-110 transition-transform" />
                   <div className="text-left">
-                    <div className="text-xs sm:text-sm opacity-90">Baixar na</div>
-                    <div className="font-bold text-base sm:text-lg">App Store</div>
+                    <div className="text-sm opacity-90">Baixar na</div>
+                    <div className="font-bold text-lg">App Store</div>
                   </div>
                 </Button>
                 
-                <Button className="bg-black/80 backdrop-blur-md hover:bg-black text-white px-6 sm:px-8 py-3 sm:py-4 rounded-2xl flex items-center space-x-3 sm:space-x-4 transition-all transform hover:scale-105 shadow-2xl border border-white/20 h-auto group w-full sm:w-auto">
-                  <FaGooglePlay className="text-2xl sm:text-3xl group-hover:scale-110 transition-transform" />
+                <Button className="bg-black/80 backdrop-blur-md hover:bg-black text-white px-8 py-4 rounded-2xl flex items-center space-x-4 transition-all transform hover:scale-105 shadow-2xl border border-white/20 h-auto group">
+                  <FaGooglePlay className="text-3xl group-hover:scale-110 transition-transform" />
                   <div className="text-left">
-                    <div className="text-xs sm:text-sm opacity-90">Disponível no</div>
-                    <div className="font-bold text-base sm:text-lg">Google Play</div>
+                    <div className="text-sm opacity-90">Disponível no</div>
+                    <div className="font-bold text-lg">Google Play</div>
                   </div>
                 </Button>
               </div>
             </div>
             
-            {/* Phone Mockup */}
-            <div className="relative flex justify-center lg:justify-center mt-8 lg:mt-0">
+            {/* Phone Mockup Desktop */}
+            <div className="relative flex justify-center">
               <div className="relative">
                 {/* Phone Frame */}
-                <div className="w-64 h-[450px] sm:w-72 sm:h-[520px] bg-black rounded-[2.5rem] p-2 shadow-2xl transform hover:scale-105 transition-all duration-300">
+                <div className="w-72 h-[520px] bg-black rounded-[2.5rem] p-2 shadow-2xl transform hover:scale-105 transition-all duration-300">
                   <div className="w-full h-full bg-white rounded-[2rem] overflow-hidden relative">
                     {/* Notch */}
                     <div className="absolute top-0 left-1/2 transform -translate-x-1/2 w-32 h-6 bg-black rounded-b-2xl z-10"></div>
