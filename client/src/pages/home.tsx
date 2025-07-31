@@ -5,42 +5,8 @@ import { Fuel, Gift, MapPin, Download, UserPlus, Trophy, Shield, Smartphone, Sta
 import logoRRC from "@assets/fundo transparente_1754000771639.png";
 
 export default function Home() {
-  const scrollToSection = (sectionId: string) => {
-    const element = document.getElementById(sectionId);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
-
   return (
     <div className="min-h-screen bg-white">
-      {/* Header */}
-      <header className="bg-white shadow-sm sticky top-0 z-50">
-        <div className="container mx-auto px-6 py-4 flex items-center justify-between max-w-7xl">
-          <div className="flex items-center space-x-3">
-            <img 
-              src={logoRRC} 
-              alt="Rede Real Center" 
-              className="h-12 w-auto"
-              onError={(e) => {
-                e.currentTarget.style.display = 'none';
-                const nextEl = e.currentTarget.nextElementSibling as HTMLElement;
-                if (nextEl) nextEl.style.display = 'flex';
-              }}
-            />
-            <div className="hidden h-12 w-12 bg-[var(--real-green-dark)] rounded-lg items-center justify-center">
-              <Fuel className="text-[var(--real-yellow)] text-xl" />
-            </div>
-            <span className="text-xl font-bold text-[var(--real-green-dark)]">Rede Real Center</span>
-          </div>
-          <Button 
-            className="bg-real-yellow hover:bg-yellow-400 real-green-dark font-semibold px-6 py-2 rounded-full transition-colors"
-            onClick={() => scrollToSection('download')}
-          >
-            Baixar App
-          </Button>
-        </div>
-      </header>
 
       {/* Hero Section */}
       <section className="relative bg-gradient-to-br from-[var(--real-green-dark)] via-[var(--real-green-medium)] to-[var(--real-green-dark)] text-white overflow-hidden min-h-screen flex items-center">
