@@ -10,68 +10,91 @@ export default function Home() {
 
       {/* Hero Section */}
       <section className="relative bg-gradient-to-br from-[var(--real-green-dark)] via-[var(--real-green-medium)] to-[var(--real-green-dark)] text-white overflow-hidden min-h-screen flex items-center">
-        {/* Animated Background Elements */}
-        <div className="absolute inset-0 opacity-10">
-          <div className="absolute top-20 left-10 w-32 h-32 border border-white/20 rounded-full animate-pulse"></div>
-          <div className="absolute bottom-20 right-10 w-24 h-24 border border-white/20 rounded-full animate-pulse delay-1000"></div>
-          <div className="absolute top-1/2 left-1/4 w-16 h-16 border border-white/20 rounded-full animate-pulse delay-500"></div>
-          <div className="absolute top-1/3 right-1/3 w-20 h-20 border border-[var(--real-yellow)]/30 rounded-full animate-pulse delay-300"></div>
-          <div className="absolute bottom-1/3 left-1/2 w-12 h-12 border border-white/30 rounded-full animate-pulse delay-700"></div>
-        </div>
-        
-        {/* Floating Icons */}
-        <div className="absolute inset-0 pointer-events-none">
-          <div className="absolute top-1/4 left-1/6 animate-bounce delay-1000">
-            <div className="w-8 h-8 bg-[var(--real-yellow)]/20 rounded-lg flex items-center justify-center">
-              <Fuel className="text-white text-sm" />
+        {/* Dynamic Background */}
+        <div className="absolute inset-0">
+          {/* Animated Gradient Orbs */}
+          <div className="absolute top-20 left-20 w-96 h-96 bg-[var(--real-yellow)]/20 rounded-full blur-3xl animate-pulse"></div>
+          <div className="absolute bottom-32 right-20 w-80 h-80 bg-white/10 rounded-full blur-3xl animate-pulse delay-1000"></div>
+          <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-[var(--real-green-medium)]/30 rounded-full blur-2xl animate-pulse delay-500"></div>
+          
+          {/* Geometric Shapes */}
+          <div className="absolute top-32 right-32 w-20 h-20 border-2 border-[var(--real-yellow)]/30 rotate-45 animate-spin-slow"></div>
+          <div className="absolute bottom-40 left-40 w-16 h-16 bg-white/10 transform rotate-12 animate-bounce delay-700"></div>
+          
+          {/* Grid Pattern */}
+          <div className="absolute inset-0 opacity-5">
+            <div className="grid grid-cols-12 h-full">
+              {Array.from({ length: 12 }).map((_, i) => (
+                <div key={i} className="border-r border-white/20"></div>
+              ))}
             </div>
           </div>
-          <div className="absolute top-2/3 right-1/5 animate-bounce delay-1500">
-            <div className="w-8 h-8 bg-white/20 rounded-lg flex items-center justify-center">
-              <Gift className="text-[var(--real-yellow)] text-sm" />
+        </div>
+        
+        {/* Floating Elements */}
+        <div className="absolute inset-0 pointer-events-none">
+          <div className="absolute top-1/4 left-1/6 animate-float">
+            <div className="w-12 h-12 bg-gradient-to-br from-[var(--real-yellow)] to-yellow-300 rounded-2xl flex items-center justify-center shadow-lg backdrop-blur-sm">
+              <Fuel className="text-[var(--real-green-dark)] text-lg" />
+            </div>
+          </div>
+          <div className="absolute top-2/3 right-1/5 animate-float delay-1000">
+            <div className="w-12 h-12 bg-white/20 backdrop-blur-md rounded-2xl flex items-center justify-center shadow-lg border border-white/30">
+              <Gift className="text-[var(--real-yellow)] text-lg" />
+            </div>
+          </div>
+          <div className="absolute bottom-1/4 left-1/4 animate-float delay-500">
+            <div className="w-10 h-10 bg-gradient-to-br from-white/20 to-white/10 backdrop-blur-sm rounded-xl flex items-center justify-center shadow-lg">
+              <MapPin className="text-[var(--real-yellow)] text-sm" />
+            </div>
+          </div>
+          <div className="absolute top-1/3 right-1/4 animate-float delay-1500">
+            <div className="w-14 h-14 bg-gradient-to-br from-[var(--real-green-medium)] to-[var(--real-green-dark)] rounded-2xl flex items-center justify-center shadow-xl">
+              <Star className="text-[var(--real-yellow)] text-lg fill-current" />
             </div>
           </div>
         </div>
         
         <div className="container mx-auto px-6 py-16 lg:py-24 max-w-7xl">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
-            <div className="text-center lg:text-left">
-              <h1 className="text-4xl lg:text-6xl font-bold mb-6 leading-tight">
-                O jeito mais fácil de <span className="real-yellow">abastecer</span>, economizar e ganhar recompensas.
-              </h1>
-              <p className="text-xl lg:text-2xl mb-8 text-white/90 leading-relaxed">
+            <div className="text-center lg:text-left relative z-10">
+              <div className="inline-block">
+                <h1 className="text-4xl lg:text-7xl font-black mb-6 leading-tight bg-gradient-to-r from-white via-white to-[var(--real-yellow)] bg-clip-text text-transparent animate-gradient bg-size-200">
+                  O jeito mais fácil de <span className="bg-gradient-to-r from-[var(--real-yellow)] to-yellow-300 bg-clip-text text-transparent">abastecer</span>, economizar e ganhar recompensas.
+                </h1>
+              </div>
+              <p className="text-xl lg:text-2xl mb-8 text-white/90 leading-relaxed font-medium">
                 Baixe o aplicativo da Rede Real Center e aproveite promoções exclusivas, cashback e muito mais.
               </p>
               
               {/* Trust Badge */}
-              <div className="flex items-center justify-center lg:justify-start space-x-4 mb-8 real-yellow">
-                <div className="flex items-center space-x-1">
-                  <Download className="w-4 h-4" />
-                  <span className="font-semibold">+10 mil downloads</span>
+              <div className="flex items-center justify-center lg:justify-start space-x-6 mb-10">
+                <div className="flex items-center space-x-2 bg-white/10 backdrop-blur-md rounded-full px-4 py-2 border border-white/20">
+                  <Download className="w-5 h-5 text-[var(--real-yellow)]" />
+                  <span className="font-bold text-white">+10 mil downloads</span>
                 </div>
-                <div className="w-1 h-1 bg-[var(--real-yellow)] rounded-full"></div>
-                <div className="flex items-center space-x-1">
-                  <span className="font-semibold">4.9</span>
-                  <Star className="w-4 h-4 fill-current" />
-                  <span className="font-semibold">nas lojas</span>
+                <div className="flex items-center space-x-2 bg-white/10 backdrop-blur-md rounded-full px-4 py-2 border border-white/20">
+                  <span className="font-bold text-[var(--real-yellow)] text-lg">4.9</span>
+                  <Star className="w-5 h-5 fill-[var(--real-yellow)] text-[var(--real-yellow)]" />
+                  <span className="font-bold text-white">nas lojas</span>
                 </div>
               </div>
               
               {/* Download Buttons */}
-              <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start" id="download">
-                <Button className="bg-black hover:bg-gray-800 text-white px-6 py-3 rounded-xl flex items-center space-x-3 transition-colors h-auto">
-                  <FaApple className="text-2xl" />
+              <div className="flex flex-col sm:flex-row gap-6 justify-center lg:justify-start" id="download">
+                <Button className="bg-black/80 backdrop-blur-md hover:bg-black text-white px-8 py-4 rounded-2xl flex items-center space-x-4 transition-all transform hover:scale-105 shadow-2xl border border-white/20 h-auto group">
+                  <FaApple className="text-3xl group-hover:scale-110 transition-transform" />
                   <div className="text-left">
-                    <div className="text-xs opacity-90">Baixar na</div>
-                    <div className="font-semibold">App Store</div>
+                    <div className="text-sm opacity-90">Baixar na</div>
+                    <div className="font-bold text-lg">App Store</div>
                   </div>
                 </Button>
                 
-                <Button className="bg-black hover:bg-gray-800 text-white px-6 py-3 rounded-xl flex items-center space-x-3 transition-colors h-auto">
-                  <FaGooglePlay className="text-2xl" />
+                <Button className="bg-black/80 backdrop-blur-md hover:bg-black text-white px-8 py-4 rounded-2xl flex items-center space-x-4 transition-all transform hover:scale-105 shadow-2xl border border-white/20 h-auto group">
+                  <FaGooglePlay className="text-3xl group-hover:scale-110 transition-transform" />
                   <div className="text-left">
-                    <div className="text-xs opacity-90">Disponível no</div>
-                    <div className="font-semibold">Google Play</div>
+                    <div className="text-sm opacity-90">Disponível no</div>
+                    <div className="font-bold text-lg">Google Play</div>
                   </div>
                 </Button>
               </div>
@@ -163,49 +186,61 @@ export default function Home() {
       </section>
 
       {/* Benefits Section */}
-      <section className="py-16 lg:py-24 bg-[var(--real-gray)]/30">
-        <div className="container mx-auto px-6 max-w-7xl">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl lg:text-5xl font-bold real-green-dark mb-6">
-              Vantagens exclusivas do nosso app
+      <section className="py-20 lg:py-32 bg-gradient-to-br from-gray-50 via-white to-[var(--real-gray)]/20 relative overflow-hidden">
+        {/* Background Elements */}
+        <div className="absolute inset-0 opacity-30">
+          <div className="absolute top-20 right-20 w-72 h-72 bg-[var(--real-yellow)]/10 rounded-full blur-3xl"></div>
+          <div className="absolute bottom-20 left-20 w-64 h-64 bg-[var(--real-green-medium)]/10 rounded-full blur-2xl"></div>
+        </div>
+        
+        <div className="container mx-auto px-6 max-w-7xl relative z-10">
+          <div className="text-center mb-20">
+            <div className="inline-block mb-4 px-4 py-2 bg-[var(--real-yellow)]/20 rounded-full border border-[var(--real-yellow)]/30">
+              <span className="text-[var(--real-green-dark)] font-semibold text-sm uppercase tracking-wider">Vantagens Exclusivas</span>
+            </div>
+            <h2 className="text-4xl lg:text-6xl font-black real-green-dark mb-6 leading-tight">
+              Por que escolher o <span className="bg-gradient-to-r from-[var(--real-green-dark)] to-[var(--real-green-medium)] bg-clip-text text-transparent">Rede Real Center</span>?
             </h2>
-            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              Descubra os benefícios que só o app da Rede Real Center oferece para você
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+              Descubra os benefícios que só o app da Rede Real Center oferece para você economizar mais a cada abastecimento
             </p>
           </div>
           
-          <div className="grid md:grid-cols-3 gap-8">
-            <Card className="shadow-lg hover:shadow-xl transition-shadow text-center group">
-              <CardContent className="p-8">
-                <div className="w-16 h-16 bg-real-green-dark rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
-                  <Fuel className="text-white text-2xl" />
+          <div className="grid md:grid-cols-3 gap-8 lg:gap-12">
+            <Card className="bg-white/70 backdrop-blur-sm border-0 shadow-2xl hover:shadow-3xl transition-all duration-500 text-center group hover:-translate-y-2 relative overflow-hidden">
+              <div className="absolute inset-0 bg-gradient-to-br from-[var(--real-green-dark)]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+              <CardContent className="p-10 relative z-10">
+                <div className="w-20 h-20 bg-gradient-to-br from-[var(--real-green-dark)] to-[var(--real-green-medium)] rounded-3xl flex items-center justify-center mx-auto mb-8 group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 shadow-xl">
+                  <Fuel className="text-white text-3xl" />
                 </div>
-                <h3 className="text-2xl font-bold real-green-dark mb-4">⛽ Abasteça com desconto</h3>
-                <p className="text-gray-600 leading-relaxed">
+                <h3 className="text-2xl font-black real-green-dark mb-6">Abasteça com desconto</h3>
+                <p className="text-gray-600 leading-relaxed text-lg">
                   Ganhe descontos exclusivos a cada abastecimento e economize ainda mais no combustível.
                 </p>
               </CardContent>
             </Card>
             
-            <Card className="shadow-lg hover:shadow-xl transition-shadow text-center group">
-              <CardContent className="p-8">
-                <div className="w-16 h-16 bg-real-yellow rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
-                  <Gift className="real-green-dark text-2xl" />
+            <Card className="bg-white/70 backdrop-blur-sm border-0 shadow-2xl hover:shadow-3xl transition-all duration-500 text-center group hover:-translate-y-2 relative overflow-hidden">
+              <div className="absolute inset-0 bg-gradient-to-br from-[var(--real-yellow)]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+              <CardContent className="p-10 relative z-10">
+                <div className="w-20 h-20 bg-gradient-to-br from-[var(--real-yellow)] to-yellow-300 rounded-3xl flex items-center justify-center mx-auto mb-8 group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 shadow-xl">
+                  <Gift className="text-[var(--real-green-dark)] text-3xl" />
                 </div>
-                <h3 className="text-2xl font-bold real-green-dark mb-4">🎁 Ganhe recompensas exclusivas</h3>
-                <p className="text-gray-600 leading-relaxed">
+                <h3 className="text-2xl font-black real-green-dark mb-6">Ganhe recompensas exclusivas</h3>
+                <p className="text-gray-600 leading-relaxed text-lg">
                   Acumule pontos e troque por prêmios, produtos gratuitos e vantagens especiais.
                 </p>
               </CardContent>
             </Card>
             
-            <Card className="shadow-lg hover:shadow-xl transition-shadow text-center group">
-              <CardContent className="p-8">
-                <div className="w-16 h-16 bg-real-green-medium rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
-                  <MapPin className="text-white text-2xl" />
+            <Card className="bg-white/70 backdrop-blur-sm border-0 shadow-2xl hover:shadow-3xl transition-all duration-500 text-center group hover:-translate-y-2 relative overflow-hidden">
+              <div className="absolute inset-0 bg-gradient-to-br from-[var(--real-green-medium)]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+              <CardContent className="p-10 relative z-10">
+                <div className="w-20 h-20 bg-gradient-to-br from-[var(--real-green-medium)] to-[var(--real-green-dark)] rounded-3xl flex items-center justify-center mx-auto mb-8 group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 shadow-xl">
+                  <MapPin className="text-white text-3xl" />
                 </div>
-                <h3 className="text-2xl font-bold real-green-dark mb-4">📍 Encontre o posto mais próximo</h3>
-                <p className="text-gray-600 leading-relaxed">
+                <h3 className="text-2xl font-black real-green-dark mb-6">Encontre o posto mais próximo</h3>
+                <p className="text-gray-600 leading-relaxed text-lg">
                   Localize rapidamente o posto Real Center mais próximo de você com facilidade.
                 </p>
               </CardContent>
