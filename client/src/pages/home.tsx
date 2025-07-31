@@ -1,0 +1,399 @@
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { FaApple, FaGooglePlay, FaInstagram, FaFacebook, FaTwitter, FaLinkedin } from "react-icons/fa";
+import { Fuel, Gift, MapPin, Download, UserPlus, Trophy, Shield, Smartphone, Star, User } from "lucide-react";
+
+export default function Home() {
+  const scrollToSection = (sectionId: string) => {
+    const element = document.getElementById(sectionId);
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
+  return (
+    <div className="min-h-screen bg-white">
+      {/* Header */}
+      <header className="bg-white shadow-sm sticky top-0 z-50">
+        <div className="container mx-auto px-4 py-4 flex items-center justify-between">
+          <div className="flex items-center space-x-2">
+            <div className="w-10 h-10 bg-real-green-dark rounded-lg flex items-center justify-center">
+              <Fuel className="text-white text-lg" />
+            </div>
+            <span className="text-xl font-bold real-green-dark">Rede Real Center</span>
+          </div>
+          <Button 
+            className="bg-real-yellow hover:bg-yellow-400 real-green-dark font-semibold px-6 py-2 rounded-full transition-colors"
+            onClick={() => scrollToSection('download')}
+          >
+            Baixar App
+          </Button>
+        </div>
+      </header>
+
+      {/* Hero Section */}
+      <section className="relative bg-gradient-to-br from-[var(--real-green-dark)] via-[var(--real-green-medium)] to-[var(--real-green-dark)] text-white overflow-hidden">
+        <div className="absolute inset-0 opacity-10">
+          <div className="absolute top-20 left-10 w-32 h-32 border border-white/20 rounded-full"></div>
+          <div className="absolute bottom-20 right-10 w-24 h-24 border border-white/20 rounded-full"></div>
+          <div className="absolute top-1/2 left-1/4 w-16 h-16 border border-white/20 rounded-full"></div>
+        </div>
+        
+        <div className="container mx-auto px-4 py-16 lg:py-24">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div className="text-center lg:text-left">
+              <h1 className="text-4xl lg:text-6xl font-bold mb-6 leading-tight">
+                O jeito mais fácil de <span className="real-yellow">abastecer</span>, economizar e ganhar recompensas.
+              </h1>
+              <p className="text-xl lg:text-2xl mb-8 text-white/90 leading-relaxed">
+                Baixe o aplicativo da Rede Real Center e aproveite promoções exclusivas, cashback e muito mais.
+              </p>
+              
+              {/* Trust Badge */}
+              <div className="flex items-center justify-center lg:justify-start space-x-4 mb-8 real-yellow">
+                <div className="flex items-center space-x-1">
+                  <Download className="w-4 h-4" />
+                  <span className="font-semibold">+10 mil downloads</span>
+                </div>
+                <div className="w-1 h-1 bg-[var(--real-yellow)] rounded-full"></div>
+                <div className="flex items-center space-x-1">
+                  <span className="font-semibold">4.9</span>
+                  <Star className="w-4 h-4 fill-current" />
+                  <span className="font-semibold">nas lojas</span>
+                </div>
+              </div>
+              
+              {/* Download Buttons */}
+              <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start" id="download">
+                <Button className="bg-black hover:bg-gray-800 text-white px-6 py-3 rounded-xl flex items-center space-x-3 transition-colors h-auto">
+                  <FaApple className="text-2xl" />
+                  <div className="text-left">
+                    <div className="text-xs opacity-90">Baixar na</div>
+                    <div className="font-semibold">App Store</div>
+                  </div>
+                </Button>
+                
+                <Button className="bg-black hover:bg-gray-800 text-white px-6 py-3 rounded-xl flex items-center space-x-3 transition-colors h-auto">
+                  <FaGooglePlay className="text-2xl" />
+                  <div className="text-left">
+                    <div className="text-xs opacity-90">Disponível no</div>
+                    <div className="font-semibold">Google Play</div>
+                  </div>
+                </Button>
+              </div>
+            </div>
+            
+            {/* Phone Mockup */}
+            <div className="relative flex justify-center">
+              <div className="w-80 h-96 bg-gray-200 rounded-3xl shadow-2xl flex items-center justify-center">
+                <div className="text-gray-500 text-center">
+                  <Smartphone className="w-16 h-16 mx-auto mb-4" />
+                  <p className="text-sm">App Rede Real Center</p>
+                </div>
+              </div>
+              <div className="absolute -z-10 top-8 left-8 w-80 h-96 bg-[var(--real-yellow)]/20 rounded-3xl blur-xl"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Benefits Section */}
+      <section className="py-16 lg:py-24 bg-[var(--real-gray)]/30">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl lg:text-5xl font-bold real-green-dark mb-6">
+              Por que escolher o nosso app?
+            </h2>
+            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+              Descubra as vantagens exclusivas que só o app da Rede Real Center oferece
+            </p>
+          </div>
+          
+          <div className="grid md:grid-cols-3 gap-8">
+            <Card className="shadow-lg hover:shadow-xl transition-shadow text-center group">
+              <CardContent className="p-8">
+                <div className="w-16 h-16 bg-real-green-dark rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                  <Fuel className="text-white text-2xl" />
+                </div>
+                <h3 className="text-2xl font-bold real-green-dark mb-4">Abasteça com desconto</h3>
+                <p className="text-gray-600 leading-relaxed">
+                  Ganhe descontos exclusivos a cada abastecimento e economize ainda mais no combustível.
+                </p>
+              </CardContent>
+            </Card>
+            
+            <Card className="shadow-lg hover:shadow-xl transition-shadow text-center group">
+              <CardContent className="p-8">
+                <div className="w-16 h-16 bg-real-yellow rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                  <Gift className="real-green-dark text-2xl" />
+                </div>
+                <h3 className="text-2xl font-bold real-green-dark mb-4">Ganhe recompensas exclusivas</h3>
+                <p className="text-gray-600 leading-relaxed">
+                  Acumule pontos e troque por prêmios, produtos gratuitos e vantagens especiais.
+                </p>
+              </CardContent>
+            </Card>
+            
+            <Card className="shadow-lg hover:shadow-xl transition-shadow text-center group">
+              <CardContent className="p-8">
+                <div className="w-16 h-16 bg-real-green-medium rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                  <MapPin className="text-white text-2xl" />
+                </div>
+                <h3 className="text-2xl font-bold real-green-dark mb-4">Encontre o posto mais próximo</h3>
+                <p className="text-gray-600 leading-relaxed">
+                  Localize rapidamente o posto Real Center mais próximo de você com facilidade.
+                </p>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* How It Works Section */}
+      <section className="py-16 lg:py-24 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl lg:text-5xl font-bold real-green-dark mb-6">
+              Como funciona?
+            </h2>
+            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+              Em apenas 4 passos simples você já estará economizando
+            </p>
+          </div>
+          
+          <div className="grid md:grid-cols-4 gap-8">
+            <div className="text-center group">
+              <div className="relative mb-6">
+                <div className="w-20 h-20 bg-real-yellow rounded-full flex items-center justify-center mx-auto shadow-lg group-hover:scale-110 transition-transform">
+                  <Download className="real-green-dark text-2xl" />
+                </div>
+                <div className="absolute -top-2 -right-2 w-8 h-8 bg-real-green-dark text-white rounded-full flex items-center justify-center text-sm font-bold">1</div>
+              </div>
+              <h3 className="text-xl font-bold real-green-dark mb-3">Baixe o app</h3>
+              <p className="text-gray-600">Faça o download gratuito na App Store ou Google Play</p>
+            </div>
+            
+            <div className="text-center group">
+              <div className="relative mb-6">
+                <div className="w-20 h-20 bg-real-yellow rounded-full flex items-center justify-center mx-auto shadow-lg group-hover:scale-110 transition-transform">
+                  <UserPlus className="real-green-dark text-2xl" />
+                </div>
+                <div className="absolute -top-2 -right-2 w-8 h-8 bg-real-green-dark text-white rounded-full flex items-center justify-center text-sm font-bold">2</div>
+              </div>
+              <h3 className="text-xl font-bold real-green-dark mb-3">Cadastre-se</h3>
+              <p className="text-gray-600">Crie sua conta rapidamente com seus dados básicos</p>
+            </div>
+            
+            <div className="text-center group">
+              <div className="relative mb-6">
+                <div className="w-20 h-20 bg-real-yellow rounded-full flex items-center justify-center mx-auto shadow-lg group-hover:scale-110 transition-transform">
+                  <Fuel className="real-green-dark text-2xl" />
+                </div>
+                <div className="absolute -top-2 -right-2 w-8 h-8 bg-real-green-dark text-white rounded-full flex items-center justify-center text-sm font-bold">3</div>
+              </div>
+              <h3 className="text-xl font-bold real-green-dark mb-3">Abasteça e acumule</h3>
+              <p className="text-gray-600">A cada abastecimento você ganha pontos e descontos</p>
+            </div>
+            
+            <div className="text-center group">
+              <div className="relative mb-6">
+                <div className="w-20 h-20 bg-real-yellow rounded-full flex items-center justify-center mx-auto shadow-lg group-hover:scale-110 transition-transform">
+                  <Trophy className="real-green-dark text-2xl" />
+                </div>
+                <div className="absolute -top-2 -right-2 w-8 h-8 bg-real-green-dark text-white rounded-full flex items-center justify-center text-sm font-bold">4</div>
+              </div>
+              <h3 className="text-xl font-bold real-green-dark mb-3">Troque por vantagens</h3>
+              <p className="text-gray-600">Use seus pontos em promoções e produtos exclusivos</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Testimonials Section */}
+      <section className="py-16 lg:py-24 bg-gradient-to-r from-[var(--real-green-dark)] to-[var(--real-green-medium)] text-white">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl lg:text-5xl font-bold mb-6">
+              O que nossos clientes dizem
+            </h2>
+            <p className="text-xl text-white/90 max-w-2xl mx-auto">
+              Milhares de pessoas já economizam com o nosso app
+            </p>
+          </div>
+          
+          <div className="grid md:grid-cols-3 gap-8">
+            <Card className="bg-white/10 backdrop-blur-sm border border-white/20">
+              <CardContent className="p-8">
+                <div className="flex items-center mb-4">
+                  <div className="flex real-yellow">
+                    {[...Array(5)].map((_, i) => (
+                      <Star key={i} className="w-4 h-4 fill-current" />
+                    ))}
+                  </div>
+                </div>
+                <p className="text-lg mb-6 leading-relaxed">
+                  "App leve, rápido e cheio de promoções. Nota 10! Já economizei muito desde que comecei a usar."
+                </p>
+                <div className="flex items-center">
+                  <div className="w-12 h-12 bg-real-yellow rounded-full flex items-center justify-center mr-4">
+                    <User className="real-green-dark" />
+                  </div>
+                  <div>
+                    <div className="font-semibold">Maria Silva</div>
+                    <div className="text-white/70 text-sm">Cliente desde 2023</div>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+            
+            <Card className="bg-white/10 backdrop-blur-sm border border-white/20">
+              <CardContent className="p-8">
+                <div className="flex items-center mb-4">
+                  <div className="flex real-yellow">
+                    {[...Array(5)].map((_, i) => (
+                      <Star key={i} className="w-4 h-4 fill-current" />
+                    ))}
+                  </div>
+                </div>
+                <p className="text-lg mb-6 leading-relaxed">
+                  "Muito mais fácil acompanhar os descontos e abastecer com economia. Recomendo para todos!"
+                </p>
+                <div className="flex items-center">
+                  <div className="w-12 h-12 bg-real-yellow rounded-full flex items-center justify-center mr-4">
+                    <User className="real-green-dark" />
+                  </div>
+                  <div>
+                    <div className="font-semibold">João Santos</div>
+                    <div className="text-white/70 text-sm">Cliente desde 2022</div>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+            
+            <Card className="bg-white/10 backdrop-blur-sm border border-white/20">
+              <CardContent className="p-8">
+                <div className="flex items-center mb-4">
+                  <div className="flex real-yellow">
+                    {[...Array(5)].map((_, i) => (
+                      <Star key={i} className="w-4 h-4 fill-current" />
+                    ))}
+                  </div>
+                </div>
+                <p className="text-lg mb-6 leading-relaxed">
+                  "Interface simples e intuitiva. As recompensas são incríveis e uso os pontos toda semana!"
+                </p>
+                <div className="flex items-center">
+                  <div className="w-12 h-12 bg-real-yellow rounded-full flex items-center justify-center mr-4">
+                    <User className="real-green-dark" />
+                  </div>
+                  <div>
+                    <div className="font-semibold">Ana Costa</div>
+                    <div className="text-white/70 text-sm">Cliente desde 2023</div>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* Final CTA Section */}
+      <section className="py-16 lg:py-24 bg-real-yellow">
+        <div className="container mx-auto px-4 text-center">
+          <div className="max-w-4xl mx-auto">
+            <h2 className="text-3xl lg:text-5xl font-bold real-green-dark mb-6">
+              Comece a economizar agora mesmo.
+            </h2>
+            <p className="text-xl lg:text-2xl text-[var(--real-green-dark)]/80 mb-12">
+              Baixe o app da Rede Real Center e aproveite todas as vantagens exclusivas.
+            </p>
+            
+            <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
+              <Button className="bg-black hover:bg-gray-800 text-white px-8 py-4 rounded-xl flex items-center space-x-4 transition-all transform hover:scale-105 shadow-lg h-auto">
+                <FaApple className="text-3xl" />
+                <div className="text-left">
+                  <div className="text-sm opacity-90">Baixar na</div>
+                  <div className="font-bold text-lg">App Store</div>
+                </div>
+              </Button>
+              
+              <Button className="bg-black hover:bg-gray-800 text-white px-8 py-4 rounded-xl flex items-center space-x-4 transition-all transform hover:scale-105 shadow-lg h-auto">
+                <FaGooglePlay className="text-3xl" />
+                <div className="text-left">
+                  <div className="text-sm opacity-90">Disponível no</div>
+                  <div className="font-bold text-lg">Google Play</div>
+                </div>
+              </Button>
+            </div>
+            
+            <div className="mt-12 flex flex-wrap justify-center items-center gap-8 text-[var(--real-green-dark)]/70">
+              <div className="flex items-center space-x-2">
+                <Shield className="w-4 h-4" />
+                <span className="font-medium">100% Seguro</span>
+              </div>
+              <div className="flex items-center space-x-2">
+                <Download className="w-4 h-4" />
+                <span className="font-medium">Download Gratuito</span>
+              </div>
+              <div className="flex items-center space-x-2">
+                <Smartphone className="w-4 h-4" />
+                <span className="font-medium">iOS & Android</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-real-green-dark text-white py-12">
+        <div className="container mx-auto px-4">
+          <div className="grid md:grid-cols-4 gap-8 mb-8">
+            <div className="md:col-span-2">
+              <div className="flex items-center space-x-2 mb-4">
+                <div className="w-10 h-10 bg-real-yellow rounded-lg flex items-center justify-center">
+                  <Fuel className="real-green-dark text-lg" />
+                </div>
+                <span className="text-2xl font-bold">Rede Real Center</span>
+              </div>
+              <p className="text-white/80 leading-relaxed max-w-md">
+                A maior rede de postos de combustível do Brasil. Abasteça com qualidade, economize com inteligência.
+              </p>
+            </div>
+            
+            <div>
+              <h3 className="font-bold text-lg mb-4">Links Úteis</h3>
+              <ul className="space-y-2 text-white/80">
+                <li><a href="#" className="hover:text-[var(--real-yellow)] transition-colors">Termos de Uso</a></li>
+                <li><a href="#" className="hover:text-[var(--real-yellow)] transition-colors">Política de Privacidade</a></li>
+                <li><a href="#" className="hover:text-[var(--real-yellow)] transition-colors">Suporte</a></li>
+                <li><a href="#" className="hover:text-[var(--real-yellow)] transition-colors">FAQ</a></li>
+              </ul>
+            </div>
+            
+            <div>
+              <h3 className="font-bold text-lg mb-4">Siga-nos</h3>
+              <div className="flex space-x-4">
+                <a href="#" className="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-real-yellow hover:text-[var(--real-green-dark)] transition-all">
+                  <FaInstagram />
+                </a>
+                <a href="#" className="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-real-yellow hover:text-[var(--real-green-dark)] transition-all">
+                  <FaFacebook />
+                </a>
+                <a href="#" className="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-real-yellow hover:text-[var(--real-green-dark)] transition-all">
+                  <FaTwitter />
+                </a>
+                <a href="#" className="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-real-yellow hover:text-[var(--real-green-dark)] transition-all">
+                  <FaLinkedin />
+                </a>
+              </div>
+            </div>
+          </div>
+          
+          <div className="border-t border-white/20 pt-8 text-center text-white/60">
+            <p>&copy; 2024 Rede Real Center. Todos os direitos reservados.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  );
+}
