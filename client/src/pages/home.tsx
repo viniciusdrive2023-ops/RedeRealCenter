@@ -70,66 +70,39 @@ export default function Home() {
               </p>
             </div>
 
-            {/* 3. Problema → Solução */}
-            <div className="text-center max-w-lg mx-auto">
-              {/* Problema */}
-              <div className="bg-red-500/20 backdrop-blur-md rounded-2xl p-6 border border-red-400/30 shadow-xl mb-6">
-                <div className="text-red-200 text-lg font-semibold mb-2">😤 Cansado de pagar caro no combustível?</div>
-                <div className="text-red-100 text-sm">Sem descontos, sem cashback, sem vantagens...</div>
+            {/* 3. Benefícios Visuais Simples */}
+            <div className="text-center max-w-2xl mx-auto">
+              {/* Destaque Principal */}
+              <div className="bg-white/15 backdrop-blur-md rounded-3xl p-8 mb-8 border border-white/20 shadow-2xl">
+                <div className="text-[var(--real-yellow)] text-6xl font-black mb-4">R$ 150</div>
+                <div className="text-white text-xl font-bold mb-2">economia média por mês</div>
+                <div className="text-white/80 text-sm">com o app Rede Real Center</div>
               </div>
               
-              {/* Seta */}
-              <div className="flex justify-center mb-6">
-                <div className="w-12 h-12 bg-[var(--real-yellow)] rounded-full flex items-center justify-center animate-bounce">
-                  <span className="text-[var(--real-green-dark)] text-2xl font-bold">↓</span>
-                </div>
-              </div>
-              
-              {/* Solução */}
-              <div className="bg-white/10 backdrop-blur-md rounded-3xl p-8 border border-white/20 shadow-2xl">
-                <div className="text-center mb-6">
-                  <div className="text-3xl font-black text-[var(--real-yellow)] mb-2">💡 Solução encontrada!</div>
-                  <div className="text-white/90 text-lg font-medium">Com o app Rede Real Center você:</div>
+              {/* Grid de Benefícios */}
+              <div className="grid grid-cols-2 gap-4">
+                <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 text-center border border-white/20">
+                  <Fuel className="w-8 h-8 text-[var(--real-yellow)] mx-auto mb-3" />
+                  <div className="text-white font-bold text-sm">Cashback</div>
+                  <div className="text-white/70 text-xs">A cada litro</div>
                 </div>
                 
-                <div className="grid grid-cols-1 gap-4">
-                  <div className="bg-green-500/20 rounded-xl p-4 border border-green-400/30">
-                    <div className="flex items-center space-x-3">
-                      <span className="text-2xl">💰</span>
-                      <div>
-                        <div className="text-white font-bold">Economiza até R$ 0,20/litro</div>
-                        <div className="text-white/70 text-sm">Com cashback automático</div>
-                      </div>
-                    </div>
-                  </div>
-                  
-                  <div className="bg-blue-500/20 rounded-xl p-4 border border-blue-400/30">
-                    <div className="flex items-center space-x-3">
-                      <span className="text-2xl">🎁</span>
-                      <div>
-                        <div className="text-white font-bold">Ganha pontos e prêmios</div>
-                        <div className="text-white/70 text-sm">A cada abastecimento</div>
-                      </div>
-                    </div>
-                  </div>
-                  
-                  <div className="bg-purple-500/20 rounded-xl p-4 border border-purple-400/30">
-                    <div className="flex items-center space-x-3">
-                      <span className="text-2xl">⚡</span>
-                      <div>
-                        <div className="text-white font-bold">Promoções exclusivas</div>
-                        <div className="text-white/70 text-sm">Só para usuários do app</div>
-                      </div>
-                    </div>
-                  </div>
+                <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 text-center border border-white/20">
+                  <Gift className="w-8 h-8 text-[var(--real-yellow)] mx-auto mb-3" />
+                  <div className="text-white font-bold text-sm">Prêmios</div>
+                  <div className="text-white/70 text-xs">Pontos extras</div>
                 </div>
                 
-                <div className="mt-6 pt-6 border-t border-white/20">
-                  <div className="bg-[var(--real-yellow)]/20 rounded-2xl p-4 border border-[var(--real-yellow)]/30">
-                    <div className="text-[var(--real-yellow)] font-bold text-lg mb-2">📱 Resultado:</div>
-                    <div className="text-white font-bold text-2xl">Economia média de R$ 150/mês</div>
-                    <div className="text-white/70 text-sm">Mais de 10 mil pessoas já economizam assim</div>
-                  </div>
+                <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 text-center border border-white/20">
+                  <MapPin className="w-8 h-8 text-[var(--real-yellow)] mx-auto mb-3" />
+                  <div className="text-white font-bold text-sm">Localização</div>
+                  <div className="text-white/70 text-xs">Postos próximos</div>
+                </div>
+                
+                <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 text-center border border-white/20">
+                  <Trophy className="w-8 h-8 text-[var(--real-yellow)] mx-auto mb-3" />
+                  <div className="text-white font-bold text-sm">Exclusivo</div>
+                  <div className="text-white/70 text-xs">Só no app</div>
                 </div>
               </div>
             </div>
