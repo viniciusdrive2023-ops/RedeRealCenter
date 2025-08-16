@@ -70,84 +70,46 @@ export default function Home() {
               </p>
             </div>
 
-            {/* 3. Imagem do app (maior e centralizada) */}
-            <div className="relative flex justify-center w-full max-w-sm">
-              <div className="relative">
-                <div className="w-80 h-[580px] bg-black rounded-[3rem] p-3 shadow-2xl transform hover:scale-105 transition-all duration-300">
-                  <div className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden relative">
-                    {/* Notch */}
-                    <div className="absolute top-0 left-1/2 transform -translate-x-1/2 w-36 h-7 bg-black rounded-b-2xl z-10"></div>
-                    
-                    {/* Screen Content */}
-                    <div className="w-full h-full bg-gradient-to-b from-white to-gray-50 flex flex-col">
-                      {/* Status Bar */}
-                      <div className="h-14 flex items-center justify-between px-6 pt-10">
-                        <div className="text-black text-sm font-medium">9:41</div>
-                        <div className="flex items-center space-x-1">
-                          <div className="w-4 h-2 bg-black rounded-sm"></div>
-                          <div className="w-6 h-3 border border-black rounded-sm"></div>
-                        </div>
-                      </div>
-                      
-                      {/* App Header */}
-                      <div className="px-6 py-5 bg-[var(--real-green-dark)] text-white">
-                        <div className="flex items-center justify-between">
-                          <div className="flex items-center space-x-3">
-                            <div className="w-12 h-12 bg-[var(--real-yellow)] rounded-xl flex items-center justify-center">
-                              <Fuel className="text-[var(--real-green-dark)] text-xl" />
-                            </div>
-                            <div>
-                              <div className="font-bold text-xl">Rede Real Center</div>
-                              <div className="text-sm text-white/80">Olá, Maria!</div>
-                            </div>
-                          </div>
-                          <div className="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center">
-                            <User className="text-white text-lg" />
-                          </div>
-                        </div>
-                      </div>
-                      
-                      {/* Main Content */}
-                      <div className="flex-1 px-6 py-6 space-y-5">
-                        {/* Points Card */}
-                        <div className="bg-[var(--real-yellow)] rounded-2xl p-5">
-                          <div className="flex items-center justify-between">
-                            <div>
-                              <div className="text-[var(--real-green-dark)] text-sm font-medium">Seus Pontos RRC</div>
-                              <div className="text-[var(--real-green-dark)] text-3xl font-bold">1.250</div>
-                            </div>
-                            <div className="text-[var(--real-green-dark)] text-right">
-                              <div className="text-sm">Equivale a</div>
-                              <div className="text-xl font-bold">R$ 25,00</div>
-                            </div>
-                          </div>
-                        </div>
-                        
-                        {/* Quick Actions */}
-                        <div className="grid grid-cols-2 gap-4">
-                          <div className="bg-white border border-gray-200 rounded-xl p-4 shadow-sm">
-                            <div className="w-10 h-10 bg-[var(--real-green-dark)] rounded-lg flex items-center justify-center mb-3">
-                              <MapPin className="text-white text-lg" />
-                            </div>
-                            <div className="text-xs text-gray-600">Posto mais próximo</div>
-                            <div className="text-sm font-semibold text-gray-800">2.5 km</div>
-                          </div>
-                          <div className="bg-white border border-gray-200 rounded-xl p-4 shadow-sm">
-                            <div className="w-10 h-10 bg-[var(--real-green-medium)] rounded-lg flex items-center justify-center mb-3">
-                              <Gift className="text-white text-lg" />
-                            </div>
-                            <div className="text-xs text-gray-600">Ofertas</div>
-                            <div className="text-sm font-semibold text-gray-800">3 novas</div>
-                          </div>
-                        </div>
-                      </div>
+            {/* 3. Economia em Destaque */}
+            <div className="text-center max-w-md mx-auto">
+              <div className="bg-white/10 backdrop-blur-md rounded-3xl p-8 border border-white/20 shadow-2xl">
+                <div className="mb-6">
+                  <div className="text-5xl font-black text-[var(--real-yellow)] mb-2">R$ 150</div>
+                  <div className="text-white/90 text-lg font-medium">economia média por mês</div>
+                </div>
+                
+                <div className="space-y-4 text-left">
+                  <div className="flex items-center space-x-3">
+                    <div className="w-8 h-8 bg-[var(--real-yellow)] rounded-full flex items-center justify-center">
+                      <span className="text-[var(--real-green-dark)] font-bold text-sm">✓</span>
                     </div>
+                    <span className="text-white font-medium">Cashback em todos os abastecimentos</span>
+                  </div>
+                  <div className="flex items-center space-x-3">
+                    <div className="w-8 h-8 bg-[var(--real-yellow)] rounded-full flex items-center justify-center">
+                      <span className="text-[var(--real-green-dark)] font-bold text-sm">✓</span>
+                    </div>
+                    <span className="text-white font-medium">Promoções exclusivas via app</span>
+                  </div>
+                  <div className="flex items-center space-x-3">
+                    <div className="w-8 h-8 bg-[var(--real-yellow)] rounded-full flex items-center justify-center">
+                      <span className="text-[var(--real-green-dark)] font-bold text-sm">✓</span>
+                    </div>
+                    <span className="text-white font-medium">Programa de pontos RRC</span>
                   </div>
                 </div>
                 
-                {/* Floating Background Elements */}
-                <div className="absolute -z-10 top-6 -left-6 w-80 h-[580px] bg-[var(--real-yellow)]/20 rounded-[3rem] blur-2xl"></div>
-                <div className="absolute -z-20 top-12 -left-12 w-80 h-[580px] bg-[var(--real-green-medium)]/10 rounded-[3rem] blur-3xl"></div>
+                <div className="mt-6 pt-6 border-t border-white/20">
+                  <div className="flex items-center justify-center space-x-3">
+                    <div className="w-12 h-12 bg-[var(--real-yellow)] rounded-2xl flex items-center justify-center">
+                      <Smartphone className="text-[var(--real-green-dark)] text-xl" />
+                    </div>
+                    <div className="text-left">
+                      <div className="text-white font-bold">App Rede Real Center</div>
+                      <div className="text-white/70 text-sm">Gratuito para download</div>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
 
@@ -237,85 +199,60 @@ export default function Home() {
               </div>
             </div>
             
-            {/* Phone Mockup Desktop */}
+            {/* Visual de Economia Desktop */}
             <div className="relative flex justify-center">
-              <div className="relative">
-                {/* Phone Frame */}
-                <div className="w-72 h-[520px] bg-black rounded-[2.5rem] p-2 shadow-2xl transform hover:scale-105 transition-all duration-300">
-                  <div className="w-full h-full bg-white rounded-[2rem] overflow-hidden relative">
-                    {/* Notch */}
-                    <div className="absolute top-0 left-1/2 transform -translate-x-1/2 w-32 h-6 bg-black rounded-b-2xl z-10"></div>
+              <div className="max-w-lg">
+                <div className="bg-white/10 backdrop-blur-md rounded-3xl p-10 border border-white/20 shadow-2xl">
+                  <div className="text-center mb-8">
+                    <div className="text-6xl font-black text-[var(--real-yellow)] mb-4">R$ 150</div>
+                    <div className="text-white/90 text-xl font-medium">economia média por mês</div>
+                    <div className="text-white/70 text-sm mt-2">com mais de 10 mil usuários</div>
+                  </div>
+                  
+                  <div className="space-y-6">
+                    <div className="flex items-center space-x-4">
+                      <div className="w-12 h-12 bg-[var(--real-yellow)] rounded-2xl flex items-center justify-center flex-shrink-0">
+                        <Fuel className="text-[var(--real-green-dark)] text-xl" />
+                      </div>
+                      <div>
+                        <div className="text-white font-bold text-lg">Cashback automático</div>
+                        <div className="text-white/70">Em todos os abastecimentos</div>
+                      </div>
+                    </div>
                     
-                    {/* Screen Content */}
-                    <div className="w-full h-full bg-gradient-to-b from-white to-gray-50 flex flex-col">
-                      {/* Status Bar */}
-                      <div className="h-12 flex items-center justify-between px-6 pt-8">
-                        <div className="text-black text-sm font-medium">9:41</div>
-                        <div className="flex items-center space-x-1">
-                          <div className="w-4 h-2 bg-black rounded-sm"></div>
-                          <div className="w-6 h-3 border border-black rounded-sm"></div>
-                        </div>
+                    <div className="flex items-center space-x-4">
+                      <div className="w-12 h-12 bg-[var(--real-yellow)] rounded-2xl flex items-center justify-center flex-shrink-0">
+                        <Gift className="text-[var(--real-green-dark)] text-xl" />
                       </div>
-                      
-                      {/* App Header */}
-                      <div className="px-6 py-4 bg-[var(--real-green-dark)] text-white">
-                        <div className="flex items-center justify-between">
-                          <div className="flex items-center space-x-3">
-                            <div className="w-10 h-10 bg-[var(--real-yellow)] rounded-xl flex items-center justify-center">
-                              <Fuel className="text-[var(--real-green-dark)] text-lg" />
-                            </div>
-                            <div>
-                              <div className="font-bold text-lg">Rede Real Center</div>
-                              <div className="text-sm text-white/80">Olá, Maria!</div>
-                            </div>
-                          </div>
-                          <div className="w-8 h-8 bg-white/20 rounded-full flex items-center justify-center">
-                            <User className="text-white text-sm" />
-                          </div>
-                        </div>
+                      <div>
+                        <div className="text-white font-bold text-lg">Promoções exclusivas</div>
+                        <div className="text-white/70">Só para usuários do app</div>
                       </div>
-                      
-                      {/* Main Content */}
-                      <div className="flex-1 px-6 py-6 space-y-4">
-                        {/* Points Card */}
-                        <div className="bg-[var(--real-yellow)] rounded-2xl p-4">
-                          <div className="flex items-center justify-between">
-                            <div>
-                              <div className="text-[var(--real-green-dark)] text-sm font-medium">Seus Pontos RRC</div>
-                              <div className="text-[var(--real-green-dark)] text-2xl font-bold">1.250</div>
-                            </div>
-                            <div className="text-[var(--real-green-dark)] text-right">
-                              <div className="text-sm">Equivale a</div>
-                              <div className="text-lg font-bold">R$ 25,00</div>
-                            </div>
-                          </div>
-                        </div>
-                        
-                        {/* Quick Actions */}
-                        <div className="grid grid-cols-2 gap-3">
-                          <div className="bg-white border border-gray-200 rounded-xl p-4 shadow-sm">
-                            <div className="w-8 h-8 bg-[var(--real-green-dark)] rounded-lg flex items-center justify-center mb-2">
-                              <MapPin className="text-white text-sm" />
-                            </div>
-                            <div className="text-xs text-gray-600">Posto mais próximo</div>
-                            <div className="text-sm font-semibold text-gray-800">2.5 km</div>
-                          </div>
-                          <div className="bg-white border border-gray-200 rounded-xl p-4 shadow-sm">
-                            <div className="w-8 h-8 bg-[var(--real-green-medium)] rounded-lg flex items-center justify-center mb-2">
-                              <Gift className="text-white text-sm" />
-                            </div>
-                            <div className="text-xs text-gray-600">Ofertas</div>
-                            <div className="text-sm font-semibold text-gray-800">3 novas</div>
-                          </div>
-                        </div>
+                    </div>
+                    
+                    <div className="flex items-center space-x-4">
+                      <div className="w-12 h-12 bg-[var(--real-yellow)] rounded-2xl flex items-center justify-center flex-shrink-0">
+                        <Trophy className="text-[var(--real-green-dark)] text-xl" />
+                      </div>
+                      <div>
+                        <div className="text-white font-bold text-lg">Programa de pontos</div>
+                        <div className="text-white/70">Troque por prêmios e produtos</div>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div className="mt-8 pt-8 border-t border-white/20 text-center">
+                    <div className="flex items-center justify-center space-x-4 mb-4">
+                      <div className="w-16 h-16 bg-[var(--real-yellow)] rounded-3xl flex items-center justify-center">
+                        <Smartphone className="text-[var(--real-green-dark)] text-2xl" />
+                      </div>
+                      <div className="text-left">
+                        <div className="text-white font-bold text-xl">App Rede Real Center</div>
+                        <div className="text-white/70">Gratuito para download</div>
                       </div>
                     </div>
                   </div>
                 </div>
-                
-                {/* Floating Background Elements */}
-                <div className="absolute -z-10 top-6 -left-6 w-64 h-[450px] sm:w-72 sm:h-[520px] bg-[var(--real-yellow)]/20 rounded-[2.5rem] blur-2xl"></div>
-                <div className="absolute -z-20 top-12 -left-12 w-64 h-[450px] sm:w-72 sm:h-[520px] bg-[var(--real-green-medium)]/10 rounded-[2.5rem] blur-3xl"></div>
               </div>
             </div>
           </div>
