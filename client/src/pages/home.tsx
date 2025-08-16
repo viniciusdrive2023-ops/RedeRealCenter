@@ -70,40 +70,84 @@ export default function Home() {
               </p>
             </div>
 
-            {/* 3. Benefícios Visuais Simples */}
-            <div className="text-center max-w-2xl mx-auto">
-              {/* Destaque Principal */}
-              <div className="bg-white/15 backdrop-blur-md rounded-3xl p-8 mb-8 border border-white/20 shadow-2xl">
-                <div className="text-[var(--real-yellow)] text-6xl font-black mb-4">R$ 150</div>
-                <div className="text-white text-xl font-bold mb-2">economia média por mês</div>
-                <div className="text-white/80 text-sm">com o app Rede Real Center</div>
-              </div>
-              
-              {/* Grid de Benefícios */}
-              <div className="grid grid-cols-2 gap-4">
-                <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 text-center border border-white/20">
-                  <Fuel className="w-8 h-8 text-[var(--real-yellow)] mx-auto mb-3" />
-                  <div className="text-white font-bold text-sm">Cashback</div>
-                  <div className="text-white/70 text-xs">A cada litro</div>
+            {/* 3. Imagem do app (maior e centralizada) */}
+            <div className="relative flex justify-center w-full max-w-sm">
+              <div className="relative">
+                <div className="w-80 h-[580px] bg-black rounded-[3rem] p-3 shadow-2xl transform hover:scale-105 transition-all duration-300">
+                  <div className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden relative">
+                    {/* Notch */}
+                    <div className="absolute top-0 left-1/2 transform -translate-x-1/2 w-36 h-7 bg-black rounded-b-2xl z-10"></div>
+                    
+                    {/* Screen Content */}
+                    <div className="w-full h-full bg-gradient-to-b from-white to-gray-50 flex flex-col">
+                      {/* Status Bar */}
+                      <div className="h-14 flex items-center justify-between px-6 pt-10">
+                        <div className="text-black text-sm font-medium">9:41</div>
+                        <div className="flex items-center space-x-1">
+                          <div className="w-4 h-2 bg-black rounded-sm"></div>
+                          <div className="w-6 h-3 border border-black rounded-sm"></div>
+                        </div>
+                      </div>
+                      
+                      {/* App Header */}
+                      <div className="px-6 py-5 bg-[var(--real-green-dark)] text-white">
+                        <div className="flex items-center justify-between">
+                          <div className="flex items-center space-x-3">
+                            <div className="w-12 h-12 bg-[var(--real-yellow)] rounded-xl flex items-center justify-center">
+                              <Fuel className="text-[var(--real-green-dark)] text-xl" />
+                            </div>
+                            <div>
+                              <div className="font-bold text-xl">Rede Real Center</div>
+                              <div className="text-sm text-white/80">Olá, Maria!</div>
+                            </div>
+                          </div>
+                          <div className="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center">
+                            <User className="text-white text-lg" />
+                          </div>
+                        </div>
+                      </div>
+                      
+                      {/* Main Content */}
+                      <div className="flex-1 px-6 py-6 space-y-5">
+                        {/* Points Card */}
+                        <div className="bg-[var(--real-yellow)] rounded-2xl p-5">
+                          <div className="flex items-center justify-between">
+                            <div>
+                              <div className="text-[var(--real-green-dark)] text-sm font-medium">Seus Pontos RRC</div>
+                              <div className="text-[var(--real-green-dark)] text-3xl font-bold">1.250</div>
+                            </div>
+                            <div className="text-[var(--real-green-dark)] text-right">
+                              <div className="text-sm">Equivale a</div>
+                              <div className="text-xl font-bold">R$ 25,00</div>
+                            </div>
+                          </div>
+                        </div>
+                        
+                        {/* Quick Actions */}
+                        <div className="grid grid-cols-2 gap-4">
+                          <div className="bg-white border border-gray-200 rounded-xl p-4 shadow-sm">
+                            <div className="w-10 h-10 bg-[var(--real-green-dark)] rounded-lg flex items-center justify-center mb-3">
+                              <MapPin className="text-white text-lg" />
+                            </div>
+                            <div className="text-xs text-gray-600">Posto mais próximo</div>
+                            <div className="text-sm font-semibold text-gray-800">2.5 km</div>
+                          </div>
+                          <div className="bg-white border border-gray-200 rounded-xl p-4 shadow-sm">
+                            <div className="w-10 h-10 bg-[var(--real-green-medium)] rounded-lg flex items-center justify-center mb-3">
+                              <Gift className="text-white text-lg" />
+                            </div>
+                            <div className="text-xs text-gray-600">Ofertas</div>
+                            <div className="text-sm font-semibold text-gray-800">3 novas</div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
                 </div>
                 
-                <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 text-center border border-white/20">
-                  <Gift className="w-8 h-8 text-[var(--real-yellow)] mx-auto mb-3" />
-                  <div className="text-white font-bold text-sm">Prêmios</div>
-                  <div className="text-white/70 text-xs">Pontos extras</div>
-                </div>
-                
-                <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 text-center border border-white/20">
-                  <MapPin className="w-8 h-8 text-[var(--real-yellow)] mx-auto mb-3" />
-                  <div className="text-white font-bold text-sm">Localização</div>
-                  <div className="text-white/70 text-xs">Postos próximos</div>
-                </div>
-                
-                <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 text-center border border-white/20">
-                  <Trophy className="w-8 h-8 text-[var(--real-yellow)] mx-auto mb-3" />
-                  <div className="text-white font-bold text-sm">Exclusivo</div>
-                  <div className="text-white/70 text-xs">Só no app</div>
-                </div>
+                {/* Floating Background Elements */}
+                <div className="absolute -z-10 top-6 -left-6 w-80 h-[580px] bg-[var(--real-yellow)]/20 rounded-[3rem] blur-2xl"></div>
+                <div className="absolute -z-20 top-12 -left-12 w-80 h-[580px] bg-[var(--real-green-medium)]/10 rounded-[3rem] blur-3xl"></div>
               </div>
             </div>
 
@@ -193,75 +237,85 @@ export default function Home() {
               </div>
             </div>
             
-            {/* Problema → Solução Desktop */}
+            {/* Phone Mockup Desktop */}
             <div className="relative flex justify-center">
-              <div className="max-w-2xl w-full">
-                <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
-                  {/* Problema */}
-                  <div className="lg:col-span-1">
-                    <div className="bg-red-500/20 backdrop-blur-md rounded-2xl p-6 border border-red-400/30 shadow-xl text-center">
-                      <div className="text-4xl mb-4">😤</div>
-                      <div className="text-red-200 font-bold text-lg mb-2">Pagar caro no combustível?</div>
-                      <div className="text-red-100 text-sm">Sem descontos, sem vantagens</div>
-                    </div>
-                  </div>
-                  
-                  {/* Seta */}
-                  <div className="lg:col-span-1 flex justify-center">
-                    <div className="w-16 h-16 bg-[var(--real-yellow)] rounded-full flex items-center justify-center animate-pulse">
-                      <span className="text-[var(--real-green-dark)] text-3xl font-bold">→</span>
-                    </div>
-                  </div>
-                  
-                  {/* Solução */}
-                  <div className="lg:col-span-1">
-                    <div className="bg-green-500/20 backdrop-blur-md rounded-2xl p-6 border border-green-400/30 shadow-xl text-center">
-                      <div className="text-4xl mb-4">💡</div>
-                      <div className="text-green-200 font-bold text-lg mb-2">App Rede Real Center</div>
-                      <div className="text-green-100 text-sm">Economia garantida!</div>
+              <div className="relative">
+                {/* Phone Frame */}
+                <div className="w-72 h-[520px] bg-black rounded-[2.5rem] p-2 shadow-2xl transform hover:scale-105 transition-all duration-300">
+                  <div className="w-full h-full bg-white rounded-[2rem] overflow-hidden relative">
+                    {/* Notch */}
+                    <div className="absolute top-0 left-1/2 transform -translate-x-1/2 w-32 h-6 bg-black rounded-b-2xl z-10"></div>
+                    
+                    {/* Screen Content */}
+                    <div className="w-full h-full bg-gradient-to-b from-white to-gray-50 flex flex-col">
+                      {/* Status Bar */}
+                      <div className="h-12 flex items-center justify-between px-6 pt-8">
+                        <div className="text-black text-sm font-medium">9:41</div>
+                        <div className="flex items-center space-x-1">
+                          <div className="w-4 h-2 bg-black rounded-sm"></div>
+                          <div className="w-6 h-3 border border-black rounded-sm"></div>
+                        </div>
+                      </div>
+                      
+                      {/* App Header */}
+                      <div className="px-6 py-4 bg-[var(--real-green-dark)] text-white">
+                        <div className="flex items-center justify-between">
+                          <div className="flex items-center space-x-3">
+                            <div className="w-10 h-10 bg-[var(--real-yellow)] rounded-xl flex items-center justify-center">
+                              <Fuel className="text-[var(--real-green-dark)] text-lg" />
+                            </div>
+                            <div>
+                              <div className="font-bold text-lg">Rede Real Center</div>
+                              <div className="text-sm text-white/80">Olá, Maria!</div>
+                            </div>
+                          </div>
+                          <div className="w-8 h-8 bg-white/20 rounded-full flex items-center justify-center">
+                            <User className="text-white text-sm" />
+                          </div>
+                        </div>
+                      </div>
+                      
+                      {/* Main Content */}
+                      <div className="flex-1 px-6 py-6 space-y-4">
+                        {/* Points Card */}
+                        <div className="bg-[var(--real-yellow)] rounded-2xl p-4">
+                          <div className="flex items-center justify-between">
+                            <div>
+                              <div className="text-[var(--real-green-dark)] text-sm font-medium">Seus Pontos RRC</div>
+                              <div className="text-[var(--real-green-dark)] text-2xl font-bold">1.250</div>
+                            </div>
+                            <div className="text-[var(--real-green-dark)] text-right">
+                              <div className="text-sm">Equivale a</div>
+                              <div className="text-lg font-bold">R$ 25,00</div>
+                            </div>
+                          </div>
+                        </div>
+                        
+                        {/* Quick Actions */}
+                        <div className="grid grid-cols-2 gap-3">
+                          <div className="bg-white border border-gray-200 rounded-xl p-4 shadow-sm">
+                            <div className="w-8 h-8 bg-[var(--real-green-dark)] rounded-lg flex items-center justify-center mb-2">
+                              <MapPin className="text-white text-sm" />
+                            </div>
+                            <div className="text-xs text-gray-600">Posto mais próximo</div>
+                            <div className="text-sm font-semibold text-gray-800">2.5 km</div>
+                          </div>
+                          <div className="bg-white border border-gray-200 rounded-xl p-4 shadow-sm">
+                            <div className="w-8 h-8 bg-[var(--real-green-medium)] rounded-lg flex items-center justify-center mb-2">
+                              <Gift className="text-white text-sm" />
+                            </div>
+                            <div className="text-xs text-gray-600">Ofertas</div>
+                            <div className="text-sm font-semibold text-gray-800">3 novas</div>
+                          </div>
+                        </div>
+                      </div>
                     </div>
                   </div>
                 </div>
                 
-                {/* Resultado */}
-                <div className="mt-10">
-                  <div className="bg-white/10 backdrop-blur-md rounded-3xl p-8 border border-white/20 shadow-2xl">
-                    <div className="text-center mb-8">
-                      <div className="text-[var(--real-yellow)] font-bold text-2xl mb-4">🎯 O que você ganha:</div>
-                    </div>
-                    
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                      <div className="text-center">
-                        <div className="w-16 h-16 bg-[var(--real-yellow)] rounded-3xl flex items-center justify-center mx-auto mb-4">
-                          <span className="text-3xl">💰</span>
-                        </div>
-                        <div className="text-white font-bold text-xl mb-2">R$ 150/mês</div>
-                        <div className="text-white/70">economia média</div>
-                      </div>
-                      
-                      <div className="text-center">
-                        <div className="w-16 h-16 bg-[var(--real-yellow)] rounded-3xl flex items-center justify-center mx-auto mb-4">
-                          <span className="text-3xl">⚡</span>
-                        </div>
-                        <div className="text-white font-bold text-xl mb-2">Cashback</div>
-                        <div className="text-white/70">automático</div>
-                      </div>
-                      
-                      <div className="text-center">
-                        <div className="w-16 h-16 bg-[var(--real-yellow)] rounded-3xl flex items-center justify-center mx-auto mb-4">
-                          <span className="text-3xl">🎁</span>
-                        </div>
-                        <div className="text-white font-bold text-xl mb-2">Pontos</div>
-                        <div className="text-white/70">e prêmios</div>
-                      </div>
-                    </div>
-                    
-                    <div className="mt-8 pt-6 border-t border-white/20 text-center">
-                      <div className="text-[var(--real-yellow)] font-bold text-lg mb-2">✅ Mais de 10 mil pessoas já economizam assim</div>
-                      <div className="text-white/70">Seja a próxima!</div>
-                    </div>
-                  </div>
-                </div>
+                {/* Floating Background Elements */}
+                <div className="absolute -z-10 top-6 -left-6 w-64 h-[450px] sm:w-72 sm:h-[520px] bg-[var(--real-yellow)]/20 rounded-[2.5rem] blur-2xl"></div>
+                <div className="absolute -z-20 top-12 -left-12 w-64 h-[450px] sm:w-72 sm:h-[520px] bg-[var(--real-green-medium)]/10 rounded-[2.5rem] blur-3xl"></div>
               </div>
             </div>
           </div>
