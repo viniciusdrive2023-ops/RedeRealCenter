@@ -70,44 +70,65 @@ export default function Home() {
               </p>
             </div>
 
-            {/* 3. Economia em Destaque */}
-            <div className="text-center max-w-md mx-auto">
+            {/* 3. Problema → Solução */}
+            <div className="text-center max-w-lg mx-auto">
+              {/* Problema */}
+              <div className="bg-red-500/20 backdrop-blur-md rounded-2xl p-6 border border-red-400/30 shadow-xl mb-6">
+                <div className="text-red-200 text-lg font-semibold mb-2">😤 Cansado de pagar caro no combustível?</div>
+                <div className="text-red-100 text-sm">Sem descontos, sem cashback, sem vantagens...</div>
+              </div>
+              
+              {/* Seta */}
+              <div className="flex justify-center mb-6">
+                <div className="w-12 h-12 bg-[var(--real-yellow)] rounded-full flex items-center justify-center animate-bounce">
+                  <span className="text-[var(--real-green-dark)] text-2xl font-bold">↓</span>
+                </div>
+              </div>
+              
+              {/* Solução */}
               <div className="bg-white/10 backdrop-blur-md rounded-3xl p-8 border border-white/20 shadow-2xl">
-                <div className="mb-6">
-                  <div className="text-5xl font-black text-[var(--real-yellow)] mb-2">R$ 150</div>
-                  <div className="text-white/90 text-lg font-medium">economia média por mês</div>
+                <div className="text-center mb-6">
+                  <div className="text-3xl font-black text-[var(--real-yellow)] mb-2">💡 Solução encontrada!</div>
+                  <div className="text-white/90 text-lg font-medium">Com o app Rede Real Center você:</div>
                 </div>
                 
-                <div className="space-y-4 text-left">
-                  <div className="flex items-center space-x-3">
-                    <div className="w-8 h-8 bg-[var(--real-yellow)] rounded-full flex items-center justify-center">
-                      <span className="text-[var(--real-green-dark)] font-bold text-sm">✓</span>
+                <div className="grid grid-cols-1 gap-4">
+                  <div className="bg-green-500/20 rounded-xl p-4 border border-green-400/30">
+                    <div className="flex items-center space-x-3">
+                      <span className="text-2xl">💰</span>
+                      <div>
+                        <div className="text-white font-bold">Economiza até R$ 0,20/litro</div>
+                        <div className="text-white/70 text-sm">Com cashback automático</div>
+                      </div>
                     </div>
-                    <span className="text-white font-medium">Cashback em todos os abastecimentos</span>
                   </div>
-                  <div className="flex items-center space-x-3">
-                    <div className="w-8 h-8 bg-[var(--real-yellow)] rounded-full flex items-center justify-center">
-                      <span className="text-[var(--real-green-dark)] font-bold text-sm">✓</span>
+                  
+                  <div className="bg-blue-500/20 rounded-xl p-4 border border-blue-400/30">
+                    <div className="flex items-center space-x-3">
+                      <span className="text-2xl">🎁</span>
+                      <div>
+                        <div className="text-white font-bold">Ganha pontos e prêmios</div>
+                        <div className="text-white/70 text-sm">A cada abastecimento</div>
+                      </div>
                     </div>
-                    <span className="text-white font-medium">Promoções exclusivas via app</span>
                   </div>
-                  <div className="flex items-center space-x-3">
-                    <div className="w-8 h-8 bg-[var(--real-yellow)] rounded-full flex items-center justify-center">
-                      <span className="text-[var(--real-green-dark)] font-bold text-sm">✓</span>
+                  
+                  <div className="bg-purple-500/20 rounded-xl p-4 border border-purple-400/30">
+                    <div className="flex items-center space-x-3">
+                      <span className="text-2xl">⚡</span>
+                      <div>
+                        <div className="text-white font-bold">Promoções exclusivas</div>
+                        <div className="text-white/70 text-sm">Só para usuários do app</div>
+                      </div>
                     </div>
-                    <span className="text-white font-medium">Programa de pontos RRC</span>
                   </div>
                 </div>
                 
                 <div className="mt-6 pt-6 border-t border-white/20">
-                  <div className="flex items-center justify-center space-x-3">
-                    <div className="w-12 h-12 bg-[var(--real-yellow)] rounded-2xl flex items-center justify-center">
-                      <Smartphone className="text-[var(--real-green-dark)] text-xl" />
-                    </div>
-                    <div className="text-left">
-                      <div className="text-white font-bold">App Rede Real Center</div>
-                      <div className="text-white/70 text-sm">Gratuito para download</div>
-                    </div>
+                  <div className="bg-[var(--real-yellow)]/20 rounded-2xl p-4 border border-[var(--real-yellow)]/30">
+                    <div className="text-[var(--real-yellow)] font-bold text-lg mb-2">📱 Resultado:</div>
+                    <div className="text-white font-bold text-2xl">Economia média de R$ 150/mês</div>
+                    <div className="text-white/70 text-sm">Mais de 10 mil pessoas já economizam assim</div>
                   </div>
                 </div>
               </div>
@@ -199,57 +220,72 @@ export default function Home() {
               </div>
             </div>
             
-            {/* Visual de Economia Desktop */}
+            {/* Problema → Solução Desktop */}
             <div className="relative flex justify-center">
-              <div className="max-w-lg">
-                <div className="bg-white/10 backdrop-blur-md rounded-3xl p-10 border border-white/20 shadow-2xl">
-                  <div className="text-center mb-8">
-                    <div className="text-6xl font-black text-[var(--real-yellow)] mb-4">R$ 150</div>
-                    <div className="text-white/90 text-xl font-medium">economia média por mês</div>
-                    <div className="text-white/70 text-sm mt-2">com mais de 10 mil usuários</div>
-                  </div>
-                  
-                  <div className="space-y-6">
-                    <div className="flex items-center space-x-4">
-                      <div className="w-12 h-12 bg-[var(--real-yellow)] rounded-2xl flex items-center justify-center flex-shrink-0">
-                        <Fuel className="text-[var(--real-green-dark)] text-xl" />
-                      </div>
-                      <div>
-                        <div className="text-white font-bold text-lg">Cashback automático</div>
-                        <div className="text-white/70">Em todos os abastecimentos</div>
-                      </div>
-                    </div>
-                    
-                    <div className="flex items-center space-x-4">
-                      <div className="w-12 h-12 bg-[var(--real-yellow)] rounded-2xl flex items-center justify-center flex-shrink-0">
-                        <Gift className="text-[var(--real-green-dark)] text-xl" />
-                      </div>
-                      <div>
-                        <div className="text-white font-bold text-lg">Promoções exclusivas</div>
-                        <div className="text-white/70">Só para usuários do app</div>
-                      </div>
-                    </div>
-                    
-                    <div className="flex items-center space-x-4">
-                      <div className="w-12 h-12 bg-[var(--real-yellow)] rounded-2xl flex items-center justify-center flex-shrink-0">
-                        <Trophy className="text-[var(--real-green-dark)] text-xl" />
-                      </div>
-                      <div>
-                        <div className="text-white font-bold text-lg">Programa de pontos</div>
-                        <div className="text-white/70">Troque por prêmios e produtos</div>
-                      </div>
+              <div className="max-w-2xl w-full">
+                <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
+                  {/* Problema */}
+                  <div className="lg:col-span-1">
+                    <div className="bg-red-500/20 backdrop-blur-md rounded-2xl p-6 border border-red-400/30 shadow-xl text-center">
+                      <div className="text-4xl mb-4">😤</div>
+                      <div className="text-red-200 font-bold text-lg mb-2">Pagar caro no combustível?</div>
+                      <div className="text-red-100 text-sm">Sem descontos, sem vantagens</div>
                     </div>
                   </div>
                   
-                  <div className="mt-8 pt-8 border-t border-white/20 text-center">
-                    <div className="flex items-center justify-center space-x-4 mb-4">
-                      <div className="w-16 h-16 bg-[var(--real-yellow)] rounded-3xl flex items-center justify-center">
-                        <Smartphone className="text-[var(--real-green-dark)] text-2xl" />
+                  {/* Seta */}
+                  <div className="lg:col-span-1 flex justify-center">
+                    <div className="w-16 h-16 bg-[var(--real-yellow)] rounded-full flex items-center justify-center animate-pulse">
+                      <span className="text-[var(--real-green-dark)] text-3xl font-bold">→</span>
+                    </div>
+                  </div>
+                  
+                  {/* Solução */}
+                  <div className="lg:col-span-1">
+                    <div className="bg-green-500/20 backdrop-blur-md rounded-2xl p-6 border border-green-400/30 shadow-xl text-center">
+                      <div className="text-4xl mb-4">💡</div>
+                      <div className="text-green-200 font-bold text-lg mb-2">App Rede Real Center</div>
+                      <div className="text-green-100 text-sm">Economia garantida!</div>
+                    </div>
+                  </div>
+                </div>
+                
+                {/* Resultado */}
+                <div className="mt-10">
+                  <div className="bg-white/10 backdrop-blur-md rounded-3xl p-8 border border-white/20 shadow-2xl">
+                    <div className="text-center mb-8">
+                      <div className="text-[var(--real-yellow)] font-bold text-2xl mb-4">🎯 O que você ganha:</div>
+                    </div>
+                    
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                      <div className="text-center">
+                        <div className="w-16 h-16 bg-[var(--real-yellow)] rounded-3xl flex items-center justify-center mx-auto mb-4">
+                          <span className="text-3xl">💰</span>
+                        </div>
+                        <div className="text-white font-bold text-xl mb-2">R$ 150/mês</div>
+                        <div className="text-white/70">economia média</div>
                       </div>
-                      <div className="text-left">
-                        <div className="text-white font-bold text-xl">App Rede Real Center</div>
-                        <div className="text-white/70">Gratuito para download</div>
+                      
+                      <div className="text-center">
+                        <div className="w-16 h-16 bg-[var(--real-yellow)] rounded-3xl flex items-center justify-center mx-auto mb-4">
+                          <span className="text-3xl">⚡</span>
+                        </div>
+                        <div className="text-white font-bold text-xl mb-2">Cashback</div>
+                        <div className="text-white/70">automático</div>
                       </div>
+                      
+                      <div className="text-center">
+                        <div className="w-16 h-16 bg-[var(--real-yellow)] rounded-3xl flex items-center justify-center mx-auto mb-4">
+                          <span className="text-3xl">🎁</span>
+                        </div>
+                        <div className="text-white font-bold text-xl mb-2">Pontos</div>
+                        <div className="text-white/70">e prêmios</div>
+                      </div>
+                    </div>
+                    
+                    <div className="mt-8 pt-6 border-t border-white/20 text-center">
+                      <div className="text-[var(--real-yellow)] font-bold text-lg mb-2">✅ Mais de 10 mil pessoas já economizam assim</div>
+                      <div className="text-white/70">Seja a próxima!</div>
                     </div>
                   </div>
                 </div>
