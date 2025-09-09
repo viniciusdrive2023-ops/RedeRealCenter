@@ -24,11 +24,13 @@
   --ring: hsl(20, 14.3%, 4.1%);
   --radius: 0.5rem;
   
-  /* Rede Real Center Brand Colors */
-  --real-green-dark: hsl(148, 67%, 15%);
-  --real-green-medium: hsl(142, 59%, 26%);
-  --real-yellow: hsl(53, 91%, 53%);
-  --real-gray: hsl(68, 14%, 90%);
+  /* Rede Real Center Brand Colors - Exact from Content Plan */
+  --real-green-dark: #166534;
+  --real-green-medium: #16653499;
+  --real-yellow: #facc15;
+  --real-gray: #f9fafb;
+  --text-primary: #1f2937;
+  --text-secondary: #4b5563;
 }
 
 .dark {
