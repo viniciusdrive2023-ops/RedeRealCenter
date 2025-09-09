@@ -336,10 +336,10 @@ export default function Home() {
               <span className="text-[var(--real-green-dark)] font-semibold text-sm uppercase tracking-wider">Vantagens Exclusivas</span>
             </div>
             <h2 className="text-2xl sm:text-3xl lg:text-6xl font-black real-green-dark mb-6 leading-tight">
-              Por que escolher o <span className="bg-gradient-to-r from-[var(--real-green-dark)] to-[var(--real-green-medium)] bg-clip-text text-transparent">Rede Real Center</span>?
+              Por que escolher a <span className="bg-gradient-to-r from-[var(--real-green-dark)] to-[var(--real-green-medium)] bg-clip-text text-transparent">Rede Real Center</span>?
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-              Descubra os benefícios que só o app da Rede Real Center oferece para você economizar mais a cada abastecimento
+              Descubra os benefícios que só o app da Rede Real Center oferece para você ter mais vantagens a cada abastecida.
             </p>
           </div>
           
@@ -350,9 +350,9 @@ export default function Home() {
                 <div className="w-20 h-20 bg-gradient-to-br from-[var(--real-green-dark)] to-[var(--real-green-medium)] rounded-3xl flex items-center justify-center mx-auto mb-8 group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 shadow-xl">
                   <Fuel className="text-white text-3xl" />
                 </div>
-                <h3 className="text-2xl font-black real-green-dark mb-6">Abasteça com desconto</h3>
+                <h3 className="text-2xl font-black real-green-dark mb-6">Abasteça com Desconto</h3>
                 <p className="text-gray-600 leading-relaxed text-lg">
-                  Ganhe descontos exclusivos a cada abastecimento e economize ainda mais no combustível.
+                  Pague menos em cada litro. Acompanhe os preços em tempo real e ative descontos exclusivos pelo app.
                 </p>
               </CardContent>
             </Card>
@@ -363,9 +363,9 @@ export default function Home() {
                 <div className="w-20 h-20 bg-gradient-to-br from-[var(--real-yellow)] to-yellow-300 rounded-3xl flex items-center justify-center mx-auto mb-8 group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 shadow-xl">
                   <Gift className="text-[var(--real-green-dark)] text-3xl" />
                 </div>
-                <h3 className="text-2xl font-black real-green-dark mb-6">Ganhe recompensas exclusivas</h3>
+                <h3 className="text-2xl font-black real-green-dark mb-6">Ganhe Recompensas</h3>
                 <p className="text-gray-600 leading-relaxed text-lg">
-                  Acumule pontos e troque por prêmios, produtos gratuitos e vantagens especiais.
+                  Cada abastecimento gera pontos que podem ser trocados por produtos, serviços e descontos especiais para você.
                 </p>
               </CardContent>
             </Card>
@@ -376,9 +376,9 @@ export default function Home() {
                 <div className="w-20 h-20 bg-gradient-to-br from-[var(--real-green-medium)] to-[var(--real-green-dark)] rounded-3xl flex items-center justify-center mx-auto mb-8 group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 shadow-xl">
                   <MapPin className="text-white text-3xl" />
                 </div>
-                <h3 className="text-2xl font-black real-green-dark mb-6">Encontre o posto mais próximo</h3>
+                <h3 className="text-2xl font-black real-green-dark mb-6">Encontre o Posto Ideal</h3>
                 <p className="text-gray-600 leading-relaxed text-lg">
-                  Localize rapidamente o posto Real Center mais próximo de você com facilidade.
+                  Localize facilmente o posto Real Center mais próximo, verifique os combustíveis disponíveis e trace sua rota.
                 </p>
               </CardContent>
             </Card>
