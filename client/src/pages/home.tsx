@@ -297,7 +297,7 @@ export default function Home() {
               <span className="text-[var(--real-yellow)] font-semibold text-sm uppercase tracking-wider">Simples e Rápido</span>
             </div>
             <h2 className="text-2xl sm:text-3xl lg:text-6xl font-black mb-6 leading-tight">
-              É <span className="text-[var(--real-yellow)]">simples e rápido</span>
+              <span className="text-[var(--real-yellow)]">É simples e rápido</span>
             </h2>
             <p className="text-xl text-white/90 max-w-3xl mx-auto leading-relaxed">
               Em apenas 4 passos você já começa a aproveitar todas as vantagens.
