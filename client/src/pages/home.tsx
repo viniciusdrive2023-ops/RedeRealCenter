@@ -89,7 +89,7 @@ export default function Home() {
                       src={appScreenshot}
                       alt="Rede Real Center App - Selecionar Postos"
                       className="w-full h-full object-cover rounded-[2.7rem]" 
-                      style={{ objectPosition: '50% 55%' }}
+                      style={{ objectPosition: '50% 40%' }}
                     />
                   </div>
                 </div>
@@ -203,7 +203,7 @@ export default function Home() {
                       src={appScreenshot}
                       alt="Rede Real Center App - Selecionar Postos"
                       className="w-full h-full object-cover rounded-[2.2rem]"
-                      style={{ objectPosition: '50% 55%' }}
+                      style={{ objectPosition: '50% 40%' }}
                     />
                   </div>
                 </div>
