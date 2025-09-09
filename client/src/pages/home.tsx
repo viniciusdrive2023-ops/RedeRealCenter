@@ -73,71 +73,103 @@ export default function Home() {
             {/* 3. Imagem do app (maior e centralizada) */}
             <div className="relative flex justify-center w-full max-w-sm">
               <div className="relative">
-                <div className="w-80 h-[580px] bg-black rounded-[3rem] p-3 shadow-2xl transform hover:scale-105 transition-all duration-300">
-                  <div className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden relative">
-                    {/* Notch */}
-                    <div className="absolute top-0 left-1/2 transform -translate-x-1/2 w-36 h-7 bg-black rounded-b-2xl z-10"></div>
+                {/* Phone Shadow */}
+                <div className="absolute top-4 left-4 w-80 h-[580px] bg-black/20 rounded-[3rem] blur-xl"></div>
+                
+                {/* Phone Frame */}
+                <div className="relative w-80 h-[580px] bg-gradient-to-b from-gray-800 to-black rounded-[3rem] p-1 shadow-2xl border border-gray-700">
+                  {/* Screen */}
+                  <div className="w-full h-full bg-black rounded-[2.8rem] overflow-hidden relative">
+                    {/* Dynamic Island */}
+                    <div className="absolute top-2 left-1/2 transform -translate-x-1/2 w-32 h-8 bg-black rounded-full z-20 border border-gray-600"></div>
                     
                     {/* Screen Content */}
-                    <div className="w-full h-full bg-gradient-to-b from-white to-gray-50 flex flex-col">
+                    <div className="w-full h-full bg-gradient-to-b from-white via-gray-50 to-gray-100 flex flex-col">
                       {/* Status Bar */}
-                      <div className="h-14 flex items-center justify-between px-6 pt-10">
-                        <div className="text-black text-sm font-medium">9:41</div>
+                      <div className="h-16 flex items-center justify-between px-8 pt-12">
+                        <div className="text-black text-base font-semibold">9:41</div>
                         <div className="flex items-center space-x-1">
-                          <div className="w-4 h-2 bg-black rounded-sm"></div>
-                          <div className="w-6 h-3 border border-black rounded-sm"></div>
+                          <div className="flex space-x-0.5">
+                            <div className="w-1 h-3 bg-black rounded-full opacity-40"></div>
+                            <div className="w-1 h-3 bg-black rounded-full opacity-60"></div>
+                            <div className="w-1 h-3 bg-black rounded-full opacity-80"></div>
+                            <div className="w-1 h-3 bg-black rounded-full"></div>
+                          </div>
+                          <div className="w-6 h-3 border-2 border-black rounded-sm">
+                            <div className="w-4 h-1.5 bg-green-500 rounded-sm ml-0.5 mt-0.5"></div>
+                          </div>
                         </div>
                       </div>
                       
                       {/* App Header */}
-                      <div className="px-6 py-5 bg-[var(--real-green-dark)] text-white">
+                      <div className="px-6 py-6 bg-gradient-to-r from-[var(--real-green-dark)] to-emerald-700 text-white shadow-lg">
                         <div className="flex items-center justify-between">
-                          <div className="flex items-center space-x-3">
-                            <div className="w-12 h-12 bg-[var(--real-yellow)] rounded-xl flex items-center justify-center">
-                              <Fuel className="text-[var(--real-green-dark)] text-xl" />
+                          <div className="flex items-center space-x-4">
+                            <div className="w-14 h-14 bg-[var(--real-yellow)] rounded-2xl flex items-center justify-center shadow-lg">
+                              <Fuel className="text-[var(--real-green-dark)] text-2xl" />
                             </div>
                             <div>
-                              <div className="font-bold text-xl">Rede Real Center</div>
-                              <div className="text-sm text-white/80">Olá, Maria!</div>
+                              <div className="font-bold text-xl text-white">Rede Real Center</div>
+                              <div className="text-sm text-yellow-200">Olá, Maria Silva!</div>
                             </div>
                           </div>
-                          <div className="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center">
-                            <User className="text-white text-lg" />
+                          <div className="w-11 h-11 bg-white/20 backdrop-blur-sm rounded-2xl flex items-center justify-center border border-white/30">
+                            <User className="text-white text-xl" />
                           </div>
                         </div>
                       </div>
                       
                       {/* Main Content */}
-                      <div className="flex-1 px-6 py-6 space-y-5">
+                      <div className="flex-1 px-6 py-6 space-y-6">
                         {/* Points Card */}
-                        <div className="bg-[var(--real-yellow)] rounded-2xl p-5">
+                        <div className="bg-gradient-to-r from-[var(--real-yellow)] to-yellow-400 rounded-3xl p-6 shadow-xl">
                           <div className="flex items-center justify-between">
                             <div>
-                              <div className="text-[var(--real-green-dark)] text-sm font-medium">Seus Pontos RRC</div>
-                              <div className="text-[var(--real-green-dark)] text-3xl font-bold">1.250</div>
+                              <div className="text-[var(--real-green-dark)] text-sm font-semibold opacity-80">Seus Pontos RRC</div>
+                              <div className="text-[var(--real-green-dark)] text-4xl font-black">1.250</div>
                             </div>
                             <div className="text-[var(--real-green-dark)] text-right">
-                              <div className="text-sm">Equivale a</div>
-                              <div className="text-xl font-bold">R$ 25,00</div>
+                              <div className="text-sm font-medium opacity-80">Equivale a</div>
+                              <div className="text-2xl font-black">R$ 25,00</div>
                             </div>
                           </div>
                         </div>
                         
                         {/* Quick Actions */}
                         <div className="grid grid-cols-2 gap-4">
-                          <div className="bg-white border border-gray-200 rounded-xl p-4 shadow-sm">
-                            <div className="w-10 h-10 bg-[var(--real-green-dark)] rounded-lg flex items-center justify-center mb-3">
-                              <MapPin className="text-white text-lg" />
+                          <div className="bg-white rounded-2xl p-5 shadow-lg border border-gray-100">
+                            <div className="w-12 h-12 bg-gradient-to-br from-[var(--real-green-dark)] to-emerald-600 rounded-2xl flex items-center justify-center mb-4 shadow-md">
+                              <MapPin className="text-white text-xl" />
                             </div>
-                            <div className="text-xs text-gray-600">Posto mais próximo</div>
-                            <div className="text-sm font-semibold text-gray-800">2.5 km</div>
+                            <div className="text-xs text-gray-500 font-medium uppercase tracking-wide">Posto mais próximo</div>
+                            <div className="text-lg font-bold text-gray-900">2.5 km</div>
                           </div>
-                          <div className="bg-white border border-gray-200 rounded-xl p-4 shadow-sm">
-                            <div className="w-10 h-10 bg-[var(--real-green-medium)] rounded-lg flex items-center justify-center mb-3">
-                              <Gift className="text-white text-lg" />
+                          <div className="bg-white rounded-2xl p-5 shadow-lg border border-gray-100">
+                            <div className="w-12 h-12 bg-gradient-to-br from-orange-500 to-red-500 rounded-2xl flex items-center justify-center mb-4 shadow-md">
+                              <Gift className="text-white text-xl" />
                             </div>
-                            <div className="text-xs text-gray-600">Ofertas</div>
-                            <div className="text-sm font-semibold text-gray-800">3 novas</div>
+                            <div className="text-xs text-gray-500 font-medium uppercase tracking-wide">Ofertas</div>
+                            <div className="text-lg font-bold text-gray-900">3 novas</div>
+                          </div>
+                        </div>
+                        
+                        {/* Recent Activity */}
+                        <div className="bg-white rounded-2xl p-5 shadow-lg border border-gray-100">
+                          <div className="text-sm font-semibold text-gray-700 mb-3">Último Abastecimento</div>
+                          <div className="flex items-center justify-between">
+                            <div className="flex items-center space-x-3">
+                              <div className="w-10 h-10 bg-green-100 rounded-2xl flex items-center justify-center">
+                                <Fuel className="text-green-600 text-lg" />
+                              </div>
+                              <div>
+                                <div className="text-sm font-semibold text-gray-900">Real Center - Centro</div>
+                                <div className="text-xs text-gray-500">Há 2 dias</div>
+                              </div>
+                            </div>
+                            <div className="text-right">
+                              <div className="text-lg font-bold text-gray-900">+85 pts</div>
+                              <div className="text-xs text-green-600 font-medium">Economizou R$ 12,50</div>
+                            </div>
                           </div>
                         </div>
                       </div>
@@ -146,8 +178,8 @@ export default function Home() {
                 </div>
                 
                 {/* Floating Background Elements */}
-                <div className="absolute -z-10 top-6 -left-6 w-80 h-[580px] bg-[var(--real-yellow)]/20 rounded-[3rem] blur-2xl"></div>
-                <div className="absolute -z-20 top-12 -left-12 w-80 h-[580px] bg-[var(--real-green-medium)]/10 rounded-[3rem] blur-3xl"></div>
+                <div className="absolute -z-10 top-8 -left-8 w-80 h-[580px] bg-[var(--real-yellow)]/30 rounded-[3rem] blur-3xl opacity-60"></div>
+                <div className="absolute -z-20 top-16 -left-16 w-80 h-[580px] bg-[var(--real-green-medium)]/20 rounded-[3rem] blur-[60px] opacity-40"></div>
               </div>
             </div>
 
@@ -240,72 +272,102 @@ export default function Home() {
             {/* Phone Mockup Desktop */}
             <div className="relative flex justify-center">
               <div className="relative">
+                {/* Phone Shadow */}
+                <div className="absolute top-4 left-4 w-72 h-[520px] bg-black/25 rounded-[2.5rem] blur-xl"></div>
+                
                 {/* Phone Frame */}
-                <div className="w-72 h-[520px] bg-black rounded-[2.5rem] p-2 shadow-2xl transform hover:scale-105 transition-all duration-300">
-                  <div className="w-full h-full bg-white rounded-[2rem] overflow-hidden relative">
-                    {/* Notch */}
-                    <div className="absolute top-0 left-1/2 transform -translate-x-1/2 w-32 h-6 bg-black rounded-b-2xl z-10"></div>
+                <div className="relative w-72 h-[520px] bg-gradient-to-b from-gray-800 to-black rounded-[2.5rem] p-1 shadow-2xl border border-gray-700 transform hover:scale-105 transition-all duration-300">
+                  <div className="w-full h-full bg-black rounded-[2.3rem] overflow-hidden relative">
+                    {/* Dynamic Island */}
+                    <div className="absolute top-2 left-1/2 transform -translate-x-1/2 w-28 h-7 bg-black rounded-full z-20 border border-gray-600"></div>
                     
                     {/* Screen Content */}
-                    <div className="w-full h-full bg-gradient-to-b from-white to-gray-50 flex flex-col">
+                    <div className="w-full h-full bg-gradient-to-b from-white via-gray-50 to-gray-100 flex flex-col">
                       {/* Status Bar */}
-                      <div className="h-12 flex items-center justify-between px-6 pt-8">
-                        <div className="text-black text-sm font-medium">9:41</div>
+                      <div className="h-14 flex items-center justify-between px-6 pt-10">
+                        <div className="text-black text-sm font-semibold">9:41</div>
                         <div className="flex items-center space-x-1">
-                          <div className="w-4 h-2 bg-black rounded-sm"></div>
-                          <div className="w-6 h-3 border border-black rounded-sm"></div>
+                          <div className="flex space-x-0.5">
+                            <div className="w-0.5 h-2 bg-black rounded-full opacity-40"></div>
+                            <div className="w-0.5 h-2 bg-black rounded-full opacity-60"></div>
+                            <div className="w-0.5 h-2 bg-black rounded-full opacity-80"></div>
+                            <div className="w-0.5 h-2 bg-black rounded-full"></div>
+                          </div>
+                          <div className="w-5 h-2.5 border border-black rounded-sm">
+                            <div className="w-3 h-1 bg-green-500 rounded-sm ml-0.5 mt-0.5"></div>
+                          </div>
                         </div>
                       </div>
                       
                       {/* App Header */}
-                      <div className="px-6 py-4 bg-[var(--real-green-dark)] text-white">
+                      <div className="px-6 py-4 bg-gradient-to-r from-[var(--real-green-dark)] to-emerald-700 text-white shadow-lg">
                         <div className="flex items-center justify-between">
                           <div className="flex items-center space-x-3">
-                            <div className="w-10 h-10 bg-[var(--real-yellow)] rounded-xl flex items-center justify-center">
+                            <div className="w-11 h-11 bg-[var(--real-yellow)] rounded-xl flex items-center justify-center shadow-md">
                               <Fuel className="text-[var(--real-green-dark)] text-lg" />
                             </div>
                             <div>
-                              <div className="font-bold text-lg">Rede Real Center</div>
-                              <div className="text-sm text-white/80">Olá, Maria!</div>
+                              <div className="font-bold text-lg text-white">Rede Real Center</div>
+                              <div className="text-sm text-yellow-200">Olá, Maria Silva!</div>
                             </div>
                           </div>
-                          <div className="w-8 h-8 bg-white/20 rounded-full flex items-center justify-center">
-                            <User className="text-white text-sm" />
+                          <div className="w-9 h-9 bg-white/20 backdrop-blur-sm rounded-xl flex items-center justify-center border border-white/30">
+                            <User className="text-white text-base" />
                           </div>
                         </div>
                       </div>
                       
                       {/* Main Content */}
-                      <div className="flex-1 px-6 py-6 space-y-4">
+                      <div className="flex-1 px-6 py-5 space-y-4">
                         {/* Points Card */}
-                        <div className="bg-[var(--real-yellow)] rounded-2xl p-4">
+                        <div className="bg-gradient-to-r from-[var(--real-yellow)] to-yellow-400 rounded-2xl p-4 shadow-lg">
                           <div className="flex items-center justify-between">
                             <div>
-                              <div className="text-[var(--real-green-dark)] text-sm font-medium">Seus Pontos RRC</div>
-                              <div className="text-[var(--real-green-dark)] text-2xl font-bold">1.250</div>
+                              <div className="text-[var(--real-green-dark)] text-xs font-semibold opacity-80">Seus Pontos RRC</div>
+                              <div className="text-[var(--real-green-dark)] text-3xl font-black">1.250</div>
                             </div>
                             <div className="text-[var(--real-green-dark)] text-right">
-                              <div className="text-sm">Equivale a</div>
-                              <div className="text-lg font-bold">R$ 25,00</div>
+                              <div className="text-xs font-medium opacity-80">Equivale a</div>
+                              <div className="text-lg font-black">R$ 25,00</div>
                             </div>
                           </div>
                         </div>
                         
                         {/* Quick Actions */}
                         <div className="grid grid-cols-2 gap-3">
-                          <div className="bg-white border border-gray-200 rounded-xl p-4 shadow-sm">
-                            <div className="w-8 h-8 bg-[var(--real-green-dark)] rounded-lg flex items-center justify-center mb-2">
+                          <div className="bg-white rounded-xl p-4 shadow-md border border-gray-100">
+                            <div className="w-9 h-9 bg-gradient-to-br from-[var(--real-green-dark)] to-emerald-600 rounded-xl flex items-center justify-center mb-3 shadow-sm">
                               <MapPin className="text-white text-sm" />
                             </div>
-                            <div className="text-xs text-gray-600">Posto mais próximo</div>
-                            <div className="text-sm font-semibold text-gray-800">2.5 km</div>
+                            <div className="text-xs text-gray-500 font-medium uppercase tracking-wide">Posto mais próximo</div>
+                            <div className="text-sm font-bold text-gray-900">2.5 km</div>
                           </div>
-                          <div className="bg-white border border-gray-200 rounded-xl p-4 shadow-sm">
-                            <div className="w-8 h-8 bg-[var(--real-green-medium)] rounded-lg flex items-center justify-center mb-2">
+                          <div className="bg-white rounded-xl p-4 shadow-md border border-gray-100">
+                            <div className="w-9 h-9 bg-gradient-to-br from-orange-500 to-red-500 rounded-xl flex items-center justify-center mb-3 shadow-sm">
                               <Gift className="text-white text-sm" />
                             </div>
-                            <div className="text-xs text-gray-600">Ofertas</div>
-                            <div className="text-sm font-semibold text-gray-800">3 novas</div>
+                            <div className="text-xs text-gray-500 font-medium uppercase tracking-wide">Ofertas</div>
+                            <div className="text-sm font-bold text-gray-900">3 novas</div>
+                          </div>
+                        </div>
+                        
+                        {/* Bottom Section */}
+                        <div className="bg-white rounded-xl p-4 shadow-md border border-gray-100">
+                          <div className="text-xs font-semibold text-gray-700 mb-2">Último Abastecimento</div>
+                          <div className="flex items-center justify-between">
+                            <div className="flex items-center space-x-2">
+                              <div className="w-8 h-8 bg-green-100 rounded-xl flex items-center justify-center">
+                                <Fuel className="text-green-600 text-sm" />
+                              </div>
+                              <div>
+                                <div className="text-xs font-semibold text-gray-900">Real Center - Centro</div>
+                                <div className="text-xs text-gray-500">Há 2 dias</div>
+                              </div>
+                            </div>
+                            <div className="text-right">
+                              <div className="text-sm font-bold text-gray-900">+85 pts</div>
+                              <div className="text-xs text-green-600 font-medium">-R$ 12,50</div>
+                            </div>
                           </div>
                         </div>
                       </div>
@@ -314,8 +376,8 @@ export default function Home() {
                 </div>
                 
                 {/* Floating Background Elements */}
-                <div className="absolute -z-10 top-6 -left-6 w-64 h-[450px] sm:w-72 sm:h-[520px] bg-[var(--real-yellow)]/20 rounded-[2.5rem] blur-2xl"></div>
-                <div className="absolute -z-20 top-12 -left-12 w-64 h-[450px] sm:w-72 sm:h-[520px] bg-[var(--real-green-medium)]/10 rounded-[2.5rem] blur-3xl"></div>
+                <div className="absolute -z-10 top-6 -left-6 w-72 h-[520px] bg-[var(--real-yellow)]/25 rounded-[2.5rem] blur-2xl opacity-60"></div>
+                <div className="absolute -z-20 top-12 -left-12 w-72 h-[520px] bg-[var(--real-green-medium)]/15 rounded-[2.5rem] blur-3xl opacity-40"></div>
               </div>
             </div>
           </div>
