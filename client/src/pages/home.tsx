@@ -463,8 +463,8 @@ export default function Home() {
 
           <div className="grid md:grid-cols-3 gap-8">
             {/* Card 1: Posto Real Center II */}
-            <Card className="bg-white shadow-lg border-0 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
-              <CardContent className="p-8">
+            <Card className="bg-white shadow-lg border-0 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 h-full">
+              <CardContent className="p-8 flex flex-col h-full">
                 <div className="flex items-center mb-6">
                   <div className="w-16 h-16 bg-[var(--real-green-dark)] rounded-full flex items-center justify-center mr-4">
                     <Fuel className="text-[var(--real-yellow)] text-2xl" />
@@ -476,7 +476,7 @@ export default function Home() {
                   </div>
                 </div>
                 
-                <div className="mb-6">
+                <div className="mb-8 flex-grow">
                   <div className="flex items-start space-x-2 mb-3">
                     <MapPin className="w-5 h-5 text-[var(--real-green-dark)] mt-0.5 flex-shrink-0" />
                     <p className="text-gray-700 font-medium">
@@ -485,15 +485,7 @@ export default function Home() {
                   </div>
                 </div>
 
-                <div className="mb-8">
-                  <h4 className="font-semibold text-[var(--real-green-dark)] mb-3">Serviços:</h4>
-                  <div className="space-y-2 text-sm text-gray-600">
-                    <div>⛽ Gasolina, Etanol, Diesel</div>
-                    <div>🏪 Conveniência 24h</div>
-                  </div>
-                </div>
-
-                <Button className="w-full bg-[var(--real-green-dark)] hover:bg-[var(--real-green-medium)] text-white py-3 rounded-xl flex items-center justify-center space-x-2 transition-all">
+                <Button className="w-full bg-[var(--real-green-dark)] hover:bg-[var(--real-green-medium)] text-white py-3 rounded-xl flex items-center justify-center space-x-2 transition-all mt-auto">
                   <MapPin className="w-5 h-5" />
                   <span>Ver no Google Maps</span>
                 </Button>
@@ -501,8 +493,8 @@ export default function Home() {
             </Card>
 
             {/* Card 2: Posto Real Center */}
-            <Card className="bg-white shadow-lg border-0 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
-              <CardContent className="p-8">
+            <Card className="bg-white shadow-lg border-0 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 h-full">
+              <CardContent className="p-8 flex flex-col h-full">
                 <div className="flex items-center mb-6">
                   <div className="w-16 h-16 bg-[var(--real-green-dark)] rounded-full flex items-center justify-center mr-4">
                     <Fuel className="text-[var(--real-yellow)] text-2xl" />
@@ -514,7 +506,7 @@ export default function Home() {
                   </div>
                 </div>
                 
-                <div className="mb-6">
+                <div className="mb-8 flex-grow">
                   <div className="flex items-start space-x-2 mb-3">
                     <MapPin className="w-5 h-5 text-[var(--real-green-dark)] mt-0.5 flex-shrink-0" />
                     <p className="text-gray-700 font-medium">
@@ -523,16 +515,7 @@ export default function Home() {
                   </div>
                 </div>
 
-                <div className="mb-8">
-                  <h4 className="font-semibold text-[var(--real-green-dark)] mb-3">Serviços:</h4>
-                  <div className="space-y-2 text-sm text-gray-600">
-                    <div>⛽ Gasolina, Etanol</div>
-                    <div>🥐 Padaria</div>
-                    <div>🧼 Lava Rápido</div>
-                  </div>
-                </div>
-
-                <Button className="w-full bg-[var(--real-green-dark)] hover:bg-[var(--real-green-medium)] text-white py-3 rounded-xl flex items-center justify-center space-x-2 transition-all">
+                <Button className="w-full bg-[var(--real-green-dark)] hover:bg-[var(--real-green-medium)] text-white py-3 rounded-xl flex items-center justify-center space-x-2 transition-all mt-auto">
                   <MapPin className="w-5 h-5" />
                   <span>Ver no Google Maps</span>
                 </Button>
@@ -540,8 +523,8 @@ export default function Home() {
             </Card>
 
             {/* Card 3: Posto Cumuru */}
-            <Card className="bg-white shadow-lg border-0 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
-              <CardContent className="p-8">
+            <Card className="bg-white shadow-lg border-0 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 h-full">
+              <CardContent className="p-8 flex flex-col h-full">
                 <div className="flex items-center mb-6">
                   <div className="w-16 h-16 bg-[var(--real-green-dark)] rounded-full flex items-center justify-center mr-4">
                     <Fuel className="text-[var(--real-yellow)] text-2xl" />
@@ -553,7 +536,7 @@ export default function Home() {
                   </div>
                 </div>
                 
-                <div className="mb-6">
+                <div className="mb-8 flex-grow">
                   <div className="flex items-start space-x-2 mb-3">
                     <MapPin className="w-5 h-5 text-[var(--real-green-dark)] mt-0.5 flex-shrink-0" />
                     <p className="text-gray-700 font-medium">
@@ -562,15 +545,7 @@ export default function Home() {
                   </div>
                 </div>
 
-                <div className="mb-8">
-                  <h4 className="font-semibold text-[var(--real-green-dark)] mb-3">Serviços:</h4>
-                  <div className="space-y-2 text-sm text-gray-600">
-                    <div>⛽ Gasolina, Etanol</div>
-                    <div>🎣 Loja de Pesca e Conveniência</div>
-                  </div>
-                </div>
-
-                <Button className="w-full bg-[var(--real-green-dark)] hover:bg-[var(--real-green-medium)] text-white py-3 rounded-xl flex items-center justify-center space-x-2 transition-all">
+                <Button className="w-full bg-[var(--real-green-dark)] hover:bg-[var(--real-green-medium)] text-white py-3 rounded-xl flex items-center justify-center space-x-2 transition-all mt-auto">
                   <MapPin className="w-5 h-5" />
                   <span>Ver no Google Maps</span>
                 </Button>
