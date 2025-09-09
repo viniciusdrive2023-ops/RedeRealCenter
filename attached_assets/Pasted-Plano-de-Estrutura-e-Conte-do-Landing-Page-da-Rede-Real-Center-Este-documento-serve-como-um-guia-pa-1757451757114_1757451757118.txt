@@ -1,0 +1,182 @@
+Plano de Estrutura e Conteúdo: Landing Page da Rede Real Center
+Este documento serve como um guia para a criação da landing page da Rede Real Center, detalhando a estrutura, o conteúdo de texto (copywriting) e os elementos visuais de cada seção.
+
+1. Informações Gerais
+Título da Página (Title Tag): Rede Real Center - Economize Abastecendo
+
+Público-alvo: Motoristas que buscam economia, praticidade e vantagens ao abastecer seus veículos.
+
+Objetivo Principal: Incentivar o download do aplicativo da Rede Real Center (disponível para iOS e Android).
+
+Paleta de Cores:
+
+Verde Principal: #166534 (Verde Escuro - para fundos, branding)
+
+Amarelo Destaque: #facc15 (Amarelo - para botões de ação e elementos de destaque)
+
+Texto Principal: #1f2937 (Cinza Escuro)
+
+Texto Secundário: #4b5563 (Cinza Médio)
+
+Branco e Off-white: Para fundos e textos sobre fundos escuros.
+
+Fonte Principal: Inter (pesos: Regular, Bold, ExtraBold)
+
+2. Estrutura da Página (Seção por Seção)
+Seção 1: Cabeçalho (Hero Section)
+Fundo: Gradiente de verde escuro (from-green-700 to-green-900).
+
+Navegação:
+
+Logo: Logo "Real Center" à esquerda.
+
+Botão (CTA): "Baixar App" à direita, com fundo amarelo e texto verde escuro.
+
+Conteúdo Principal (Grid de 2 colunas):
+
+Coluna Esquerda (Texto):
+
+Título (H1): O jeito mais fácil de abastecer, economizar e ganhar recompensas.
+
+Subtítulo (Parágrafo): Junte-se a milhares de motoristas que transformam seus abastecimentos em descontos e prêmios exclusivos. Baixe o app e comece a economizar hoje mesmo!
+
+Botões de Download: Botões lado a lado para "App Store" e "Google Play".
+
+Coluna Direita (Visual):
+
+Imagem: Mockup (imagem) de um smartphone exibindo a tela principal do aplicativo da Rede Real Center.
+
+Seção 2: Por que escolher a Rede Real Center?
+Fundo: Branco (bg-white).
+
+Conteúdo:
+
+Título (H2): Por que escolher a Rede Real Center?
+
+Subtítulo (Parágrafo): Descubra os benefícios que só o app da Rede Real Center oferece para você ter mais vantagens a cada abastecida.
+
+Cards de Vantagens (Grid de 3 colunas):
+
+Card 1:
+
+Ícone: Ícone representando "desconto" ou "dinheiro".
+
+Título: Abasteça com Desconto
+
+Descrição: Pague menos em cada litro. Acompanhe os preços em tempo real e ative descontos exclusivos pelo app.
+
+Card 2:
+
+Ícone: Ícone representando "presente" ou "recompensa".
+
+Título: Ganhe Recompensas
+
+Descrição: Cada abastecimento gera pontos que podem ser trocados por produtos, serviços e descontos especiais para você.
+
+Card 3:
+
+Ícone: Ícone de "mapa" ou "localização".
+
+Título: Encontre o Posto Ideal
+
+Descrição: Localize facilmente o posto Real Center mais próximo, verifique os combustíveis disponíveis e trace sua rota.
+
+Seção 3: Como Funciona?
+Fundo: Verde escuro (bg-green-800) com texto em branco/amarelo.
+
+Conteúdo:
+
+Título (H2): É simples e rápido
+
+Subtítulo (Parágrafo): Em apenas 4 passos você já começa a aproveitar todas as vantagens.
+
+Linha do Tempo (4 Passos Horizontais):
+
+Passo 1:
+
+Número: 1 (dentro de um círculo amarelo).
+
+Título: Baixe o app
+
+Descrição: Disponível para iOS e Android.
+
+Passo 2:
+
+Número: 2
+
+Título: Cadastre-se
+
+Descrição: É rápido, fácil e seguro.
+
+Passo 3:
+
+Número: 3
+
+Título: Abasteça e Acumule
+
+Descrição: Identifique-se no posto e junte pontos.
+
+Passo 4:
+
+Número: 4
+
+Título: Troque por Vantagens
+
+Descrição: Use seus pontos para obter descontos, produtos e serviços.
+
+Seção 4: Depoimentos de Clientes
+Fundo: Verde bem escuro (bg-green-900) com texto em branco.
+
+Conteúdo:
+
+Título (H2): O que nossos clientes dizem
+
+Subtítulo (Parágrafo): Confiança que se reflete na satisfação de quem abastece com a gente.
+
+Cards de Depoimentos (Grid de 3 colunas):
+
+Card 1:
+
+Avaliação: ★★★★★ (estrelas em amarelo).
+
+Texto: "Adoro a facilidade de checar o preço dos combustíveis pelo app. **Realmente ajuda a economizar de verdade** no fim do mês."
+
+Cliente: Foto, Nome (Carla S.) e Cliente desde 2022.
+
+Card 2:
+
+Avaliação: ★★★★★
+
+Texto: "Sempre abasteço na Rede Real Center, e o app tornou tudo mais prático. **Acumular pontos e trocar por produtos é muito fácil!**"
+
+Cliente: Foto, Nome (Marcos L.) e Cliente desde 2021.
+
+Card 3:
+
+Avaliação: ★★★★★
+
+Texto: "O app é excelente e o atendimento nos postos é sempre nota 10. **A melhor rede da região, sem dúvidas.** Recomendo a todos!"
+
+Cliente: Foto, Nome (Juliana P.) e Cliente desde 2023.
+
+Seção 5: Chamada para Ação Final (CTA)
+Fundo: Amarelo (bg-yellow-400).
+
+Conteúdo:
+
+Título (H2): Comece a economizar agora mesmo.
+
+Subtítulo (Parágrafo): Baixe o app da Rede Real Center e aproveite todas as vantagens exclusivas que preparamos especialmente para você.
+
+Botões de Download: Repetir os botões da "App Store" e "Google Play".
+
+3. Rodapé (Footer)
+Fundo: Cinza bem escuro (bg-gray-900).
+
+Conteúdo (Organizado em 3 colunas):
+
+Coluna Esquerda: Logo "Real Center" e © 2024 Rede Real Center. Todos os direitos reservados.
+
+Coluna Central: Links de Termos de Uso e Política de Privacidade.
+
+Coluna Direita: Ícones de redes sociais (Facebook, Instagram, etc.).
