@@ -3,6 +3,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { FaApple, FaGooglePlay, FaInstagram, FaFacebook, FaTwitter, FaLinkedin } from "react-icons/fa";
 import { Fuel, Gift, MapPin, Download, UserPlus, Trophy, Shield, Smartphone, Star, User } from "lucide-react";
 import logoRRC from "@assets/fundo transparente_1754003066988.png";
+import appScreenshot from "@assets/Sem Título-1_1757452706884.png";
 
 export default function Home() {
   return (
@@ -83,113 +84,12 @@ export default function Home() {
                     {/* Dynamic Island */}
                     <div className="absolute top-2 left-1/2 transform -translate-x-1/2 w-32 h-8 bg-black rounded-full z-20 border border-gray-600"></div>
                     
-                    {/* Screen Content - Real App Interface */}
-                    <div className="w-full h-full bg-gray-50 flex flex-col">
-                      {/* Status Bar */}
-                      <div className="h-16 flex items-center justify-between px-6 pt-12 bg-white">
-                        <div className="text-black text-base font-semibold">18:11</div>
-                        <div className="flex items-center space-x-1">
-                          <div className="flex space-x-0.5">
-                            <div className="w-1 h-3 bg-black rounded-full"></div>
-                            <div className="w-1 h-3 bg-black rounded-full"></div>
-                            <div className="w-1 h-3 bg-black rounded-full"></div>
-                            <div className="w-1 h-3 bg-black rounded-full opacity-40"></div>
-                          </div>
-                          <svg className="w-4 h-4 text-black" fill="currentColor" viewBox="0 0 20 20">
-                            <path fillRule="evenodd" d="M17.778 8.222c-4.296-4.296-11.26-4.296-15.556 0A1 1 0 01.808 6.808c5.076-5.077 13.308-5.077 18.384 0a1 1 0 01-1.414 1.414zM14.95 11.05a7 7 0 00-9.9 0 1 1 0 01-1.414-1.414 9 9 0 0112.728 0 1 1 0 01-1.414 1.414zM12.12 13.88a3 3 0 00-4.24 0 1 1 0 01-1.415-1.415 5 5 0 017.07 0 1 1 0 01-1.415 1.415zM9 16a1 1 0 112 0 1 1 0 01-2 0z" clipRule="evenodd" />
-                          </svg>
-                          <div className="bg-black text-white text-xs px-1 rounded font-bold">18</div>
-                        </div>
-                      </div>
-                      
-                      {/* Header */}
-                      <div className="px-6 py-4 bg-white border-b border-gray-100">
-                        <div className="flex items-center space-x-4">
-                          <svg className="w-6 h-6 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
-                          </svg>
-                          <h1 className="text-lg font-semibold text-gray-900">Selecionar Postos</h1>
-                        </div>
-                      </div>
-                      
-                      {/* Search Bar */}
-                      <div className="px-6 py-4 bg-white">
-                        <div className="bg-gray-100 rounded-xl px-4 py-3 flex items-center space-x-3">
-                          <svg className="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-                          </svg>
-                          <span className="text-gray-500">Buscar</span>
-                        </div>
-                      </div>
-                      
-                      {/* Gas Stations List */}
-                      <div className="flex-1 px-6 py-2 space-y-3">
-                        {/* Posto Real Center II */}
-                        <div className="bg-white rounded-2xl p-4 shadow-sm border border-gray-100">
-                          <div className="flex items-start space-x-4">
-                            <div className="w-12 h-12 bg-[var(--real-green-dark)] rounded-full flex items-center justify-center flex-shrink-0">
-                              <span className="text-white text-xs font-bold">RC</span>
-                            </div>
-                            <div className="flex-1">
-                              <h3 className="font-semibold text-gray-900 mb-1">Posto Real Center II</h3>
-                              <p className="text-sm text-gray-500 mb-2">AVENIDA PAULO SOUTO, 1270 JARDIM PLANALTO - VILA CARAIPE</p>
-                              <div className="flex items-center justify-between">
-                                <div className="flex items-center space-x-1">
-                                  <div className="w-2 h-2 bg-green-500 rounded-full"></div>
-                                  <span className="text-sm text-green-600 font-medium">Aberto das 6h00 às 19h00</span>
-                                </div>
-                                <button className="text-xs text-gray-600 bg-gray-100 px-3 py-1.5 rounded-full font-medium">Como Chegar</button>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                        
-                        {/* Posto Real Center */}
-                        <div className="bg-white rounded-2xl p-4 shadow-sm border border-gray-100">
-                          <div className="flex items-start space-x-4">
-                            <div className="w-12 h-12 bg-[var(--real-green-dark)] rounded-full flex items-center justify-center flex-shrink-0">
-                              <span className="text-white text-xs font-bold">RC</span>
-                            </div>
-                            <div className="flex-1">
-                              <h3 className="font-semibold text-gray-900 mb-1">Posto Real Center</h3>
-                              <p className="text-sm text-gray-500 mb-2">AVENIDA PERIMETRAL, 348 TERREO - CENTRO</p>
-                              <div className="flex items-center justify-between">
-                                <div className="flex items-center space-x-1">
-                                  <div className="w-2 h-2 bg-green-500 rounded-full"></div>
-                                  <span className="text-sm text-green-600 font-medium">Aberto das 6h00 às 20h00</span>
-                                </div>
-                                <button className="text-xs text-gray-600 bg-gray-100 px-3 py-1.5 rounded-full font-medium">Como Chegar</button>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                        
-                        {/* Posto Cumuru */}
-                        <div className="bg-white rounded-2xl p-4 shadow-sm border border-gray-100">
-                          <div className="flex items-start space-x-4">
-                            <div className="w-12 h-12 bg-[var(--real-green-dark)] rounded-full flex items-center justify-center flex-shrink-0">
-                              <span className="text-white text-xs font-bold">RC</span>
-                            </div>
-                            <div className="flex-1">
-                              <h3 className="font-semibold text-gray-900 mb-1">Posto Cumuru</h3>
-                              <p className="text-sm text-gray-500 mb-2">ROD PRADO / CUMURUXATIBA, KM 26 - AREIA PRETA/CUMURUXATIBA</p>
-                              <div className="flex items-center justify-between">
-                                <div className="flex items-center space-x-1">
-                                  <div className="w-2 h-2 bg-green-500 rounded-full"></div>
-                                  <span className="text-sm text-green-600 font-medium">Aberto das 6h00 às 19h00</span>
-                                </div>
-                                <button className="text-xs text-gray-600 bg-gray-100 px-3 py-1.5 rounded-full font-medium">Como Chegar</button>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      
-                      {/* Home Indicator */}
-                      <div className="flex justify-center py-4">
-                        <div className="w-32 h-1 bg-black rounded-full"></div>
-                      </div>
-                    </div>
+                    {/* Real App Screenshot */}
+                    <img 
+                      src={appScreenshot}
+                      alt="Rede Real Center App - Selecionar Postos"
+                      className="w-full h-full object-cover rounded-[2.7rem]"
+                    />
                   </div>
                 </div>
                 
@@ -297,113 +197,12 @@ export default function Home() {
                     {/* Dynamic Island */}
                     <div className="absolute top-2 left-1/2 transform -translate-x-1/2 w-28 h-7 bg-black rounded-full z-20 border border-gray-600"></div>
                     
-                    {/* Screen Content - Real App Interface (Desktop) */}
-                    <div className="w-full h-full bg-gray-50 flex flex-col">
-                      {/* Status Bar */}
-                      <div className="h-12 flex items-center justify-between px-5 pt-8 bg-white">
-                        <div className="text-black text-sm font-semibold">18:11</div>
-                        <div className="flex items-center space-x-1">
-                          <div className="flex space-x-0.5">
-                            <div className="w-0.5 h-2.5 bg-black rounded-full"></div>
-                            <div className="w-0.5 h-2.5 bg-black rounded-full"></div>
-                            <div className="w-0.5 h-2.5 bg-black rounded-full"></div>
-                            <div className="w-0.5 h-2.5 bg-black rounded-full opacity-40"></div>
-                          </div>
-                          <svg className="w-3.5 h-3.5 text-black" fill="currentColor" viewBox="0 0 20 20">
-                            <path fillRule="evenodd" d="M17.778 8.222c-4.296-4.296-11.26-4.296-15.556 0A1 1 0 01.808 6.808c5.076-5.077 13.308-5.077 18.384 0a1 1 0 01-1.414 1.414zM14.95 11.05a7 7 0 00-9.9 0 1 1 0 01-1.414-1.414 9 9 0 0112.728 0 1 1 0 01-1.414 1.414zM12.12 13.88a3 3 0 00-4.24 0 1 1 0 01-1.415-1.415 5 5 0 017.07 0 1 1 0 01-1.415 1.415zM9 16a1 1 0 112 0 1 1 0 01-2 0z" clipRule="evenodd" />
-                          </svg>
-                          <div className="bg-black text-white text-xs px-1 rounded font-bold">18</div>
-                        </div>
-                      </div>
-                      
-                      {/* Header */}
-                      <div className="px-5 py-3 bg-white border-b border-gray-100">
-                        <div className="flex items-center space-x-3">
-                          <svg className="w-5 h-5 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
-                          </svg>
-                          <h1 className="text-base font-semibold text-gray-900">Selecionar Postos</h1>
-                        </div>
-                      </div>
-                      
-                      {/* Search Bar */}
-                      <div className="px-5 py-3 bg-white">
-                        <div className="bg-gray-100 rounded-xl px-3 py-2.5 flex items-center space-x-2">
-                          <svg className="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-                          </svg>
-                          <span className="text-sm text-gray-500">Buscar</span>
-                        </div>
-                      </div>
-                      
-                      {/* Gas Stations List */}
-                      <div className="flex-1 px-5 py-2 space-y-2.5 overflow-y-auto">
-                        {/* Posto Real Center II */}
-                        <div className="bg-white rounded-xl p-3 shadow-sm border border-gray-100">
-                          <div className="flex items-start space-x-3">
-                            <div className="w-10 h-10 bg-[var(--real-green-dark)] rounded-full flex items-center justify-center flex-shrink-0">
-                              <span className="text-white text-xs font-bold">RC</span>
-                            </div>
-                            <div className="flex-1 min-w-0">
-                              <h3 className="font-semibold text-gray-900 text-sm mb-1">Posto Real Center II</h3>
-                              <p className="text-xs text-gray-500 mb-2">AVENIDA PAULO SOUTO, 1270 JARDIM PLANALTO</p>
-                              <div className="flex items-center justify-between">
-                                <div className="flex items-center space-x-1">
-                                  <div className="w-1.5 h-1.5 bg-green-500 rounded-full"></div>
-                                  <span className="text-xs text-green-600 font-medium">Aberto das 6h00 às 19h00</span>
-                                </div>
-                                <button className="text-xs text-gray-600 bg-gray-100 px-2 py-1 rounded-full font-medium">Como Chegar</button>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                        
-                        {/* Posto Real Center */}
-                        <div className="bg-white rounded-xl p-3 shadow-sm border border-gray-100">
-                          <div className="flex items-start space-x-3">
-                            <div className="w-10 h-10 bg-[var(--real-green-dark)] rounded-full flex items-center justify-center flex-shrink-0">
-                              <span className="text-white text-xs font-bold">RC</span>
-                            </div>
-                            <div className="flex-1 min-w-0">
-                              <h3 className="font-semibold text-gray-900 text-sm mb-1">Posto Real Center</h3>
-                              <p className="text-xs text-gray-500 mb-2">AVENIDA PERIMETRAL, 348 TERREO - CENTRO</p>
-                              <div className="flex items-center justify-between">
-                                <div className="flex items-center space-x-1">
-                                  <div className="w-1.5 h-1.5 bg-green-500 rounded-full"></div>
-                                  <span className="text-xs text-green-600 font-medium">Aberto das 6h00 às 20h00</span>
-                                </div>
-                                <button className="text-xs text-gray-600 bg-gray-100 px-2 py-1 rounded-full font-medium">Como Chegar</button>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                        
-                        {/* Posto Cumuru */}
-                        <div className="bg-white rounded-xl p-3 shadow-sm border border-gray-100">
-                          <div className="flex items-start space-x-3">
-                            <div className="w-10 h-10 bg-[var(--real-green-dark)] rounded-full flex items-center justify-center flex-shrink-0">
-                              <span className="text-white text-xs font-bold">RC</span>
-                            </div>
-                            <div className="flex-1 min-w-0">
-                              <h3 className="font-semibold text-gray-900 text-sm mb-1">Posto Cumuru</h3>
-                              <p className="text-xs text-gray-500 mb-2">ROD PRADO / CUMURUXATIBA, KM 26</p>
-                              <div className="flex items-center justify-between">
-                                <div className="flex items-center space-x-1">
-                                  <div className="w-1.5 h-1.5 bg-green-500 rounded-full"></div>
-                                  <span className="text-xs text-green-600 font-medium">Aberto das 6h00 às 19h00</span>
-                                </div>
-                                <button className="text-xs text-gray-600 bg-gray-100 px-2 py-1 rounded-full font-medium">Como Chegar</button>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      
-                      {/* Home Indicator */}
-                      <div className="flex justify-center py-2">
-                        <div className="w-20 h-1 bg-black rounded-full"></div>
-                      </div>
-                    </div>
+                    {/* Real App Screenshot */}
+                    <img 
+                      src={appScreenshot}
+                      alt="Rede Real Center App - Selecionar Postos"
+                      className="w-full h-full object-cover rounded-[2.2rem]"
+                    />
                   </div>
                 </div>
                 
