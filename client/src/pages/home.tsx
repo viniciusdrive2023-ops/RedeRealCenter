@@ -19,7 +19,6 @@ export default function Home() {
           <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-[var(--real-green-medium)]/30 rounded-full blur-2xl animate-pulse delay-500"></div>
           
           {/* Geometric Shapes */}
-          <div className="absolute top-32 right-32 w-20 h-20 border-2 border-[var(--real-yellow)]/30 rotate-45 animate-spin-slow"></div>
           <div className="absolute bottom-40 left-40 w-16 h-16 bg-white/10 transform rotate-12 animate-bounce delay-700"></div>
           
           {/* Grid Pattern */}
