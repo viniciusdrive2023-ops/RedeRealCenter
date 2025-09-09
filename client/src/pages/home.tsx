@@ -7,6 +7,33 @@ import logoRRC from "@assets/fundo transparente_1754003066988.png";
 export default function Home() {
   return (
     <div className="min-h-screen bg-white">
+      
+      {/* Navigation */}
+      <nav className="bg-[var(--real-green-dark)] text-white py-4 relative z-50">
+        <div className="container mx-auto px-6 max-w-7xl">
+          <div className="flex items-center justify-between">
+            <div className="flex items-center space-x-3">
+              <img 
+                src={logoRRC} 
+                alt="Rede Real Center" 
+                className="h-12 w-auto"
+                onError={(e) => {
+                  e.currentTarget.style.display = 'none';
+                  const nextEl = e.currentTarget.nextElementSibling as HTMLElement;
+                  if (nextEl) nextEl.style.display = 'flex';
+                }}
+              />
+              <div className="hidden h-12 w-12 bg-[var(--real-yellow)] rounded-lg items-center justify-center">
+                <Fuel className="text-[var(--real-green-dark)] text-xl" />
+              </div>
+              <span className="text-2xl font-bold">Real Center</span>
+            </div>
+            <Button className="bg-[var(--real-yellow)] hover:bg-yellow-300 text-[var(--real-green-dark)] font-bold px-6 py-2 rounded-lg transition-colors">
+              Baixar App
+            </Button>
+          </div>
+        </div>
+      </nav>
 
       {/* Hero Section */}
       <section className="relative bg-gradient-to-br from-[var(--real-green-dark)] via-[var(--real-green-medium)] to-[var(--real-green-dark)] text-white overflow-hidden min-h-[75vh] flex items-center">
@@ -402,10 +429,10 @@ export default function Home() {
               <span className="text-[var(--real-yellow)] font-semibold text-sm uppercase tracking-wider">Simples e Rápido</span>
             </div>
             <h2 className="text-2xl sm:text-3xl lg:text-6xl font-black mb-6 leading-tight">
-              Como <span className="text-[var(--real-yellow)]">funciona</span>?
+              É <span className="text-[var(--real-yellow)]">simples e rápido</span>
             </h2>
             <p className="text-xl text-white/90 max-w-3xl mx-auto leading-relaxed">
-              Em apenas 4 passos simples você já está economizando em cada abastecimento
+              Em apenas 4 passos você já começa a aproveitar todas as vantagens.
             </p>
           </div>
           
@@ -421,7 +448,7 @@ export default function Home() {
                 </div>
               </div>
               <h3 className="text-2xl font-black mb-4 text-white">Baixe o app</h3>
-              <p className="text-white/80 text-lg leading-relaxed">Baixe gratuitamente na App Store ou Google Play</p>
+              <p className="text-white/80 text-lg leading-relaxed">Disponível para iOS e Android.</p>
             </div>
             
             <div className="text-center group relative">
@@ -435,7 +462,7 @@ export default function Home() {
                 </div>
               </div>
               <h3 className="text-2xl font-black mb-4 text-white">Cadastre-se</h3>
-              <p className="text-white/80 text-lg leading-relaxed">Crie sua conta rapidamente com seus dados básicos</p>
+              <p className="text-white/80 text-lg leading-relaxed">É rápido, fácil e seguro.</p>
             </div>
             
             <div className="text-center group relative">
@@ -448,8 +475,8 @@ export default function Home() {
                   <div className="absolute -top-3 -right-3 w-10 h-10 bg-white text-[var(--real-green-dark)] rounded-full flex items-center justify-center text-lg font-black shadow-lg">3</div>
                 </div>
               </div>
-              <h3 className="text-2xl font-black mb-4 text-white">Abasteça e acumule</h3>
-              <p className="text-white/80 text-lg leading-relaxed">A cada abastecimento você ganha pontos e descontos</p>
+              <h3 className="text-2xl font-black mb-4 text-white">Abasteça e Acumule</h3>
+              <p className="text-white/80 text-lg leading-relaxed">Identifique-se no posto e junte pontos.</p>
             </div>
             
             <div className="text-center group relative">
@@ -459,8 +486,8 @@ export default function Home() {
                   <div className="absolute -top-3 -right-3 w-10 h-10 bg-white text-[var(--real-green-dark)] rounded-full flex items-center justify-center text-lg font-black shadow-lg">4</div>
                 </div>
               </div>
-              <h3 className="text-2xl font-black mb-4 text-white">Troque por vantagens</h3>
-              <p className="text-white/80 text-lg leading-relaxed">Use seus pontos em promoções e produtos exclusivos</p>
+              <h3 className="text-2xl font-black mb-4 text-white">Troque por Vantagens</h3>
+              <p className="text-white/80 text-lg leading-relaxed">Use seus pontos para obter descontos, produtos e serviços.</p>
             </div>
           </div>
         </div>
@@ -474,7 +501,7 @@ export default function Home() {
               O que nossos clientes dizem
             </h2>
             <p className="text-xl text-white/90 max-w-2xl mx-auto">
-              Milhares de pessoas já economizam com o nosso app
+              Confiança que se reflete na satisfação de quem abastece com a gente.
             </p>
           </div>
           
@@ -489,38 +516,14 @@ export default function Home() {
                   </div>
                 </div>
                 <p className="text-lg mb-6 leading-relaxed">
-                  "App leve, rápido e cheio de promoções. Nota 10! Já economizei muito desde que comecei a usar."
+                  "Adoro a facilidade de checar o preço dos combustíveis pelo app. <strong>Realmente ajuda a economizar de verdade</strong> no fim do mês."
                 </p>
                 <div className="flex items-center">
                   <div className="w-12 h-12 bg-real-yellow rounded-full flex items-center justify-center mr-4">
                     <User className="real-green-dark" />
                   </div>
                   <div>
-                    <div className="font-semibold">Maria Silva</div>
-                    <div className="text-white/70 text-sm">Cliente desde 2023</div>
-                  </div>
-                </div>
-              </CardContent>
-            </Card>
-            
-            <Card className="bg-white/10 backdrop-blur-sm border border-white/20">
-              <CardContent className="p-8">
-                <div className="flex items-center mb-4">
-                  <div className="flex real-yellow">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="w-4 h-4 fill-current" />
-                    ))}
-                  </div>
-                </div>
-                <p className="text-lg mb-6 leading-relaxed">
-                  "Muito mais fácil acompanhar os descontos e abastecer com economia. Recomendo para todos!"
-                </p>
-                <div className="flex items-center">
-                  <div className="w-12 h-12 bg-real-yellow rounded-full flex items-center justify-center mr-4">
-                    <User className="real-green-dark" />
-                  </div>
-                  <div>
-                    <div className="font-semibold">João Santos</div>
+                    <div className="font-semibold">Carla S.</div>
                     <div className="text-white/70 text-sm">Cliente desde 2022</div>
                   </div>
                 </div>
@@ -537,14 +540,38 @@ export default function Home() {
                   </div>
                 </div>
                 <p className="text-lg mb-6 leading-relaxed">
-                  "Interface simples e intuitiva. As recompensas são incríveis e uso os pontos toda semana!"
+                  "Sempre abasteço na Rede Real Center, e o app tornou tudo mais prático. <strong>Acumular pontos e trocar por produtos é muito fácil!</strong>"
                 </p>
                 <div className="flex items-center">
                   <div className="w-12 h-12 bg-real-yellow rounded-full flex items-center justify-center mr-4">
                     <User className="real-green-dark" />
                   </div>
                   <div>
-                    <div className="font-semibold">Ana Costa</div>
+                    <div className="font-semibold">Marcos L.</div>
+                    <div className="text-white/70 text-sm">Cliente desde 2021</div>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+            
+            <Card className="bg-white/10 backdrop-blur-sm border border-white/20">
+              <CardContent className="p-8">
+                <div className="flex items-center mb-4">
+                  <div className="flex real-yellow">
+                    {[...Array(5)].map((_, i) => (
+                      <Star key={i} className="w-4 h-4 fill-current" />
+                    ))}
+                  </div>
+                </div>
+                <p className="text-lg mb-6 leading-relaxed">
+                  "O app é excelente e o atendimento nos postos é sempre nota 10. <strong>A melhor rede da região, sem dúvidas.</strong> Recomendo a todos!"
+                </p>
+                <div className="flex items-center">
+                  <div className="w-12 h-12 bg-real-yellow rounded-full flex items-center justify-center mr-4">
+                    <User className="real-green-dark" />
+                  </div>
+                  <div>
+                    <div className="font-semibold">Juliana P.</div>
                     <div className="text-white/70 text-sm">Cliente desde 2023</div>
                   </div>
                 </div>
@@ -571,7 +598,7 @@ export default function Home() {
               Comece a <span className="text-[var(--real-green-dark)]">economizar</span> agora mesmo.
             </h2>
             <p className="text-base sm:text-xl lg:text-2xl mb-12 text-[var(--real-green-dark)]/80 leading-relaxed max-w-3xl mx-auto">
-              Baixe o app da Rede Real Center e aproveite todas as vantagens exclusivas. Seus primeiros descontos te esperam!
+              Baixe o app da Rede Real Center e aproveite todas as vantagens exclusivas que preparamos especialmente para você.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center items-center">
@@ -592,18 +619,19 @@ export default function Home() {
               </Button>
             </div>
             
-            <div className="mt-12 flex flex-wrap justify-center items-center gap-8 text-[var(--real-green-dark)]/70">
-              <div className="flex items-center space-x-2">
-                <Shield className="w-4 h-4" />
-                <span className="font-medium">100% Seguro</span>
+            {/* Featured Points - Trust Badges */}
+            <div className="mt-12 flex flex-wrap justify-center items-center gap-6 text-[var(--real-green-dark)]">
+              <div className="flex items-center space-x-2 bg-white/10 backdrop-blur-md rounded-full px-4 py-2 border border-white/20">
+                <Shield className="w-4 h-4 text-[var(--real-yellow)]" />
+                <span className="font-medium text-white">100% Seguro</span>
               </div>
-              <div className="flex items-center space-x-2">
-                <Download className="w-4 h-4" />
-                <span className="font-medium">Baixar Grátis</span>
+              <div className="flex items-center space-x-2 bg-white/10 backdrop-blur-md rounded-full px-4 py-2 border border-white/20">
+                <Download className="w-4 h-4 text-[var(--real-yellow)]" />
+                <span className="font-medium text-white">Baixar Grátis</span>
               </div>
-              <div className="flex items-center space-x-2">
-                <Smartphone className="w-4 h-4" />
-                <span className="font-medium">iOS & Android</span>
+              <div className="flex items-center space-x-2 bg-white/10 backdrop-blur-md rounded-full px-4 py-2 border border-white/20">
+                <Smartphone className="w-4 h-4 text-[var(--real-yellow)]" />
+                <span className="font-medium text-white">iOS & Android</span>
               </div>
             </div>
           </div>
