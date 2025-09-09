@@ -449,6 +449,137 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Locations Section */}
+      <section className="py-20 lg:py-32 bg-gray-100">
+        <div className="container mx-auto px-6 max-w-7xl">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl lg:text-5xl font-black text-[var(--real-green-dark)] mb-6">
+              Encontre um Real Center perto de você
+            </h2>
+            <p className="text-lg lg:text-xl text-gray-600 max-w-3xl mx-auto">
+              Estamos sempre por perto para oferecer o melhor em combustível e serviços. Localize a unidade mais próxima!
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {/* Card 1: Posto Real Center II */}
+            <Card className="bg-white shadow-lg border-0 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+              <CardContent className="p-8">
+                <div className="flex items-center mb-6">
+                  <div className="w-16 h-16 bg-[var(--real-green-dark)] rounded-full flex items-center justify-center mr-4">
+                    <Fuel className="text-[var(--real-yellow)] text-2xl" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold text-[var(--real-green-dark)] mb-1">
+                      Posto Real Center II
+                    </h3>
+                  </div>
+                </div>
+                
+                <div className="mb-6">
+                  <div className="flex items-start space-x-2 mb-3">
+                    <MapPin className="w-5 h-5 text-[var(--real-green-dark)] mt-0.5 flex-shrink-0" />
+                    <p className="text-gray-700 font-medium">
+                      Avenida João Paulo II, 1270 - Jardim Planalto, Teixeira de Freitas - BA
+                    </p>
+                  </div>
+                </div>
+
+                <div className="mb-8">
+                  <h4 className="font-semibold text-[var(--real-green-dark)] mb-3">Serviços:</h4>
+                  <div className="space-y-2 text-sm text-gray-600">
+                    <div>⛽ Gasolina, Etanol, Diesel</div>
+                    <div>🏪 Conveniência 24h</div>
+                  </div>
+                </div>
+
+                <Button className="w-full bg-[var(--real-green-dark)] hover:bg-[var(--real-green-medium)] text-white py-3 rounded-xl flex items-center justify-center space-x-2 transition-all">
+                  <MapPin className="w-5 h-5" />
+                  <span>Ver no Google Maps</span>
+                </Button>
+              </CardContent>
+            </Card>
+
+            {/* Card 2: Posto Real Center */}
+            <Card className="bg-white shadow-lg border-0 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+              <CardContent className="p-8">
+                <div className="flex items-center mb-6">
+                  <div className="w-16 h-16 bg-[var(--real-green-dark)] rounded-full flex items-center justify-center mr-4">
+                    <Fuel className="text-[var(--real-yellow)] text-2xl" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold text-[var(--real-green-dark)] mb-1">
+                      Posto Real Center
+                    </h3>
+                  </div>
+                </div>
+                
+                <div className="mb-6">
+                  <div className="flex items-start space-x-2 mb-3">
+                    <MapPin className="w-5 h-5 text-[var(--real-green-dark)] mt-0.5 flex-shrink-0" />
+                    <p className="text-gray-700 font-medium">
+                      Avenida Perimetral, 348, Itamaraju - BA
+                    </p>
+                  </div>
+                </div>
+
+                <div className="mb-8">
+                  <h4 className="font-semibold text-[var(--real-green-dark)] mb-3">Serviços:</h4>
+                  <div className="space-y-2 text-sm text-gray-600">
+                    <div>⛽ Gasolina, Etanol</div>
+                    <div>🥐 Padaria</div>
+                    <div>🧼 Lava Rápido</div>
+                  </div>
+                </div>
+
+                <Button className="w-full bg-[var(--real-green-dark)] hover:bg-[var(--real-green-medium)] text-white py-3 rounded-xl flex items-center justify-center space-x-2 transition-all">
+                  <MapPin className="w-5 h-5" />
+                  <span>Ver no Google Maps</span>
+                </Button>
+              </CardContent>
+            </Card>
+
+            {/* Card 3: Posto Cumuru */}
+            <Card className="bg-white shadow-lg border-0 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+              <CardContent className="p-8">
+                <div className="flex items-center mb-6">
+                  <div className="w-16 h-16 bg-[var(--real-green-dark)] rounded-full flex items-center justify-center mr-4">
+                    <Fuel className="text-[var(--real-yellow)] text-2xl" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold text-[var(--real-green-dark)] mb-1">
+                      Posto Cumuru
+                    </h3>
+                  </div>
+                </div>
+                
+                <div className="mb-6">
+                  <div className="flex items-start space-x-2 mb-3">
+                    <MapPin className="w-5 h-5 text-[var(--real-green-dark)] mt-0.5 flex-shrink-0" />
+                    <p className="text-gray-700 font-medium">
+                      Rod Prado/Cumuruxatiba, KM 29, 10 - Cumuruxatiba, Prado - BA
+                    </p>
+                  </div>
+                </div>
+
+                <div className="mb-8">
+                  <h4 className="font-semibold text-[var(--real-green-dark)] mb-3">Serviços:</h4>
+                  <div className="space-y-2 text-sm text-gray-600">
+                    <div>⛽ Gasolina, Etanol</div>
+                    <div>🎣 Loja de Pesca e Conveniência</div>
+                  </div>
+                </div>
+
+                <Button className="w-full bg-[var(--real-green-dark)] hover:bg-[var(--real-green-medium)] text-white py-3 rounded-xl flex items-center justify-center space-x-2 transition-all">
+                  <MapPin className="w-5 h-5" />
+                  <span>Ver no Google Maps</span>
+                </Button>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
       {/* Final CTA Section */}
       <section className="py-20 lg:py-32 bg-gradient-to-br from-[var(--real-yellow)] via-yellow-300 to-[var(--real-yellow)] text-[var(--real-green-dark)] relative overflow-hidden">
         {/* Background Elements */}
