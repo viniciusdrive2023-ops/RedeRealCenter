@@ -66,7 +66,7 @@ export default function Home() {
               
               {/* 2. Subtítulo */}
               <p className="text-lg text-white/90 leading-relaxed font-medium mb-8">
-                Baixe o aplicativo e aproveite promoções exclusivas, cashback e muito mais.
+                Junte-se a milhares de motoristas que transformam seus abastecimentos em descontos e prêmios exclusivos. Baixe o app e comece a economizar hoje mesmo!
               </p>
             </div>
 
@@ -201,7 +201,7 @@ export default function Home() {
               </div>
 
               <p className="text-xl mb-6 text-white/90 leading-relaxed font-medium">
-                Baixe o aplicativo e aproveite promoções exclusivas, cashback e muito mais.
+                Junte-se a milhares de motoristas que transformam seus abastecimentos em descontos e prêmios exclusivos. Baixe o app e comece a economizar hoje mesmo!
               </p>
               
               {/* Trust Badge */}
