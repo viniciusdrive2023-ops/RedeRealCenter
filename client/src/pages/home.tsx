@@ -7,33 +7,6 @@ import logoRRC from "@assets/fundo transparente_1754003066988.png";
 export default function Home() {
   return (
     <div className="min-h-screen bg-white">
-      
-      {/* Navigation */}
-      <nav className="bg-[var(--real-green-dark)] text-white py-4 relative z-50">
-        <div className="container mx-auto px-6 max-w-7xl">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center space-x-3">
-              <img 
-                src={logoRRC} 
-                alt="Rede Real Center" 
-                className="h-12 w-auto"
-                onError={(e) => {
-                  e.currentTarget.style.display = 'none';
-                  const nextEl = e.currentTarget.nextElementSibling as HTMLElement;
-                  if (nextEl) nextEl.style.display = 'flex';
-                }}
-              />
-              <div className="hidden h-12 w-12 bg-[var(--real-yellow)] rounded-lg items-center justify-center">
-                <Fuel className="text-[var(--real-green-dark)] text-xl" />
-              </div>
-              <span className="text-2xl font-bold">Real Center</span>
-            </div>
-            <Button className="bg-[var(--real-yellow)] hover:bg-yellow-300 text-[var(--real-green-dark)] font-bold px-6 py-2 rounded-lg transition-colors">
-              Baixar App
-            </Button>
-          </div>
-        </div>
-      </nav>
 
       {/* Hero Section */}
       <section className="relative bg-gradient-to-br from-[var(--real-green-dark)] via-[var(--real-green-medium)] to-[var(--real-green-dark)] text-white overflow-hidden min-h-[75vh] flex items-center">
