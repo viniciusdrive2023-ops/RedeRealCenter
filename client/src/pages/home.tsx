@@ -591,7 +591,7 @@ export default function Home() {
         
         <div className="container mx-auto px-6 text-center max-w-7xl relative z-10">
           <div className="max-w-5xl mx-auto">
-            <div className="inline-block mb-6 px-6 py-3 bg-[var(--real-green-dark)]/10 rounded-full border border-[var(--real-green-dark)]/20">
+            <div className="inline-block mb-6 px-6 py-3 bg-[var(--real-green-dark)]/5 rounded-full border-2 border-[var(--real-green-dark)]/60">
               <span className="font-bold text-sm uppercase tracking-wider">Oferta Especial</span>
             </div>
             <h2 className="text-2xl sm:text-3xl lg:text-7xl font-black mb-8 leading-tight">
